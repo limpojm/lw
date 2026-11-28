@@ -51,3 +51,9 @@ COUNTRY NAMING
     the homepage uses that existing file. No root images directory is needed.
   * Both updated pages include their own styles. assets/styles.css continues
     to style the guide viewer and articles page.
+
+28 NOVEMBER 2026 CATCH-UP UPDATE
+  * Applied the supplied catch-up package to 104 HTML guides and their PDFs.
+  * Existing routes, regional styling, Cape Verde and East Timor names are preserved.
+  * The complete 209-country summary catalogue is in assets/guides/gateway-guide-cards.json.
+  * Guide HTML, PDF and viewer cache versions are 20261128.

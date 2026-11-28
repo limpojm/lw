@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   // Bump this version when publishing revised HTML guides or PDFs.
-  var guideVersion = '20261115';
+  var guideVersion = '20261128';
   var guides = {
   "afghanistan": [
     "Afghanistan",
