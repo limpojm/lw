@@ -1,7 +1,7 @@
 {
   "title": "Waverley Gateway Guides: summary cards for the wider-audience page layout",
   "information_current_as_of": "December 2026",
-  "prepared": "2026-12-01",
+  "prepared": "2026-12-11",
   "count": 209,
   "cards": [
     {
@@ -149,8 +149,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=serbia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 3.4% in October 2026, slightly above the Bank of Albania's 3% target.",
+        "The Bank of Albania's policy rate remains at 2.5%."
+      ],
       "contact_email_subject": "Albania Gateway Guide"
     },
     {
@@ -301,7 +304,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=angola",
       "content_slug": "angola",
       "tagline": "An oil-rich Southern African economy in a strong non-oil expansion, with the Lobito Corridor opening an Atlantic gateway for minerals.",
-      "waverley_view": "Angola is enjoying its strongest growth in years, led by a non-oil sector growing above 9%, with falling inflation, record non-oil FDI and reserves covering 6.6 months of imports. Oil dependence, FATF grey-listing and foreign-exchange liquidity are the main considerations, managed through robust compliance, strong banking partners and the investment law's transfer guarantees.",
+      "waverley_view": "Angola is enjoying its strongest growth in years, led by a non-oil sector growing above 9%, with falling inflation, record non-oil FDI and reserves covering 6.1 months of imports. Oil dependence, FATF grey-listing and foreign-exchange liquidity are the main considerations, managed through robust compliance, strong banking partners and the investment law's transfer guarantees.",
       "best_suited": [
         "Logistics and rail",
         "Agribusiness and food processing",
@@ -323,16 +326,16 @@
           "label": "Non-oil FDI in 2025, up 171%"
         },
         {
-          "value": "$15.32bn",
-          "label": "Reserves, August 2026, 6.6 months of imports"
+          "value": "$15.15bn",
+          "label": "Reserves, October 2026, 6.1 months of imports"
         },
         {
           "value": "51.3%",
           "label": "Public debt to GDP, 2025"
         },
         {
-          "value": "8.43%",
-          "label": "Inflation, September 2026"
+          "value": "8.16%",
+          "label": "Inflation, October 2026"
         }
       ],
       "top_opportunities": [
@@ -363,10 +366,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=congo-brazzaville"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased further to 8.43% in September 2026.",
-        "The policy rate remains at 14.75% following the September 2026 cut."
+        "Policy rate cut to 14% in November 2026.",
+        "Inflation eased further to 8.16% in October 2026.",
+        "Reserves stood at $15.15bn in October 2026, covering 6.1 months of imports."
       ],
       "contact_email_subject": "Angola Gateway Guide"
     },
@@ -464,7 +468,7 @@
           "label": "IMF-estimated real GDP growth, 2025"
         },
         {
-          "value": "2.8%",
+          "value": "2.6%",
           "label": "IMF-projected GDP growth, 2026"
         },
         {
@@ -476,7 +480,7 @@
           "label": "Public debt to GDP in 2025, from 101%"
         },
         {
-          "value": "1.2%",
+          "value": "1.4%",
           "label": "Estimated inflation, 2025"
         },
         {
@@ -512,8 +516,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=dominica"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "IMF 2026 growth projection revised to 2.6%, from 2.8%, in the May 2026 Article IV consultation.",
+        "Estimated 2025 inflation updated to 1.4%, from 1.2%, per the IMF."
+      ],
       "contact_email_subject": "Antigua and Barbuda Gateway Guide"
     },
     {
@@ -661,11 +668,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=iran"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Central Bank of Armenia raised its policy rate to 7.0% in November 2026.",
-        "Annual inflation eased to 4.3% in September 2026.",
-        "Economic activity grew 6.9% in January–September 2026."
+        "Annual inflation was 4.3% in November 2026, unchanged from September and above the 3% target.",
+        "The Central Bank of Armenia's policy rate remains 7.0% following the November 2026 increase."
       ],
       "contact_email_subject": "Armenia Gateway Guide"
     },
@@ -774,8 +780,8 @@
           "label": "Forecast peak gross public debt to GDP"
         },
         {
-          "value": "4.3%",
-          "label": "Headline inflation, September 2026"
+          "value": "4.9%",
+          "label": "Headline inflation, October 2026"
         },
         {
           "value": "A$1.2bn",
@@ -789,7 +795,7 @@
       ],
       "what_to_watch": [
         "China takes 29.4% of exports, so earnings are sensitive to Chinese demand and commodity prices",
-        "Inflation reached 4.3% in September 2026 and the cash rate rose to 4.85%, raising financing costs",
+        "Inflation reached 4.9% in October 2026 and the cash rate is 4.85%, raising financing costs",
         "Foreign investment screening applies in sensitive sectors, and foreign purchases of established homes are banned until June 2029"
       ],
       "related_guides": [
@@ -810,11 +816,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=japan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Reserve Bank raised the cash rate to 4.85% in November 2026, its fifth increase of the year.",
-        "Headline inflation rose to 4.3% in the year to September 2026; trimmed mean 3.6%.",
-        "New dwelling prices rose 4.7% in the year to September 2026."
+        "Headline inflation rose to 4.9% in the year to October 2026; trimmed mean 3.8%.",
+        "The Reserve Bank held the cash rate at 4.85% in December 2026.",
+        "New dwelling prices rose 5.1% in the year to October 2026."
       ],
       "contact_email_subject": "Australia Gateway Guide"
     },
@@ -825,7 +831,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=austria",
       "content_slug": "austria",
       "tagline": "A stable, high-skill euro-area hub and gateway to Central and Eastern Europe.",
-      "waverley_view": "Austria's economy returned to growth in the third quarter of 2026, and the Austrian Business Agency supported a record level of investor interest in 2025, backed by a 14% research premium and €2.6 billion Industry Strategy 2035. A 4.1% deficit under EU procedure and inflation of 3.6% call for careful cost planning, but skills, research and location make it a strong base for advanced industry and regional headquarters.",
+      "waverley_view": "Austria's economy returned to growth in the third quarter of 2026, and the Austrian Business Agency supported a record level of investor interest in 2025, backed by a 14% research premium and €2.6 billion Industry Strategy 2035. A 4.1% deficit under EU procedure and inflation of 3.2% call for careful cost planning, but skills, research and location make it a strong base for advanced industry and regional headquarters.",
       "best_suited": [
         "Regional headquarters",
         "Advanced manufacturing",
@@ -866,7 +872,7 @@
       ],
       "what_to_watch": [
         "Austria is under an EU excessive deficit procedure, so tax and subsidy changes are likely in coming budgets",
-        "Inflation was 3.6% in October 2026, with energy prices up 16.5%, raising wage and input costs",
+        "Inflation was 3.2% in November 2026, with energy prices up 12.0%, raising wage and input costs",
         "Russia-linked counterparts, including legacy banking exposures, require EU sanctions screening and specialist advice"
       ],
       "related_guides": [
@@ -887,8 +893,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=croatia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 3.2% in November 2026 (flash estimate), with energy price growth slowing to 12.0%.",
+        "The ECB deposit rate remains at 2.5%, the level set in September 2026."
+      ],
       "contact_email_subject": "Austria Gateway Guide"
     },
     {
@@ -1124,7 +1133,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=bangladesh",
       "content_slug": "bangladesh",
       "tagline": "A $500 billion economy with a young population, rebuilding its financial foundations under a new government with a clear mandate.",
-      "waverley_view": "Bangladesh offers scale, competitive labour costs and recovering investor interest, with FDI up 45% in 2025 and record remittances lifting reserves above $37 billion. Banking-sector bad loans are the main consideration, being addressed through bank mergers, a requested IMF programme and careful choice of well-capitalised banking partners.",
+      "waverley_view": "Bangladesh offers scale, competitive labour costs and recovering investor interest, with FDI up 45% in 2025 and record remittances helping lift gross reserves to $36.3 billion. Banking-sector bad loans are the main consideration, being addressed through bank mergers, a requested IMF programme and careful choice of well-capitalised banking partners.",
       "best_suited": [
         "Export-oriented garment manufacturers",
         "Light engineering and footwear",
@@ -1146,12 +1155,12 @@
           "label": "Net FDI in 2025, up 45%"
         },
         {
-          "value": "$37bn+",
-          "label": "Gross reserves, 2026"
+          "value": "$36.3bn",
+          "label": "Gross reserves, end-October 2026"
         },
         {
           "value": "8.3%",
-          "label": "Inflation, September 2026"
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$35.6bn",
@@ -1186,8 +1195,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bhutan"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Bangladesh Bank's policy rate is 9.5%, following a cut in August 2026.",
+        "Inflation was 8.3% in October 2026.",
+        "Gross reserves were $36.3 billion at the end of October 2026."
+      ],
       "contact_email_subject": "Bangladesh Gateway Guide"
     },
     {
@@ -1348,7 +1361,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=belgium",
       "content_slug": "belgium",
       "tagline": "The EU's institutional heart, with a world-class port, strong innovation incentives and a central location.",
-      "waverley_view": "Belgium combines direct access to the EU institutions with Port of Antwerp-Bruges and an effective 3.75% tax rate on qualifying innovation income, and Flanders alone drew 285 foreign projects in 2025. High deficits under EU procedure, a November 2026 government crisis and inflation of 5.26% call for careful planning, but life sciences, logistics and energy transition offer lasting opportunities.",
+      "waverley_view": "Belgium combines direct access to the EU institutions with Port of Antwerp-Bruges and an effective 3.75% tax rate on qualifying innovation income, and Flanders alone drew 285 foreign projects in 2025. High deficits under EU procedure, a November 2026 government crisis and inflation of 5.09% call for careful planning, but life sciences, logistics and energy transition offer lasting opportunities.",
       "best_suited": [
         "Life sciences and biotech",
         "Chemicals and energy transition",
@@ -1413,7 +1426,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "On 16 November 2026 the King gave Prime Minister De Wever more time to agree the 2027 budget.",
-        "Without a deal, Belgium will start 2027 on provisional monthly budgets."
+        "Without a deal, Belgium will start 2027 on provisional monthly budgets.",
+        "Inflation eased slightly to 5.09% in November 2026, with energy prices up 34%."
       ],
       "contact_email_subject": "Belgium Gateway Guide"
     },
@@ -1665,8 +1679,8 @@
           "label": "Value of 21 FDI projects approved, FY2025/26"
         },
         {
-          "value": "$1.2bn",
-          "label": "Foreign reserves, end-June 2026"
+          "value": "$1.38bn",
+          "label": "Foreign reserves, September 2026"
         },
         {
           "value": "108–112%",
@@ -1701,9 +1715,9 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bangladesh"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Foreign reserves rose to $1.2 billion at the end of June 2026.",
+        "Foreign reserves rose to $1.38 billion in September 2026.",
         "Reserve figures updated throughout the guide and card."
       ],
       "contact_email_subject": "Bhutan Gateway Guide"
@@ -1725,8 +1739,8 @@
       ],
       "key_figures": [
         {
-          "value": "7.08%",
-          "label": "Annual inflation, October 2026, from 20.4%"
+          "value": "7.83%",
+          "label": "Annual inflation, November 2026, from 20.4%"
         },
         {
           "value": "-3.2%",
@@ -1741,8 +1755,8 @@
           "label": "Gross FDI in 2025, led by mining"
         },
         {
-          "value": "$3.93bn",
-          "label": "Net international reserves, 2026"
+          "value": "$3.99bn",
+          "label": "Net international reserves, November 2026"
         },
         {
           "value": "$1.9bn",
@@ -1777,11 +1791,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=paraguay"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation rose to 7.08% in October 2026 from 5.7% in September, still far below 20.4% at end-2025.",
-        "The boliviano traded around 12 per dollar in early November 2026.",
-        "Net international reserves stood at $3.93 billion at end-September 2026, about 87% gold."
+        "Annual inflation was 7.83% in November 2026, up from 7.08% in October but far below 20.4% at end-2025.",
+        "Net international reserves stood at $3.99 billion in November 2026, according to the Banco Central de Bolivia."
       ],
       "contact_email_subject": "Bolivia Gateway Guide"
     },
@@ -1792,7 +1805,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=bosnia-and-herzegovina",
       "content_slug": "bosnia-and-herzegovina",
       "tagline": "A low-tax, euro-pegged manufacturing and energy base on the EU's border.",
-      "waverley_view": "Bosnia and Herzegovina combines a 10% corporate tax and a currency board pegged to the euro with steady growth of 2.4% and KM 1.41 billion of FDI in 2025, led by German and Austrian investors. Complex governance, slow EU reforms and inflation of 6.0% call for careful structuring, but the post-election period, the Southern Gas Interconnection and EU funds offer real openings.",
+      "waverley_view": "Bosnia and Herzegovina combines a 10% corporate tax and a currency board pegged to the euro with steady growth of 2.4% and KM 1.41 billion of FDI in 2025, led by German and Austrian investors. Complex governance, slow EU reforms and inflation of 6.6% call for careful structuring, but the post-election period, the Southern Gas Interconnection and EU funds offer real openings.",
       "best_suited": [
         "Export manufacturing",
         "Renewable energy and gas infrastructure",
@@ -1857,7 +1870,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "The new Presidency of Denis Bećirović, Darijana Filipović and Željka Cvijanović took office in November 2026.",
-        "Government formation at state and entity level continues."
+        "Government formation at state and entity level continues.",
+        "Inflation rose to 6.6% in October 2026, driven by transport and energy costs."
       ],
       "contact_email_subject": "Bosnia and Herzegovina Gateway Guide"
     },
@@ -1894,8 +1908,8 @@
           "label": "Foreign reserves, July 2026 (about $4.4bn)"
         },
         {
-          "value": "7.8%",
-          "label": "Inflation, September 2026"
+          "value": "7.6%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$936m",
@@ -1930,8 +1944,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=zambia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 7.6% in October 2026.",
+        "The policy rate was held at 5.5% in December 2026.",
+        "Inflation is now projected to return to the 3–6% range by Q2 2027."
+      ],
       "contact_email_subject": "Botswana Gateway Guide"
     },
     {
@@ -1967,8 +1985,8 @@
           "label": "Gross public debt to GDP, August 2026"
         },
         {
-          "value": "4.58%",
-          "label": "Annual inflation, September 2026"
+          "value": "4.63%",
+          "label": "Annual inflation, October 2026"
         },
         {
           "value": "4.475m",
@@ -2003,10 +2021,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=colombia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The central bank held the Selic rate at 13.75% on 4 November 2026, pausing after five consecutive cuts.",
-        "The Copom cited higher oil prices, tighter global monetary policy and rising inflation expectations."
+        "Annual IPCA inflation rose slightly to 4.63% in October 2026, from 4.58% in September, still just above the 4.5% tolerance ceiling.",
+        "The Selic remains at 13.75%, the level held at the 4 November 2026 Copom meeting."
       ],
       "contact_email_subject": "Brazil Gateway Guide"
     },
@@ -2116,8 +2134,8 @@
           "label": "Merchandise trade surplus, 2025"
         },
         {
-          "value": "-0.1%",
-          "label": "Inflation, September 2026"
+          "value": "0.3%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "22.2%",
@@ -2152,10 +2170,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=philippines"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation updated to -0.1% in September 2026, from 0.5% in August.",
-        "Consumer prices edged down year on year in September 2026 for the first time since March."
+        "Inflation updated to 0.3% in October 2026, from -0.1% in September.",
+        "Growth, reserves and other figures in the guide are unchanged."
       ],
       "contact_email_subject": "Brunei Gateway Guide"
     },
@@ -2180,8 +2198,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "2.7%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "2.5%",
+          "label": "GDP growth, Q3 2026 (year-on-year, flash)"
         },
         {
           "value": "€3.26bn",
@@ -2220,8 +2238,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=georgia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP growth of 2.5% year-on-year in the third quarter of 2026 (flash estimate), led by 6.3% growth in consumption.",
+        "Third-quarter figure replaces the earlier second-quarter growth figure."
+      ],
       "contact_email_subject": "Bulgaria Gateway Guide"
     },
     {
@@ -2307,7 +2328,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=burundi",
       "content_slug": "burundi",
       "tagline": "A frontier East African economy moving from stabilisation to recovery, with hydropower, gold, coffee and a new railway to Tanzania.",
-      "waverley_view": "Burundi has cut inflation from 45.5% to 8.4%, reduced public debt to about 42% of GDP and lifted exports, while new hydropower and the Uvinza–Musongati railway strengthen its foundations. Foreign-exchange access under a dual exchange rate is the key consideration, best managed through hard-currency or export revenues and co-investment with development finance institutions.",
+      "waverley_view": "Burundi has cut inflation from a 45.5% peak to 10.2% in October 2026, reduced public debt to about 42% of GDP and lifted exports, while new hydropower and the Uvinza–Musongati railway strengthen its foundations. Foreign-exchange access under a dual exchange rate is the key consideration, best managed through hard-currency or export revenues and co-investment with development finance institutions.",
       "best_suited": [
         "Patient frontier investors",
         "Hydropower and solar",
@@ -2325,8 +2346,8 @@
           "label": "IMF projected GDP growth, 2026"
         },
         {
-          "value": "8.4%",
-          "label": "Inflation, August 2026, down from 45.5%"
+          "value": "10.2%",
+          "label": "Inflation, October 2026, down from 45.5%"
         },
         {
           "value": "~42%",
@@ -2369,8 +2390,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=uganda"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 10.2% in October 2026 from 7.7% in September.",
+        "It remains far below the April 2025 peak of 45.5%."
+      ],
       "contact_email_subject": "Burundi Gateway Guide"
     },
     {
@@ -2380,7 +2404,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=cape-verde",
       "content_slug": "cape-verde",
       "tagline": "A stable, euro-anchored Atlantic island economy with record tourism, improving credit ratings and a growing renewables agenda.",
-      "waverley_view": "Cabo Verde offers steady growth above 6%, inflation below 3%, a euro-pegged currency, nine months of reserve cover and rating upgrades from S&P and Fitch in 2026. Public debt of around 100% of GDP is the main consideration, but it is largely concessional, falling steadily from its 2021 peak and supported by a fiscal surplus.",
+      "waverley_view": "Cabo Verde offers steady growth above 6%, moderate inflation, a euro-pegged currency, nine months of reserve cover and rating upgrades from S&P and Fitch in 2026. Public debt of around 100% of GDP is the main consideration, but it is largely concessional, falling steadily from its 2021 peak and supported by a fiscal surplus.",
       "best_suited": [
         "Hospitality and tourist real estate",
         "Renewable energy and water",
@@ -2398,8 +2422,8 @@
           "label": "GDP growth, Q1 2026"
         },
         {
-          "value": "2.7%",
-          "label": "Inflation, September 2026"
+          "value": "4.3%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "~100%",
@@ -2442,10 +2466,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=sao-tome-and-principe"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation rose to 2.7% in September 2026, from 1.1% in August.",
-        "Twelve-month average inflation stood at 1.5% in September 2026."
+        "Annual inflation rose to 4.3% in October 2026, led by transport and food prices.",
+        "The policy rate was held at 2.5% in September 2026."
       ],
       "contact_email_subject": "Cabo Verde Gateway Guide"
     },
@@ -2621,7 +2645,7 @@
         },
         {
           "value": "3.1%",
-          "label": "CPI inflation, September 2026"
+          "label": "CPI inflation, October 2026"
         },
         {
           "value": "C$36.1bn",
@@ -2656,8 +2680,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=united-kingdom"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "CPI inflation held at 3.1% in October 2026, unchanged from September.",
+        "The Bank of Canada policy rate remains 2.5% after the October 2026 increase."
+      ],
       "contact_email_subject": "Canada Gateway Guide"
     },
     {
@@ -2677,8 +2704,8 @@
       ],
       "key_figures": [
         {
-          "value": "2.8%",
-          "label": "Estimated real GDP growth, first nine months 2025"
+          "value": "3.2%",
+          "label": "Estimated real GDP growth, 2025"
         },
         {
           "value": "2.4%",
@@ -2729,10 +2756,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=british-virgin-islands"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "First-quarter 2026 GDP estimates show real growth of 2.4%.",
-        "The key figures now show Q1 2026 growth in place of the 2025 full-year forecast."
+        "Real GDP growth for 2025 is now estimated at 3.2%, a fifth consecutive year of expansion.",
+        "Inflation rose to 5.7% in the second quarter of 2026, driven mainly by air fares and communication costs."
       ],
       "contact_email_subject": "Cayman Islands Gateway Guide"
     },
@@ -2919,8 +2946,8 @@
           "label": "Projected peak gross public debt to GDP"
         },
         {
-          "value": "4.1%",
-          "label": "Inflation, September 2026"
+          "value": "4.8%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -2929,7 +2956,7 @@
         "Corporate tax falling from 27% to 23% by 2029 under the reform package approved in August 2026"
       ],
       "what_to_watch": [
-        "GDP was broadly flat in the first half of 2026, with lower ore grades reducing mining output",
+        "GDP fell 1.1% year-on-year in Q3 2026, with lower ore grades reducing mining output",
         "Some reform provisions are under Constitutional Court review, and lithium is reserved to the state, requiring partnerships",
         "A 12.5% US surcharge applies to some Chilean goods, and semi-finished copper faces 50%"
       ],
@@ -2947,8 +2974,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bolivia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Annual inflation rose to 4.8% in November 2026, with core inflation at 3.4%.",
+        "GDP fell 1.1% year-on-year in Q3 2026, with mining output down 17.7%.",
+        "The Central Bank held its policy rate at 4.5% on 27 October 2026; its next meeting is on 15 December."
+      ],
       "contact_email_subject": "Chile Gateway Guide"
     },
     {
@@ -2958,7 +2989,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=china",
       "content_slug": "china",
       "tagline": "The world's largest manufacturing base, offering unmatched scale and supply-chain depth for investors with strong compliance capacity.",
-      "waverley_view": "China combines unmatched scale, deep supply chains and strong innovation, with high-tech manufacturing growing 13.3% and foreign-exchange reserves of $3.40 trillion. US export controls, outbound investment rules and China's counter-measures are material legal considerations, managed through sanctions and export-control advice in both jurisdictions and structures compliant on both sides.",
+      "waverley_view": "China combines unmatched scale, deep supply chains and strong innovation, with high-tech manufacturing growing 13.3% and foreign-exchange reserves of $3.38 trillion. US export controls, outbound investment rules and China's counter-measures are material legal considerations, managed through sanctions and export-control advice in both jurisdictions and structures compliant on both sides.",
       "best_suited": [
         "Consumer, retail and brand investors",
         "Healthcare and life sciences",
@@ -2980,8 +3011,8 @@
           "label": "Actual use of foreign investment, 2025"
         },
         {
-          "value": "$3.40 trillion",
-          "label": "Foreign-exchange reserves, 2026"
+          "value": "$3.38 trillion",
+          "label": "Foreign-exchange reserves, end-November 2026"
         },
         {
           "value": "0.7%",
@@ -3020,10 +3051,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=taiwan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The US suspension of the export-control Affiliates Rule was extended to 10 January 2027, in step with the US–China trade truce.",
-        "Consumer prices rose 0.7% and producer prices 5.7% in October 2026."
+        "Foreign-exchange reserves updated to $3.38 trillion at end-November 2026.",
+        "Loan prime rates held at 3.0% (one-year) and 3.5% (five-year) in November 2026."
       ],
       "contact_email_subject": "China Gateway Guide"
     },
@@ -3033,8 +3064,8 @@
       "site_slug": "colombia",
       "page_url": "https://www.lordwaverley.com/guide.html?country=colombia",
       "content_slug": "colombia",
-      "tagline": "A large, diversified Latin American market regaining momentum under a new, explicitly pro-investment government.",
-      "waverley_view": "Colombia is accelerating, with growth of 3.5% in Q2 2026, rising investment, a strong peso and a new government pledged to restart oil and gas exploration. Fiscal consolidation is the main task after rating downgrades, and the administration has made it an early priority while an independent central bank tackles inflation.",
+      "tagline": "A large, diversified Latin American market with a new, explicitly pro-investment government.",
+      "waverley_view": "Colombia grew 2.1% in January–September 2026, with rising investment, a strong peso and a new government pledged to restart oil and gas exploration. Fiscal consolidation is the main task after rating downgrades, and the administration has made it an early priority while an independent central bank tackles inflation.",
       "best_suited": [
         "Oil and gas",
         "Infrastructure and PPP investors",
@@ -3048,8 +3079,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "3.5%",
-          "label": "Year-on-year GDP growth, Q2 2026"
+          "value": "2.1%",
+          "label": "GDP growth, January–September 2026"
         },
         {
           "value": "$11.5bn",
@@ -3060,8 +3091,8 @@
           "label": "Projected net public debt to GDP"
         },
         {
-          "value": "6.29%",
-          "label": "Inflation, September 2026"
+          "value": "6.62%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "12.25%",
@@ -3096,8 +3127,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=peru"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Annual inflation rose to 6.62% in November 2026.",
+        "GDP growth slowed to 0.5% year-on-year in Q3 2026, taking January–September growth to 2.1%.",
+        "Banco de la República held its policy rate at 12.25% on 30 October 2026 by a 4–3 vote."
+      ],
       "contact_email_subject": "Colombia Gateway Guide"
     },
     {
@@ -3385,10 +3420,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=guatemala"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The central bank lowered its 2026 growth projection to 3.2% (from 3.4%) in its October 2026 Monetary Policy Report.",
-        "The 2027 growth projection was lowered to 3.3% (from 3.5%)."
+        "The central bank cut its policy rate by 25 basis points to 2.75% in November 2026.",
+        "Annual inflation was 0.55% in October 2026, positive for a second month after 16 months of falling prices."
       ],
       "contact_email_subject": "Costa Rica Gateway Guide"
     },
@@ -3627,8 +3662,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "3.3%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "3.1%",
+          "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
           "value": "3.6%",
@@ -3655,7 +3690,7 @@
       "what_to_watch": [
         "Some Cyprus-registered companies are under US, UK or EU Russia-related sanctions and breaches of EU sanctions are now criminal offences, so screen all counterparties",
         "The government does not control the north of the island, where EU law is suspended; take legal advice on any asset with a link to the north",
-        "Inflation reached 4.37% in October 2026, and the timing of the LNG terminal and Great Sea Interconnector remains under review"
+        "Inflation reached 4.8% in November 2026, and the timing of the LNG terminal and Great Sea Interconnector remains under review"
       ],
       "related_guides": [
         {
@@ -3675,8 +3710,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=turkey"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP growth of 3.1% year-on-year in the third quarter of 2026, after 3.4% in the second quarter.",
+        "Consumer price inflation rose to 4.8% in November 2026, driven by fuel, electricity, transport and food.",
+        "ECB deposit rate unchanged at 2.50% after the October 2026 meeting."
+      ],
       "contact_email_subject": "Cyprus Gateway Guide"
     },
     {
@@ -3705,7 +3744,7 @@
         },
         {
           "value": "2.4%",
-          "label": "Inflation, October 2026"
+          "label": "Inflation, November 2026"
         },
         {
           "value": "4.00%",
@@ -3744,8 +3783,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=hungary"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation held at 2.4% in November 2026 (flash estimate), with energy-price growth easing to 2.8%.",
+        "Czech National Bank two-week repo rate unchanged at 4.00%."
+      ],
       "contact_email_subject": "Czechia Gateway Guide"
     },
     {
@@ -3769,12 +3811,12 @@
           "label": "GDP growth in 2025 (EU estimate)"
         },
         {
-          "value": "5.7%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "3.2%",
+          "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
           "value": "2.2%",
-          "label": "Inflation, September 2026"
+          "label": "Inflation, October 2026"
         },
         {
           "value": "27.9%",
@@ -3813,8 +3855,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=norway"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 0.8% quarter-on-quarter and 3.2% year-on-year in the third quarter of 2026, led by industry and public spending.",
+        "Second-quarter growth revised to 0.8% quarter-on-quarter.",
+        "Inflation steady at 2.2% in October 2026."
+      ],
       "contact_email_subject": "Denmark Gateway Guide"
     },
     {
@@ -3984,8 +4030,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "4.6%",
-          "label": "GDP growth, January–September 2026"
+          "value": "4.7%",
+          "label": "GDP growth, January–October 2026"
         },
         {
           "value": "$5.03bn",
@@ -4011,7 +4057,7 @@
       ],
       "what_to_watch": [
         "Distribution companies lost 39.1% of the energy they purchased in H1 2026, and supply is not yet continuous everywhere",
-        "Inflation of 5.12% in September 2026 is above target, and goods not exempted face a 12.5% US tariff",
+        "Inflation returned to the target range at 4.91% in November 2026, and goods not exempted face a 12.5% US tariff",
         "Investors report slow courts, inconsistent customs decisions and incomplete land titling"
       ],
       "related_guides": [
@@ -4032,12 +4078,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=jamaica"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Economic activity grew 4.6% in January–September 2026, with the Central Bank still expecting around 4.5% for the year.",
-        "Inflation eased slightly to 5.12% in September 2026, with core inflation of 4.61% within target.",
-        "The policy rate was held at 5.50% in October 2026.",
-        "International reserves stood at about $15.2 billion at end-September 2026, around five months of imports."
+        "Economic activity grew 4.7% in January–October 2026, and the Central Bank now expects full-year growth that could exceed 4.5%.",
+        "Inflation returned to the 4% ± 1% target range at 4.91% in November 2026.",
+        "The policy rate was held at 5.50% on 30 November 2026."
       ],
       "contact_email_subject": "Dominican Republic Gateway Guide"
     },
@@ -4074,8 +4119,8 @@
           "label": "Record international reserves, May 2026"
         },
         {
-          "value": "1.34%",
-          "label": "Inflation, September 2026"
+          "value": "1.39%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$4.2bn",
@@ -4102,10 +4147,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=peru"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation was 1.34% in September 2026, up from 1.12% in August.",
-        "International reserves reached a record $13.3 billion in May 2026, according to Banco Central del Ecuador data."
+        "Annual inflation was 1.39% in October 2026, up from 1.34% in September.",
+        "The IMF completed the sixth review of Ecuador's Extended Fund Facility in November 2026."
       ],
       "contact_email_subject": "Ecuador Gateway Guide"
     },
@@ -4178,10 +4223,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=djibouti"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Urban inflation eased to 12.7% in October 2026 from 13.9% in September, its lowest since January.",
-        "The IMF arrangement expires on 15 December 2026, with a final review worth about $2.3 billion still to be completed."
+        "IMF staff reached agreement with Egypt in November 2026 on the final programme review, worth about $2.3 billion, subject to IMF Board approval before the arrangement expires on 15 December.",
+        "The pound recovered to around EGP 53.75 per dollar in November 2026 after a record low of about EGP 56.4 in October."
       ],
       "contact_email_subject": "Egypt Gateway Guide"
     },
@@ -4250,10 +4295,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=nicaragua"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Net international reserves rose 14.7% in January–August 2026 to $5.14 billion, according to the central bank.",
-        "Growth projections of 4.5% for 2026 from the IMF and World Bank are unchanged."
+        "The IMF Executive Board completed the combined second and third reviews of El Salvador's $1.4 billion programme on 1 October 2026, releasing about $138 million.",
+        "The IMF continues to project 4.5% growth for 2026."
       ],
       "contact_email_subject": "El Salvador Gateway Guide"
     },
@@ -4421,8 +4466,8 @@
       ],
       "key_figures": [
         {
-          "value": "1.8%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "3.2%",
+          "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
           "value": "2.4%",
@@ -4469,8 +4514,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=finland"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 3.2% year-on-year in the third quarter of 2026, the sixth consecutive quarter of growth.",
+        "Manufacturing rose 6.3% and transport and storage 15% in the third quarter."
+      ],
       "contact_email_subject": "Estonia Gateway Guide"
     },
     {
@@ -4738,7 +4786,7 @@
         "Agro-processing, sugar modernisation and import substitution to reduce a FJ$4.85 billion goods trade deficit"
       ],
       "what_to_watch": [
-        "Inflation reached 6.1% in June 2026 and the Reserve Bank has cut its 2026 growth forecast to 1.5%",
+        "Inflation eased to 5.7% in July 2026 from 6.1% in June, and the Reserve Bank has cut its 2026 growth forecast to 1.5%",
         "The 2026–27 budget deficit is 7.0% of GDP, and a temporary 5% Tourism Services Tax applies to larger operators",
         "A general election is due by February 2027; exchange-control approvals still apply to some outward transfers"
       ],
@@ -4760,8 +4808,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=new-zealand"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 5.7% in July 2026 from 6.1% in June.",
+        "The Reserve Bank of Fiji kept its Overnight Policy Rate at 0.25%."
+      ],
       "contact_email_subject": "Fiji Gateway Guide"
     },
     {
@@ -4771,7 +4822,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=finland",
       "content_slug": "finland",
       "tagline": "A secure, skilled euro-area economy at the centre of Europe's clean-power and data-centre boom.",
-      "waverley_view": "Finland has grown for four consecutive quarters, attracted a net €8.4 billion of foreign direct investment in 2025 and completed a record €8 billion of green-transition projects, with a cut in corporate tax to 18% proposed for 2027. An EU excessive deficit procedure, unemployment of 10.4% and the closed Russian border call for careful planning, but data centres, hydrogen, wind and defence spending make it an attractive Nordic base.",
+      "waverley_view": "Finland has grown for four consecutive quarters, attracted a net €8.4 billion of foreign direct investment in 2025 and completed a record €8 billion of green-transition projects, with a cut in corporate tax to 18% proposed for 2027. An EU excessive deficit procedure, unemployment of 10.0% and the closed Russian border call for careful planning, but data centres, hydrogen, wind and defence spending make it an attractive Nordic base.",
       "best_suited": [
         "Data centres and AI infrastructure",
         "Wind power and hydrogen",
@@ -4829,8 +4880,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=norway"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Unemployment eased to 10.0% in October 2026.",
+        "Inflation rose to 3.1% in October 2026, driven by fuel prices."
+      ],
       "contact_email_subject": "Finland Gateway Guide"
     },
     {
@@ -4904,8 +4958,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The National Assembly rejected the 2027 finance bill on 5 November 2026.",
-        "The bill has passed to the Senate for examination."
+        "GDP fell 0.2% in the third quarter of 2026, revised from 0.1%.",
+        "Inflation eased to 2.9% in November 2026 from 3.4% in October.",
+        "The National Assembly rejected the 2027 finance bill on 5 November 2026 and it passed to the Senate."
       ],
       "contact_email_subject": "France Gateway Guide"
     },
@@ -4978,10 +5033,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=guadeloupe"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual consumer price inflation eased to 1.1% in August 2026 (INSEE), from 1.8% in June 2026.",
-        "Other guide figures were reconfirmed in the November 2026 review."
+        "Annual consumer price inflation was 2.5% in October 2026 (INSEE), up from 1.1% in August 2026.",
+        "Other guide figures are unchanged in the December 2026 review."
       ],
       "contact_email_subject": "French Guiana Gateway Guide"
     },
@@ -5137,7 +5192,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=gambia",
       "content_slug": "gambia",
       "tagline": "A stable, English-speaking West African economy with a decade of steady growth, record remittances and openings in energy, ports and tourism.",
-      "waverley_view": "The Gambia has grown around 6% in 2025, cut inflation from double digits, built reserves of 4.3 months of imports and received record remittances, backed by an IMF programme. Public debt is the principal consideration, but it is declining, the deficit is narrowing, and the need for private infrastructure finance is creating concrete openings for investors.",
+      "waverley_view": "The Gambia has grown around 6% in 2025, cut inflation from double digits, built reserves of 4.2 months of imports and received record remittances, backed by an IMF programme. Public debt is the principal consideration, but it is declining, the deficit is narrowing, and the need for private infrastructure finance is creating concrete openings for investors.",
       "best_suited": [
         "Tourism and hospitality",
         "Renewable and independent power",
@@ -5151,12 +5206,12 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "6.1%",
-          "label": "Inflation, September 2026"
+          "value": "6.3%",
+          "label": "Inflation, October 2026"
         },
         {
-          "value": "$563.9m",
-          "label": "Gross reserves, end-July 2026, 4.3 months of imports"
+          "value": "$546.8m",
+          "label": "Gross reserves, end-October 2026, 4.2 months of imports"
         },
         {
           "value": "71.8%",
@@ -5199,10 +5254,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=mali"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 6.1% in September 2026, from 7.0% in July.",
-        "The inflation figure on the guide and card now refers to September 2026."
+        "Inflation rose to 6.3% in October 2026, from 6.1% in September.",
+        "The central bank held its policy rate at 14% on 26 November 2026.",
+        "Gross reserves were $546.8 million (4.2 months of imports) at end-October 2026."
       ],
       "contact_email_subject": "Gambia Gateway Guide"
     },
@@ -5213,7 +5269,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=georgia",
       "content_slug": "georgia",
       "tagline": "A fast-growing, low-tax economy and Black Sea gateway on the Middle Corridor.",
-      "waverley_view": "Georgia grew 7.5% in 2025 and 7.6% in early 2026, with record reserves, moderate debt and active backing from the World Bank, EBRD, ADB and AIIB. The halt in EU accession and targeted US and UK sanctions on individuals call for careful screening, but the free-trade network, low-tax regime and new Anaklia port make it an attractive base for trade, transit and services.",
+      "waverley_view": "Georgia grew 7.5% in 2025 and 7.5% in January–October 2026, with record reserves, moderate debt and active backing from the World Bank, EBRD, ADB and AIIB. The halt in EU accession and targeted US and UK sanctions on individuals call for careful screening, but the free-trade network, low-tax regime and new Anaklia port make it an attractive base for trade, transit and services.",
       "best_suited": [
         "Ports, logistics and rail",
         "Financial services",
@@ -5227,16 +5283,16 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "7.6%",
-          "label": "GDP growth, January–August 2026"
+          "value": "7.5%",
+          "label": "GDP growth, January–October 2026"
         },
         {
           "value": "$1.9bn",
           "label": "FDI in 2025, up 19.3%"
         },
         {
-          "value": "$8.14bn",
-          "label": "Record reserves, August 2026"
+          "value": "$8.2bn",
+          "label": "Record reserves, October 2026"
         },
         {
           "value": "34.3%",
@@ -5271,10 +5327,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=turkey"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation rose to 5.9% in October 2026 from 5.6% in September.",
-        "The National Bank of Georgia held its policy rate at 8.25% in October 2026."
+        "GDP growth updated to 7.5% for January–October 2026, from 7.6% for January–August.",
+        "Gross international reserves reached a record $8.2 billion in October 2026, 130% of the IMF adequacy metric.",
+        "Annual inflation was 5.9% in November 2026; the policy rate remains 8.25%."
       ],
       "contact_email_subject": "Georgia Gateway Guide"
     },
@@ -5285,7 +5342,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=germany",
       "content_slug": "germany",
       "tagline": "Europe's largest economy, returning to growth on a historic wave of public investment.",
-      "waverley_view": "Germany is raising investment to €117.5 billion in its 2027 budget, backed by a €500 billion infrastructure fund, new depreciation incentives and a phased corporate tax cut from 2028, while debt of 63.5% of GDP leaves ample fiscal room. Energy costs, modest growth and a shifting political landscape call for careful planning, but defence, infrastructure, semiconductors and the energy transition offer deep and durable opportunities.",
+      "waverley_view": "Germany is raising investment to about €120 billion in its 2027 budget, backed by a €500 billion infrastructure fund, new depreciation incentives and a phased corporate tax cut from 2028, while debt of 63.5% of GDP leaves ample fiscal room. Energy costs, modest growth and a shifting political landscape call for careful planning, but defence, infrastructure, semiconductors and the energy transition offer deep and durable opportunities.",
       "best_suited": [
         "Defence and infrastructure",
         "Semiconductors and automation",
@@ -5303,8 +5360,8 @@
           "label": "Special fund for infrastructure"
         },
         {
-          "value": "€117.5bn",
-          "label": "Federal investment spending, 2027 draft budget"
+          "value": "€120bn",
+          "label": "Federal investment, 2027 budget (approximately)"
         },
         {
           "value": "1,564",
@@ -5315,8 +5372,8 @@
           "label": "Public debt to GDP, 2025"
         },
         {
-          "value": "2.8%",
-          "label": "Inflation, October 2026"
+          "value": "2.6%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -5325,7 +5382,7 @@
         "Capital investment timed to use 30% declining-balance depreciation before end-2027, ahead of corporate tax cuts from 2028"
       ],
       "what_to_watch": [
-        "Energy prices rose 12.2% year-on-year in October 2026, keeping costs high for energy-intensive industry",
+        "Energy prices rose 9.6% year-on-year in November 2026, keeping costs high for energy-intensive industry",
         "The AfD won 44% in Saxony-Anhalt in September 2026, adding pressure on the federal coalition",
         "Acquisitions in defence, critical infrastructure and key technologies require prior foreign investment screening approval"
       ],
@@ -5347,8 +5404,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=belgium"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The Bundestag adopted the 2027 federal budget on 27 November 2026, with investment of about €120 billion.",
+        "Inflation eased to 2.6% in November 2026.",
+        "Energy price inflation slowed to 9.6% in November 2026."
+      ],
       "contact_email_subject": "Germany Gateway Guide"
     },
     {
@@ -5358,7 +5419,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=ghana",
       "content_slug": "ghana",
       "tagline": "One of Africa's clearest turnaround stories, with growth of 6%, single-digit inflation and rating upgrades after a completed IMF programme.",
-      "waverley_view": "Ghana has completed its IMF programme, cut inflation to 5.5%, reduced public debt to around 45% of GDP and won rating upgrades in 2026, while FDI rose sharply in 2025. Power-sector finances, gold-led exports and cedi movements are the main considerations, being addressed through utility concessions and energy-debt clearance, and managed with standard currency hedging.",
+      "waverley_view": "Ghana has completed its IMF programme, cut inflation to 5.4%, reduced public debt to around 45% of GDP and won rating upgrades in 2026, while FDI rose sharply in 2025. Power-sector finances, gold-led exports and cedi movements are the main considerations, being addressed through utility concessions and energy-debt clearance, and managed with standard currency hedging.",
       "best_suited": [
         "Power and gas infrastructure",
         "Gold and lithium mining",
@@ -5376,12 +5437,12 @@
           "label": "GDP growth, first half of 2026"
         },
         {
-          "value": "5.5%",
-          "label": "Inflation, October 2026"
+          "value": "5.4%",
+          "label": "Inflation, November 2026"
         },
         {
-          "value": "$12bn",
-          "label": "Gross reserves, September 2026, 4.5 months of imports"
+          "value": "$12.1bn",
+          "label": "Gross reserves, mid-November 2026, 4.4 months of imports"
         },
         {
           "value": "~45%",
@@ -5399,7 +5460,7 @@
       ],
       "what_to_watch": [
         "Electricity distribution losses of 28–31% and legacy arrears weigh on utility finances",
-        "The cedi depreciated 9.5% in the first nine months of 2026, and gold makes up about 67% of goods exports",
+        "The cedi depreciated 10.6% in 2026 to November, and gold makes up about 67% of goods exports",
         "Foreign trading companies need $500,000 in equity, and the reduced free-zone tax rate after the holiday has been repealed"
       ],
       "related_guides": [
@@ -5420,10 +5481,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=nigeria"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation was 5.5% in October 2026, up from 5.2% in September.",
-        "Bank of Ghana policy rate remains at 14%."
+        "Bank of Ghana cut its policy rate from 14% to 11% on 18 November 2026.",
+        "Inflation eased to 5.4% in November 2026, from 5.5% in October.",
+        "Gross reserves were $12.1 billion (4.4 months of imports) in mid-November 2026.",
+        "The cedi's depreciation in 2026 widened to 10.6% by November."
       ],
       "contact_email_subject": "Ghana Gateway Guide"
     },
@@ -5434,7 +5497,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=greece",
       "content_slug": "greece",
       "tagline": "A euro-area turnaround story with record foreign investment and fast-falling debt.",
-      "waverley_view": "Greece attracted a record €12.6 billion of foreign direct investment in 2025, runs a primary surplus of 4.9% of GDP and won rating upgrades in September 2026 as debt falls rapidly. Debt still at 146.1% of GDP and inflation of 5.1% call for careful planning, but energy, real estate and infrastructure opportunities make it a compelling Mediterranean base.",
+      "waverley_view": "Greece attracted a record €12.6 billion of foreign direct investment in 2025, runs a primary surplus of 4.9% of GDP and won rating upgrades in September 2026 as debt falls rapidly. Debt still at 146.1% of GDP and inflation of 4.5% call for careful planning, but energy, real estate and infrastructure opportunities make it a compelling Mediterranean base.",
       "best_suited": [
         "Real estate and hospitality",
         "Energy and offshore exploration",
@@ -5448,8 +5511,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "1.9%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "2.0%",
+          "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
           "value": "€12.6bn",
@@ -5475,7 +5538,7 @@
       ],
       "what_to_watch": [
         "Public debt remains the highest in the EU at 146.1% of GDP in 2025, although it is projected to fall to 128.8% in 2027",
-        "Inflation reached 5.1% in September 2026, above the euro-area average, adding to wage and energy costs",
+        "Inflation eased to 4.5% in November 2026 but remains above the euro-area average, adding to wage and energy costs",
         "A general election is expected in spring 2027, with a reshaped opposition"
       ],
       "related_guides": [
@@ -5496,8 +5559,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=croatia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 2.0% year-on-year in the third quarter of 2026.",
+        "Inflation eased to 4.5% in November 2026 from 5.7% in October."
+      ],
       "contact_email_subject": "Greece Gateway Guide"
     },
     {
@@ -5645,10 +5711,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=saint-martin"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual consumer price inflation eased to 1.7% in August 2026 (INSEE), from 2.0% in June 2026.",
-        "Other guide figures were reconfirmed in the November 2026 review."
+        "Annual consumer price inflation was 2.7% in October 2026 (INSEE), up from 1.7% in August 2026.",
+        "Other guide figures are unchanged since the November 2026 update."
       ],
       "contact_email_subject": "Guadeloupe Gateway Guide"
     },
@@ -5681,8 +5747,8 @@
           "label": "Preliminary FDI inflows in 2025"
         },
         {
-          "value": "$32.7bn",
-          "label": "Record international reserves, end-June 2026"
+          "value": "$32.9bn",
+          "label": "Record international reserves, end-September 2026"
         },
         {
           "value": "~27%",
@@ -5721,8 +5787,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=belize"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "International reserves rose to $32.9 billion at end-September 2026, from $32.7 billion at end-June (Banco de Guatemala).",
+        "Inflation eased to 4.38% in October 2026, within the 3–5% target band.",
+        "The Monetary Board held the policy rate at 3.50% on 25 November 2026."
+      ],
       "contact_email_subject": "Guatemala Gateway Guide"
     },
     {
@@ -6072,7 +6142,7 @@
         "Port and logistics around Puerto Cortés, where the terminal operator announced a $100 million investment in 2026"
       ],
       "what_to_watch": [
-        "High electricity costs and supply interruptions raise operating costs, and inflation reached 6.3% in September 2026",
+        "High electricity costs and supply interruptions raise operating costs, and inflation reached 6.98% in October 2026",
         "The US State Department cites corruption and inconsistent incentives, and disputes over the repealed ZEDE regime remain in arbitration",
         "Crime raises business costs, though the homicide rate fell to a 20-year low of 26.8 per 100,000 in 2024"
       ],
@@ -6094,9 +6164,9 @@
           "url": "https://www.lordwaverley.com/guide.html?country=mexico"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation rose to 6.3% in September 2026, from 6.2% in August.",
+        "Inflation rose to 6.98% in October 2026, driven by fuel prices (Banco Central de Honduras).",
         "The central bank's policy rate remains at 6.0% after the September 2026 increase."
       ],
       "contact_email_subject": "Honduras Gateway Guide"
@@ -6122,8 +6192,8 @@
           "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
-          "value": "1.6%",
-          "label": "Inflation, September 2026"
+          "value": "2.2%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "5.50%",
@@ -6166,8 +6236,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bulgaria"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation was 2.2% in November 2026, up from 1.6% in September.",
+        "The Magyar Nemzeti Bank kept its base rate at 5.50% in November 2026."
+      ],
       "contact_email_subject": "Hungary Gateway Guide"
     },
     {
@@ -6177,7 +6250,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=iceland",
       "content_slug": "iceland",
       "tagline": "A renewable-powered North Atlantic economy with EEA access and a growing data-centre industry.",
-      "waverley_view": "Iceland's 2027 budget targets the first treasury surplus in eight years, S&P has moved its A+ rating to positive outlook and data-centre investment is at a record high, backed by new hydro, geothermal and wind capacity. Inflation of 5.9%, a policy rate of 8% and ownership limits in fisheries, energy and aviation call for careful planning, but the EEA Agreement gives stable access to European markets.",
+      "waverley_view": "Iceland's 2027 budget targets the first treasury surplus in eight years, S&P has moved its A+ rating to positive outlook and data-centre investment is at a record high, backed by new hydro, geothermal and wind capacity. Inflation of 5.8%, a policy rate of 8% and ownership limits in fisheries, energy and aviation call for careful planning, but the EEA Agreement gives stable access to European markets.",
       "best_suited": [
         "Data centres and AI infrastructure",
         "Renewable energy and engineering",
@@ -6191,8 +6264,8 @@
           "label": "IMF GDP growth projection, 2026"
         },
         {
-          "value": "5.9%",
-          "label": "Inflation, October 2026"
+          "value": "5.8%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "8%",
@@ -6219,7 +6292,7 @@
       "what_to_watch": [
         "Foreign ownership is legally capped in fisheries, energy rights are reserved to Icelandic and EEA persons, and non-EEA airline ownership is limited to 49%",
         "Voters rejected reopening EU membership talks in August 2026, so market access rests on the EEA Agreement",
-        "Inflation of 5.9% and a policy rate of 8% raise financing costs; the next rate decision is on 18 November 2026"
+        "Inflation of 5.8% and a policy rate of 8% raise financing costs; track the Central Bank of Iceland's rate decisions"
       ],
       "related_guides": [
         {
@@ -6235,8 +6308,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=finland"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 5.8% in November 2026 from 5.9% in October.",
+        "Inflation references across the guide now reflect the latest Statistics Iceland data."
+      ],
       "contact_email_subject": "Iceland Gateway Guide"
     },
     {
@@ -6246,7 +6322,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=india",
       "content_slug": "india",
       "tagline": "The fastest-growing major economy, combining scale, record investment inflows and a steadily expanding trade-agreement network.",
-      "waverley_view": "India grew 7.7% in FY2025-26 with record gross FDI of $94.5 billion, deep talent pools and reforms including the Labour Codes and the UK trade agreement now in force. Dependence on imported energy is the main consideration, cushioned by a current account deficit of just 0.5% of GDP and reserves of $721 billion.",
+      "waverley_view": "India grew 7.7% in FY2025-26 with record gross FDI of $94.5 billion, deep talent pools and reforms including the Labour Codes and the UK trade agreement now in force. Dependence on imported energy is the main consideration, cushioned by a current account deficit of just 0.5% of GDP and reserves of $699 billion.",
       "best_suited": [
         "Technology and capability-centre investors",
         "Electronics and pharmaceutical manufacturers",
@@ -6260,20 +6336,20 @@
           "label": "GDP growth, FY2025-26"
         },
         {
-          "value": "7.8%",
-          "label": "GDP growth, April–June 2026"
+          "value": "7.9%",
+          "label": "GDP growth, July–September 2026"
         },
         {
           "value": "$94.5bn",
           "label": "Record gross FDI inflows, FY2025-26"
         },
         {
-          "value": "$721bn",
-          "label": "Foreign exchange reserves, mid-October 2026"
+          "value": "$699bn",
+          "label": "Foreign exchange reserves, end-November 2026"
         },
         {
-          "value": "5.54%",
-          "label": "Retail inflation, September 2026"
+          "value": "6.1%",
+          "label": "Retail inflation, October 2026"
         },
         {
           "value": "$863bn",
@@ -6287,7 +6363,7 @@
       ],
       "what_to_watch": [
         "Around 88.7% of crude oil is imported, so the West Asia conflict has raised import costs",
-        "The rupee is around 6% weaker against the dollar in 2026, and the repo rate rose to 5.50%",
+        "The rupee is around 6% weaker against the dollar in 2026, and the repo rate rose to 6.00% in December 2026",
         "Approvals span central and state authorities, and some sectors retain FDI caps or screening for land-border investors"
       ],
       "related_guides": [
@@ -6308,10 +6384,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=pakistan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Foreign exchange reserves updated to $721 billion in mid-October 2026.",
-        "Repo rate confirmed at 5.50% following the RBI's 7 October 2026 decision."
+        "The RBI raised the repo rate by 50 basis points to 6.00% on 4 December 2026 and now projects 7.5% growth for FY2026-27.",
+        "GDP grew 7.9% in July–September 2026, after 7.8% in April–June.",
+        "Retail inflation rose to 6.1% in October 2026.",
+        "Foreign exchange reserves were $699 billion at the end of November 2026."
       ],
       "contact_email_subject": "India Gateway Guide"
     },
@@ -6322,7 +6400,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=indonesia",
       "content_slug": "indonesia",
       "tagline": "South-East Asia's largest economy, offering scale, steady growth and a resource-rich industrialisation story led by downstream processing.",
-      "waverley_view": "Indonesia has sustained growth above 5%, accelerating to 5.45% in the first half of 2026 and 5.47% in Q3, with strong foreign investment, licensing reforms and new trade arrangements with the United States and EU. Rupiah volatility and rating-agency attention to fiscal predictability are the main considerations, met by Bank Indonesia tightening, the 3% deficit ceiling and reserves of $146.3 billion.",
+      "waverley_view": "Indonesia has sustained growth above 5%, accelerating to 5.45% in the first half of 2026 and 5.47% in Q3, with strong foreign investment, licensing reforms and new trade arrangements with the United States and EU. Rupiah volatility and rating-agency attention to fiscal predictability are the main considerations, met by Bank Indonesia tightening, the 3% deficit ceiling and reserves of $146.8 billion.",
       "best_suited": [
         "Mineral processing and battery supply chains",
         "Data-centre and digital infrastructure",
@@ -6344,12 +6422,12 @@
           "label": "Realised investment, first half 2026"
         },
         {
-          "value": "$146.3bn",
+          "value": "$146.8bn",
           "label": "Reserves, 5.3 months of imports, 2026"
         },
         {
-          "value": "3.23%",
-          "label": "Inflation, October 2026"
+          "value": "3.01%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "$7.25bn",
@@ -6384,11 +6462,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=australia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP grew 5.47% year on year in Q3 2026.",
-        "Inflation eased to 3.23% in October 2026.",
-        "Bank Indonesia held the BI-Rate at 5.75% in October 2026."
+        "Bank Indonesia raised the BI-Rate by 25 basis points to 6.00% in November 2026.",
+        "Inflation eased to 3.01% in November 2026.",
+        "Reserves rose to $146.8 billion at end-October 2026, covering 5.3 months of imports."
       ],
       "contact_email_subject": "Indonesia Gateway Guide"
     },
@@ -6592,7 +6670,7 @@
       "what_to_watch": [
         "New data centres must supply their own generation or storage and source at least 80% renewable power to connect to the grid",
         "US tariffs on EU goods, including medicines capped at 15%, affect Ireland's largest export market",
-        "Large groups pay a 15% minimum tax under Pillar Two, and inflation reached 4.0% in October 2026"
+        "Large groups pay a 15% minimum tax under Pillar Two, and inflation was 4.0% in November 2026"
       ],
       "related_guides": [
         {
@@ -6608,8 +6686,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=luxembourg"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation was 4.0% in November 2026 (flash estimate), easing from 4.2% in October.",
+        "The ECB deposit rate remains 2.50%."
+      ],
       "contact_email_subject": "Ireland Gateway Guide"
     },
     {
@@ -6691,7 +6772,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=italy",
       "content_slug": "italy",
       "tagline": "A world-class manufacturing economy at the heart of the Mediterranean, with fast-track incentives in the South.",
-      "waverley_view": "Italy rose to ninth in Europe for investor attractiveness in 2025, backed by a €194.4 billion Recovery Plan and a Single Special Economic Zone in the South that authorised about €27.5 billion of investment in its first 19 months. Public debt of 137.1% of GDP, inflation of 5.4% driven by energy and new taxes on financial firms call for careful planning, but manufacturing depth, energy-transition needs and southern incentives offer strong opportunities.",
+      "waverley_view": "Italy rose to ninth in Europe for investor attractiveness in 2025, backed by a €194.4 billion Recovery Plan and a Single Special Economic Zone in the South that authorised about €27.5 billion of investment in its first 19 months. Public debt of 137.1% of GDP, inflation of 5.5% driven by energy and new taxes on financial firms call for careful planning, but manufacturing depth, energy-transition needs and southern incentives offer strong opportunities.",
       "best_suited": [
         "Advanced manufacturing and machinery",
         "Renewable energy and efficiency",
@@ -6721,18 +6802,18 @@
           "label": "Public debt to GDP, 2025"
         },
         {
-          "value": "5.4%",
-          "label": "Inflation, October 2026"
+          "value": "5.5%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
         "Industrial, logistics and energy projects in the South using the ZES Unica single authorisation and investment tax credits",
-        "Renewables, grids and energy-efficiency investment as Italy responds to energy prices up 31.4% year-on-year",
+        "Renewables, grids and energy-efficiency investment as Italy responds to non-regulated energy prices up 30.4% year-on-year",
         "Manufacturing, data-centre and digital investment in Lombardy and the North, alongside acquisitions of quality family-owned businesses"
       ],
       "what_to_watch": [
         "Italy remains in the EU excessive deficit procedure, and the 2027 budget plans a 3.4% deficit with higher taxes on banks, insurers and share trading",
-        "Inflation reached 5.4% in October 2026 on energy costs, raising input and wage pressures",
+        "Inflation was 5.5% in November 2026 on energy costs, raising input and wage pressures",
         "Acquisitions in strategic sectors require Golden Power notification, and a general election is due in 2027"
       ],
       "related_guides": [
@@ -6753,8 +6834,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=tunisia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation was 5.5% in November 2026 (provisional), unchanged from October.",
+        "Core inflation eased to 1.8% and non-regulated energy prices were up 30.4% year-on-year.",
+        "The ECB deposit rate remains 2.50%."
+      ],
       "contact_email_subject": "Italy Gateway Guide"
     },
     {
@@ -6826,8 +6911,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=liberia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The BCEAO held its policy rate at 3.00% on 2 December 2026.",
+        "Other figures in the guide are unchanged from the October 2026 edition."
+      ],
       "contact_email_subject": "Ivory Coast Gateway Guide"
     },
     {
@@ -6859,8 +6947,8 @@
           "label": "Estimated public debt to GDP, end-March 2026"
         },
         {
-          "value": "8.6%",
-          "label": "Inflation, September 2026"
+          "value": "8.2%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$8.8bn",
@@ -6878,7 +6966,7 @@
       ],
       "what_to_watch": [
         "The island remains exposed to Atlantic storms, so climate-resilient design and insurance are essential",
-        "Fiscal rules were suspended after the hurricane, and inflation rose to 8.6% with the policy rate at 6.0%",
+        "Fiscal rules were suspended after the hurricane, and inflation was 8.2% in October 2026 with the policy rate at 6.5%",
         "Commercial cases can take years to resolve, and crime remains a business-cost consideration despite a 42% fall in murders"
       ],
       "related_guides": [
@@ -6899,8 +6987,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=cayman-islands"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 8.2% in October 2026 from 8.6% in September.",
+        "The Bank of Jamaica raised its policy rate to 6.5% in November 2026.",
+        "The Bank now expects inflation to return to its target range by late 2027."
+      ],
       "contact_email_subject": "Jamaica Gateway Guide"
     },
     {
@@ -6924,8 +7016,8 @@
           "label": "Real GDP growth, 2025"
         },
         {
-          "value": "1.4%",
-          "label": "Annualised GDP growth, Q2 2026"
+          "value": "2.2%",
+          "label": "Core-core inflation, October 2026"
         },
         {
           "value": "53.3 trillion yen",
@@ -6968,8 +7060,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=taiwan"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Core-core inflation updated to 2.2% in October 2026.",
+        "Third-quarter 2026 output eased by 0.8% annualised in revised data.",
+        "The Bank of Japan held its policy rate at 1.25% in October 2026."
+      ],
       "contact_email_subject": "Japan Gateway Guide"
     },
     {
@@ -7001,8 +7097,8 @@
           "label": "Reserves, end-June 2026, 8.6 months of imports"
         },
         {
-          "value": "2.0%",
-          "label": "Inflation, first half of 2026"
+          "value": "2.2%",
+          "label": "Inflation, January–August 2026"
         },
         {
           "value": "160.8%",
@@ -7041,8 +7137,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=israel"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The Central Bank of Jordan raised its policy rates by 25 basis points to 6.00% in September 2026.",
+        "Inflation averaged 2.2% in the first eight months of 2026."
+      ],
       "contact_email_subject": "Jordan Gateway Guide"
     },
     {
@@ -7078,8 +7177,8 @@
           "label": "Share of Central Asia's greenfield investment, 2025"
         },
         {
-          "value": "~$139bn",
-          "label": "Reserves and National Fund assets"
+          "value": "~$131bn",
+          "label": "Reserves and National Fund assets, October 2026"
         },
         {
           "value": "180m+",
@@ -7114,10 +7213,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=turkmenistan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP growth updated to 4.2% for January–September 2026, from 4.1% for January–July.",
-        "Construction, manufacturing, transport and trade led growth over the first nine months of 2026."
+        "Gross international reserves were $64.3 billion at end-October 2026.",
+        "Combined reserves and National Fund assets stood at about $131 billion in October 2026."
       ],
       "contact_email_subject": "Kazakhstan Gateway Guide"
     },
@@ -7128,7 +7227,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=kenya",
       "content_slug": "kenya",
       "tagline": "East Africa's diversified growth and technology hub, with record FDI and a growing pipeline of infrastructure partnerships.",
-      "waverley_view": "Kenya offers diversified growth around 5%, record FDI of $3.2bn, a stable shilling, reserves of 5.9 months of imports and a Moody's upgrade in January 2026. High public debt is the central consideration, and the government's shift towards privatisation proceeds, a National Infrastructure Fund and public-private partnerships is itself the main opening for private capital.",
+      "waverley_view": "Kenya offers diversified growth around 5%, record FDI of $3.2bn, a stable shilling, reserves of 5.4 months of imports and a Moody's upgrade in January 2026. High public debt is the central consideration, and the government's shift towards privatisation proceeds, a National Infrastructure Fund and public-private partnerships is itself the main opening for private capital.",
       "best_suited": [
         "Technology, fintech and finance",
         "Geothermal, wind and solar",
@@ -7150,16 +7249,16 @@
           "label": "Record FDI in 2025, up about 38%"
         },
         {
-          "value": "$14.7bn",
-          "label": "Reserves, 5.9 months of import cover, 2026"
+          "value": "$13.6bn",
+          "label": "Reserves, 5.4 months of import cover, December 2026"
         },
         {
           "value": "~63%",
           "label": "Public debt to GDP, July 2026"
         },
         {
-          "value": "7.3%",
-          "label": "Inflation, October 2026"
+          "value": "7.6%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -7190,8 +7289,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=somalia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 7.6% in November 2026, just above the 7.5% upper bound of the target range.",
+        "Foreign exchange reserves stood at $13.6 billion, 5.4 months of import cover, on 3 December 2026.",
+        "The policy rate remains 8.75% ahead of the Central Bank of Kenya's 9 December meeting."
+      ],
       "contact_email_subject": "Kenya Gateway Guide"
     },
     {
@@ -7201,7 +7304,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=kosovo",
       "content_slug": "kosovo",
       "tagline": "A young, low-tax, euro-using economy in the heart of the Western Balkans, with strong diaspora links.",
-      "waverley_view": "Kosovo grew 4.06% year-on-year in the second quarter of 2026, has public debt of just 17.5% of GDP and a 10% corporate tax, and now has a government and president in place after a long deadlock. Incomplete recognition and inflation of 7.8% need careful handling, but up to €882 million in EU Growth Plan funding, renewable-energy auctions and diaspora investment create real opportunities.",
+      "waverley_view": "Kosovo grew 4.06% year-on-year in the second quarter of 2026, has public debt of just 17.5% of GDP and a 10% corporate tax, and now has a government and president in place after a long deadlock. Incomplete recognition and inflation of 7.1% need careful handling, but up to €882 million in EU Growth Plan funding, renewable-energy auctions and diaspora investment create real opportunities.",
       "best_suited": [
         "Renewable energy and storage",
         "ICT and business services",
@@ -7243,7 +7346,7 @@
       "what_to_watch": [
         "Kosovo is not recognised by Serbia or several EU members, including Spain, Greece and Romania, so take legal advice on contracts and markets",
         "The opposition has challenged the new government at the Constitutional Court, and EU funds depend on reform progress",
-        "Inflation reached 7.8% in September 2026, led by transport and energy costs"
+        "Inflation was 7.1% in October 2026, led by transport and energy costs"
       ],
       "related_guides": [
         {
@@ -7263,8 +7366,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=serbia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 7.1% in October 2026 from 7.8% in September.",
+        "Transport prices were up 21.5% year-on-year in October 2026."
+      ],
       "contact_email_subject": "Kosovo Gateway Guide"
     },
     {
@@ -7376,7 +7482,7 @@
         },
         {
           "value": "10.8%",
-          "label": "Inflation, October 2026"
+          "label": "Inflation, November 2026"
         },
         {
           "value": "1,860 MW",
@@ -7411,10 +7517,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=china"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 10.8% in October 2026, from 12.2% in September.",
-        "The National Bank held its policy rate at 12% in October 2026."
+        "Annual inflation was 10.8% in November 2026, down from 12.2% in September.",
+        "The National Bank held its policy rate at 12% at the end of November 2026.",
+        "Gross international reserves were about $8.0 billion at end-October 2026."
       ],
       "contact_email_subject": "Kyrgyzstan Gateway Guide"
     },
@@ -7456,7 +7563,7 @@
         },
         {
           "value": "7.7%",
-          "label": "Inflation, October 2026"
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -7487,10 +7594,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=china"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation figure updated to 7.7% for October 2026, from the Lao Statistics Bureau.",
-        "The central bank continues to target 2026 inflation below 7%."
+        "Inflation held at 7.7% in November 2026, according to the Lao Statistics Bureau.",
+        "Other guide figures were reviewed in December 2026 and left unchanged."
       ],
       "contact_email_subject": "Laos Gateway Guide"
     },
@@ -7562,7 +7669,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "On 17 November 2026 the Saeima approved Andris Kulbergs' second government.",
-        "The new coalition joins the United List and the National Alliance."
+        "The new coalition joins the United List and the National Alliance.",
+        "Annual inflation was 3.5% in November 2026, up from 3.2% in September."
       ],
       "contact_email_subject": "Latvia Gateway Guide"
     },
@@ -7865,7 +7973,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=liechtenstein",
       "content_slug": "liechtenstein",
       "tagline": "An AAA-rated Alpine financial and high-tech manufacturing centre with access to both the EU and Swiss markets.",
-      "waverley_view": "Liechtenstein combines EEA membership with the Swiss franc and customs area, a 12.5% corporate tax, no national debt and a financial centre with CHF 538 billion in client assets. US tariffs contributed to an estimated 3% fall in GDP in 2025, but a 15% tariff deal, deep fiscal reserves and very low inflation support a return to growth.",
+      "waverley_view": "Liechtenstein combines EEA membership with the Swiss franc and customs area, a 12.5% corporate tax, no national debt and a financial centre with CHF 538 billion in client assets. US tariffs contributed to an estimated 3% fall in GDP in 2025, but a 15% tariff deal, deep fiscal reserves and low inflation support a return to growth.",
       "best_suited": [
         "Private banking and asset management",
         "Precision and medical-technology manufacturing",
@@ -7922,8 +8030,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=luxembourg"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Swiss franc-area inflation, which applies in Liechtenstein, was 1.4% in November 2026, up from 0.3% in March.",
+        "Other figures are unchanged from the November 2026 edition."
+      ],
       "contact_email_subject": "Liechtenstein Gateway Guide"
     },
     {
@@ -7974,7 +8085,7 @@
       ],
       "what_to_watch": [
         "Lithuania borders Belarus and Russia's Kaliningrad region, both under extensive EU sanctions, so any dealings there need sanctions advice",
-        "Inflation reached 6.7% in September 2026 and the ECB deposit rate is now 2.50%, raising costs",
+        "Inflation was 6.7% in October 2026 and the ECB deposit rate is now 2.50%, raising costs",
         "Corporate tax rose to 17% in 2026 and debt is forecast to climb to 44.6% of GDP as defence spending grows"
       ],
       "related_guides": [
@@ -7991,8 +8102,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=poland"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation held at 6.7% in October 2026, matching September.",
+        "The ECB deposit rate remains 2.50%."
+      ],
       "contact_email_subject": "Lithuania Gateway Guide"
     },
     {
@@ -8028,8 +8142,8 @@
           "label": "GDP growth, Q2 2026 (year-on-year)"
         },
         {
-          "value": "2.7%",
-          "label": "Inflation, October 2026"
+          "value": "2.0%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "15%",
@@ -8060,8 +8174,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=liechtenstein"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 2.0% in November 2026 from 2.7% in October.",
+        "The proposed cut in corporate income tax to 15% from 2027 is still awaiting parliamentary adoption with the 2027 budget."
+      ],
       "contact_email_subject": "Luxembourg Gateway Guide"
     },
     {
@@ -8071,7 +8188,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=madagascar",
       "content_slug": "madagascar",
       "tagline": "An island economy with world-class minerals, high-value crops and tourism assets, supported by an on-track IMF programme during a political transition.",
-      "waverley_view": "Madagascar offers nickel, cobalt, ilmenite and rare earths, vanilla and tourism assets, rising FDI and reserves of around seven months of imports, with the IMF completing its programme reviews in September 2026. A military-led transition has governed since October 2025 and the African Union has suspended the country, so investors take legal advice on counterparties and contract terms and position for elections planned in 2027.",
+      "waverley_view": "Madagascar offers nickel, cobalt, ilmenite and rare earths, vanilla and tourism assets, rising FDI and reserves of around six months of imports, with the IMF completing its programme reviews in September 2026. A military-led transition has governed since October 2025 and the African Union has suspended the country, so investors take legal advice on counterparties and contract terms and position for elections planned in 2027.",
       "best_suited": [
         "Mining and critical minerals",
         "Renewable energy and infrastructure",
@@ -8093,8 +8210,8 @@
           "label": "FDI inflows in 2025, up from $231m"
         },
         {
-          "value": "$3.68bn",
-          "label": "Gross reserves, end-June 2026"
+          "value": "$3.60bn",
+          "label": "Gross reserves, November 2026 central bank assessment"
         },
         {
           "value": "9.3%",
@@ -8133,8 +8250,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=mozambique"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Gross reserves stood at $3.60 billion, around six months of imports, in the central bank's November 2026 assessment.",
+        "Other figures in the guide are unchanged from the October 2026 edition."
+      ],
       "contact_email_subject": "Madagascar Gateway Guide"
     },
     {
@@ -8158,8 +8278,8 @@
           "label": "IMF projected GDP growth, 2026"
         },
         {
-          "value": "19.4%",
-          "label": "Inflation, September 2026, down from 28.7%"
+          "value": "18.6%",
+          "label": "Inflation, October 2026, down from 28.7%"
         },
         {
           "value": "$220m",
@@ -8202,11 +8322,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=tanzania"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 19.4% in September 2026 from 20.0% in August.",
-        "Reserves remained at 2.4 months of import cover in July 2026.",
-        "The Reserve Bank held its policy rate at 24% in October 2026."
+        "Inflation eased to 18.6% in October 2026 from 19.4% in September.",
+        "The Reserve Bank held its policy rate at 24% at its October 2026 meeting."
       ],
       "contact_email_subject": "Malawi Gateway Guide"
     },
@@ -8217,7 +8336,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=malaysia",
       "content_slug": "malaysia",
       "tagline": "One of Asia's strongest-performing open economies, with exceptional investment momentum in semiconductors, data centres and advanced manufacturing.",
-      "waverley_view": "Malaysia combines growth of 5.7% in the first half of 2026, low inflation, 76 consecutive monthly trade surpluses and a modern incentive framework, with approved investment up 11.7%. Keeping power, water and skills in step with the data-centre boom is the main consideration, addressed through grid investment, new generation and sustainability guidelines that create opportunities in their own right.",
+      "waverley_view": "Malaysia combines growth of 5.6% in the first nine months of 2026, low inflation, 76 consecutive monthly trade surpluses and a modern incentive framework, with approved investment up 11.7%. Keeping power, water and skills in step with the data-centre boom is the main consideration, addressed through grid investment, new generation and sustainability guidelines that create opportunities in their own right.",
       "best_suited": [
         "Semiconductor and electronics firms",
         "Hyperscalers and data-centre developers",
@@ -8227,24 +8346,24 @@
       ],
       "key_figures": [
         {
-          "value": "5.7%",
-          "label": "GDP growth, first half 2026"
+          "value": "5.6%",
+          "label": "GDP growth, first nine months 2026"
         },
         {
-          "value": "6.0%",
-          "label": "GDP growth, Q2 2026"
+          "value": "5.5%",
+          "label": "GDP growth, Q3 2026"
         },
         {
           "value": "RM65.9bn",
           "label": "FDI inflows in 2025, up 41.2%"
         },
         {
-          "value": "$132bn",
-          "label": "International reserves, 4.7 months of imports"
+          "value": "$131.3bn",
+          "label": "International reserves, end-November 2026"
         },
         {
-          "value": "1.8%",
-          "label": "Inflation, September 2026"
+          "value": "1.9%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "RM218.5bn",
@@ -8279,10 +8398,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=brunei"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 1.8% in September 2026.",
-        "Bank Negara Malaysia held the overnight policy rate at 2.75% at its November 2026 meeting."
+        "GDP grew 5.5% in Q3 2026, giving 5.6% for the first nine months.",
+        "Inflation edged up to 1.9% in October 2026.",
+        "International reserves stood at $131.3 billion at end-November 2026."
       ],
       "contact_email_subject": "Malaysia Gateway Guide"
     },
@@ -8314,8 +8434,8 @@
           "label": "Tourism earnings, 2025"
         },
         {
-          "value": "$686.8m",
-          "label": "Gross reserves, end-June 2026"
+          "value": "$599.2m",
+          "label": "Gross reserves, end-October 2026"
         },
         {
           "value": "~130%",
@@ -8346,8 +8466,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=india"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Gross reserves were $599.2 million at the end of October 2026, down from $686.8 million at the end of June.",
+        "Reserve figures updated throughout the guide and card."
+      ],
       "contact_email_subject": "Maldives Gateway Guide"
     },
     {
@@ -8456,8 +8579,8 @@
           "label": "Public debt to GDP, 2026 forecast"
         },
         {
-          "value": "2.4%",
-          "label": "Inflation, September 2026"
+          "value": "2.3%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "51.8%",
@@ -8488,8 +8611,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=tunisia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 2.3% in October 2026 from 2.4% in September.",
+        "The ECB deposit rate remains 2.50%."
+      ],
       "contact_email_subject": "Malta Gateway Guide"
     },
     {
@@ -8521,8 +8647,8 @@
           "label": "GDP growth in volume, 2025"
         },
         {
-          "value": "1.9%",
-          "label": "Inflation, September 2026"
+          "value": "2.7%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "12.8%",
@@ -8561,10 +8687,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=french-guiana"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation was 1.9% in September 2026, compared with 2.0% in June.",
-        "Other key figures are unchanged since the October 2026 edition."
+        "Annual inflation was 2.7% in October 2026 (INSEE), up from 1.9% in September 2026.",
+        "Other key figures are unchanged since the November 2026 update."
       ],
       "contact_email_subject": "Martinique Gateway Guide"
     },
@@ -8692,7 +8818,7 @@
       ],
       "what_to_watch": [
         "Public debt of about 87.8% of GDP is above the 80% anchor, with a negative outlook from Moody's",
-        "Inflation rose to 5.7% in September 2026, above the central bank's 2–5% target range",
+        "Inflation rose to 6.4% in October 2026, above the central bank's 2–5% target range",
         "The 2026–27 Budget raised some taxes and tightened occupation permit criteria, and property purchases by non-citizens need approval"
       ],
       "related_guides": [
@@ -8713,8 +8839,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=south-africa"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 6.4% in October 2026 from 5.7% in September.",
+        "The Bank of Mauritius raised its Key Rate by 25 basis points to 5% in November 2026."
+      ],
       "contact_email_subject": "Mauritius Gateway Guide"
     },
     {
@@ -8750,8 +8879,8 @@
           "label": "Record international reserves, August 2026"
         },
         {
-          "value": "3.45%",
-          "label": "Inflation, September 2026"
+          "value": "3.75%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "34 GW",
@@ -8786,10 +8915,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=honduras"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP grew 0.9% quarter-on-quarter in Q3 2026 and 3.2% year-on-year, according to the preliminary estimate.",
-        "Banco de México cut its policy rate to 6.25% in November 2026."
+        "Annual inflation rose to 3.75% in October 2026 from 3.45% in September, still within Banco de México's target range.",
+        "The policy rate remains 6.25% after the November 2026 cut."
       ],
       "contact_email_subject": "Mexico Gateway Guide"
     },
@@ -8800,7 +8929,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=moldova",
       "content_slug": "moldova",
       "tagline": "A low-tax EU candidate on the Romanian border, with accession talks opened and strong EU support.",
-      "waverley_view": "Moldova opened EU accession negotiations in June 2026, combines a 12% corporate tax with a 7% IT park regime and is receiving €1.9 billion of EU Growth Plan support, with €661 million made available so far. Inflation of 6.96%, a 9% base rate and energy security call for careful planning, but free zones, state aid and its position between the EU and Ukraine make it an attractive export and logistics base.",
+      "waverley_view": "Moldova opened EU accession negotiations in June 2026, combines a 12% corporate tax with a 7% IT park regime and is receiving €1.9 billion of EU Growth Plan support, with €661 million made available so far. Inflation of 10.8%, an 11% base rate and energy security call for careful planning, but free zones, state aid and its position between the EU and Ukraine make it an attractive export and logistics base.",
       "best_suited": [
         "Export manufacturing",
         "IT and software services",
@@ -8826,8 +8955,8 @@
           "label": "Corporate income tax"
         },
         {
-          "value": "9%",
-          "label": "National Bank base rate, September 2026"
+          "value": "11%",
+          "label": "National Bank base rate, November 2026"
         },
         {
           "value": "€1.9bn",
@@ -8840,7 +8969,7 @@
         "Renewables, storage and interconnection projects co-financed by the EU Growth Plan and development lenders"
       ],
       "what_to_watch": [
-        "Inflation reached 6.96% in August 2026 and the base rate rose to 9%, raising borrowing costs",
+        "Inflation reached 10.8% in October 2026 and the base rate rose to 11%, raising borrowing costs",
         "The Transnistrian region is outside government control and its gas supply is under temporary arrangements to end-2026",
         "Political turnover in 2026 and opposition challenges to the President call for close monitoring of reform delivery"
       ],
@@ -8862,8 +8991,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bulgaria"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "National Bank base rate raised to 11% in November 2026, from 9%.",
+        "Annual inflation rose to 10.8% in October 2026."
+      ],
       "contact_email_subject": "Moldova Gateway Guide"
     },
     {
@@ -8942,7 +9074,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=mongolia",
       "content_slug": "mongolia",
       "tagline": "One of Asia's fastest-growing economies, powered by a copper-led mining upswing and widening trade routes.",
-      "waverley_view": "Mongolia grew 7.7% in the first half of 2026 as Oyu Tolgoi ramped up, lifting exports by 51.2% and reserves to $8.9 billion, and long-term agreements with Rio Tinto and Orano show stable partnerships are achievable. Concentration on China and imported fuel are the main considerations, managed through stabilisation certificates, the new Mongol Refinery, rail links and wider trade agreements.",
+      "waverley_view": "Mongolia grew 7.7% in the first half of 2026 as Oyu Tolgoi ramped up, lifting exports by 51.2% and reserves to $8.8 billion, and long-term agreements with Rio Tinto and Orano show stable partnerships are achievable. Concentration on China and imported fuel are the main considerations, managed through stabilisation certificates, the new Mongol Refinery, rail links and wider trade agreements.",
       "best_suited": [
         "Mining and mining services",
         "Rail and logistics investors",
@@ -8964,12 +9096,12 @@
           "label": "Cumulative FDI since 1990"
         },
         {
-          "value": "$8.9bn",
-          "label": "Gross reserves, end-September 2026"
+          "value": "$8.8bn",
+          "label": "Gross reserves, end-October 2026"
         },
         {
-          "value": "12.9%",
-          "label": "Inflation, September 2026"
+          "value": "13.4%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$16.2bn",
@@ -8983,7 +9115,7 @@
       ],
       "what_to_watch": [
         "China takes 93.2% of exports, so earnings track commodity prices and border throughput",
-        "Nearly all refined fuel is imported, and inflation reached 12.9% in September 2026 with the policy rate at 12.5%",
+        "Nearly all refined fuel is imported, and inflation reached 13.4% in October 2026 with the policy rate at 12.5%",
         "Changes of government are frequent and investment rules are being revised, so stabilisation certificates are advisable"
       ],
       "related_guides": [
@@ -9000,8 +9132,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=japan"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 13.4% in October 2026, from 12.9% in September.",
+        "Gross reserves stood at $8.8 billion at end-October 2026.",
+        "The policy rate remains at 12.5% after the August 2026 increase."
+      ],
       "contact_email_subject": "Mongolia Gateway Guide"
     },
     {
@@ -9011,7 +9147,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=montenegro",
       "content_slug": "montenegro",
       "tagline": "The EU accession front-runner, offering a low-tax, euro-based gateway to the Adriatic and the Western Balkans.",
-      "waverley_view": "Montenegro has provisionally closed 21 of 33 EU negotiating chapters and targets membership in 2028, while offering corporate tax of 9–15% and use of the euro. A 4.3% budget deficit, a large current-account gap and inflation of 5.2% call for careful planning, but EU-funded infrastructure, the Port of Bar free zone and a growing tourism market create clear opportunities.",
+      "waverley_view": "Montenegro has provisionally closed 21 of 33 EU negotiating chapters and targets membership in 2028, while offering corporate tax of 9–15% and use of the euro. A 4.3% budget deficit, a large current-account gap and inflation of 5.9% call for careful planning, but EU-funded infrastructure, the Port of Bar free zone and a growing tourism market create clear opportunities.",
       "best_suited": [
         "Tourism and hospitality",
         "Real estate development",
@@ -9021,8 +9157,8 @@
       ],
       "key_figures": [
         {
-          "value": "3.8%",
-          "label": "GDP growth, Q2 2026 (year-on-year)"
+          "value": "4.9%",
+          "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
           "value": "21 of 33",
@@ -9052,7 +9188,7 @@
       ],
       "what_to_watch": [
         "The budget deficit reached 4.3% of GDP in 2025 and debt 64.3%, so tax and spending changes are possible",
-        "Inflation rose to 5.2% in September 2026, adding to wage and input costs",
+        "Inflation rose to 5.9% in October 2026, adding to wage and input costs",
         "Coalition tensions have slowed legislation at times, and parliamentary elections are due by 2027"
       ],
       "related_guides": [
@@ -9073,8 +9209,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bosnia-and-herzegovina"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP growth accelerated to 4.9% year-on-year in the third quarter of 2026.",
+        "Inflation rose to 5.9% in October 2026."
+      ],
       "contact_email_subject": "Montenegro Gateway Guide"
     },
     {
@@ -9157,7 +9296,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=morocco",
       "content_slug": "morocco",
       "tagline": "Africa's only investment-grade sovereign with S&P, an industrial export platform on Europe's doorstep with access to African markets.",
-      "waverley_view": "Morocco combines investment-grade standing, near-zero inflation, a deep automotive and aerospace base and FDI that nearly doubled in 2025. Water and youth employment are the main structural priorities, being addressed through a large desalination programme and the new government's jobs agenda, while activity linked to Western Sahara calls for specific legal advice.",
+      "waverley_view": "Morocco combines investment-grade standing, low inflation, a deep automotive and aerospace base and FDI that nearly doubled in 2025. Water and youth employment are the main structural priorities, being addressed through a large desalination programme and the new government's jobs agenda, while activity linked to Western Sahara calls for specific legal advice.",
       "best_suited": [
         "Automotive and aerospace manufacturing",
         "Battery supply chains",
@@ -9179,8 +9318,8 @@
           "label": "FDI inflows in 2025, up 91%"
         },
         {
-          "value": "0.5%",
-          "label": "Inflation, September 2026"
+          "value": "1.9%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "~67%",
@@ -9219,10 +9358,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=senegal"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation was 0.5% year-on-year in September 2026.",
-        "Bank Al-Maghrib held its policy rate at 2.25% in September 2026 and kept its 4.4% growth projection for 2026."
+        "Inflation rose to 1.9% year-on-year in October 2026.",
+        "Bank Al-Maghrib's policy rate remains 2.25% ahead of its December 2026 decision."
       ],
       "contact_email_subject": "Morocco Gateway Guide"
     },
@@ -9264,7 +9403,7 @@
         },
         {
           "value": "6.3%",
-          "label": "Inflation, September 2026"
+          "label": "Inflation, October 2026"
         }
       ],
       "top_opportunities": [
@@ -9295,10 +9434,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=zimbabwe"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 6.3% in September 2026.",
-        "The Banco de Moçambique held its policy rate at 9.25% in September 2026."
+        "Inflation held at 6.3% in October 2026.",
+        "The Banco de Moçambique held its policy rate at 9.25% on 30 November 2026."
       ],
       "contact_email_subject": "Mozambique Gateway Guide"
     },
@@ -9447,10 +9586,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=zambia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The Bank of Namibia raised the repo rate by 25 basis points to 7% in October 2026.",
-        "The central bank now forecasts inflation of around 4.2% for 2026 and 4% for 2027."
+        "Inflation rose to 5.6% in October 2026, from 5.4% in September, led by transport costs.",
+        "The repo rate remains at 7% following the October 2026 increase."
       ],
       "contact_email_subject": "Namibia Gateway Guide"
     },
@@ -9595,8 +9734,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=denmark"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 3.4% in November 2026, from 3.7% in October.",
+        "Energy prices were 11.0% higher year-on-year in November 2026."
+      ],
       "contact_email_subject": "Netherlands Gateway Guide"
     },
     {
@@ -9719,7 +9861,7 @@
         "Agribusiness and food processing using expanded trade access, including the India free trade agreement from October 2026"
       ],
       "what_to_watch": [
-        "Fuel prices lifted inflation to 4.1% before it eased to 3.7% in the September quarter, and the Official Cash Rate has risen to 2.75%, with further tightening possible",
+        "Fuel prices lifted inflation to 4.1% before it eased to 3.7% in the September quarter, and the Official Cash Rate has risen to 3%, with further tightening likely",
         "Farmland, residential land and fishing quota retain separate, more demanding consent pathways",
         "Declining domestic gas output and reliance on hydro can cause energy price volatility in dry years"
       ],
@@ -9740,7 +9882,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "Final results on 27 November 2026 left the National–ACT–NZ First bloc one seat short of a majority, with Opportunity holding the balance.",
-        "Prime Minister Christopher Luxon leads a caretaker government while coalition talks continue."
+        "Prime Minister Christopher Luxon leads a caretaker government while coalition talks continue.",
+        "Official Cash Rate raised by 25 basis points to 3% on 9 December 2026, with inflation projected to return to the 1–3% target band by mid-2027."
       ],
       "contact_email_subject": "New Zealand Gateway Guide"
     },
@@ -9895,8 +10038,8 @@
       "site_slug": "nigeria",
       "page_url": "https://www.lordwaverley.com/guide.html?country=nigeria",
       "content_slug": "nigeria",
-      "tagline": "Africa's most populous market and one of its clearest reform stories, with record reserves and a growing refining hub.",
-      "waverley_view": "Nigeria offers scale, a unified and stable currency market, reserves above $55 billion, falling inflation, an exit from the FATF grey list and an S&P upgrade. Borrowing costs, uneven power and regional security are the main considerations, each manageable through sound structuring, careful site selection and currency hedging ahead of the 2027 elections.",
+      "tagline": "Africa's most populous market and one of its clearest reform stories, with strong reserves and a growing refining hub.",
+      "waverley_view": "Nigeria offers scale, a unified and stable currency market, reserves above $54 billion, falling inflation, an exit from the FATF grey list and an S&P upgrade. Borrowing costs, uneven power and regional security are the main considerations, each manageable through sound structuring, careful site selection and currency hedging ahead of the 2027 elections.",
       "best_suited": [
         "Consumer goods, retail and fintech",
         "Midstream gas and refining",
@@ -9906,16 +10049,16 @@
       ],
       "key_figures": [
         {
-          "value": "4.43%",
-          "label": "GDP growth, Q2 2026"
+          "value": "4.99%",
+          "label": "GDP growth, Q3 2026"
         },
         {
-          "value": "14.63%",
-          "label": "Inflation, September 2026"
+          "value": "14.06%",
+          "label": "Inflation, October 2026"
         },
         {
-          "value": "$55.07bn",
-          "label": "Gross external reserves, early October 2026"
+          "value": "$54.02bn",
+          "label": "Gross external reserves, 17 November 2026"
         },
         {
           "value": "$10.37bn",
@@ -9936,7 +10079,7 @@
         "Power investment through new state electricity markets, plus manufacturing in free zones and the Lekki port corridor"
       ],
       "what_to_watch": [
-        "Local borrowing costs remain high, with the policy rate at 23% in September 2026",
+        "Local borrowing costs remain high, with the policy rate held at 23% in November 2026",
         "Grid supply is uneven and security conditions vary by region",
         "Portfolio flows made up 95% of Q1 2026 inflows, and general elections are due in 2027"
       ],
@@ -9958,8 +10101,13 @@
           "url": "https://www.lordwaverley.com/guide.html?country=cameroon"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP growth rose to 4.99% in Q3 2026, the fastest in over five years.",
+        "Inflation eased to 14.06% in October 2026.",
+        "The Central Bank of Nigeria held its policy rate at 23% in November 2026.",
+        "Gross external reserves were $54.02 billion on 17 November 2026."
+      ],
       "contact_email_subject": "Nigeria Gateway Guide"
     },
     {
@@ -10040,7 +10188,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=north-macedonia",
       "content_slug": "north-macedonia",
       "tagline": "A low-tax, euro-linked manufacturing base on the main corridors between Central Europe and Greece.",
-      "waverley_view": "North Macedonia grew 4.3% year-on-year in the second quarter of 2026, with a flat 10% corporate tax, inflation of 2.7% and reserves of €5.2 billion. EU accession is stalled over constitutional amendments and the deficit is about 4% of GDP, but generous TIDZ incentives and a major motorway programme make it an attractive base for European supply chains.",
+      "waverley_view": "North Macedonia grew 4.3% year-on-year in the second quarter of 2026, with a flat 10% corporate tax, inflation of 3.3% and reserves of €5.2 billion. EU accession is stalled over constitutional amendments and the deficit is about 4% of GDP, but generous TIDZ incentives and a major motorway programme make it an attractive base for European supply chains.",
       "best_suited": [
         "Automotive and electrical components",
         "ICT and business services",
@@ -10058,8 +10206,8 @@
           "label": "GDP growth in 2025"
         },
         {
-          "value": "2.7%",
-          "label": "Inflation, September 2026"
+          "value": "3.3%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "4.25%",
@@ -10102,8 +10250,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=greece"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 3.3% in October 2026, from 2.7% in September.",
+        "The National Bank held its policy rate at 4.25% in November 2026."
+      ],
       "contact_email_subject": "North Macedonia Gateway Guide"
     },
     {
@@ -10113,7 +10264,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=norway",
       "content_slug": "norway",
       "tagline": "A wealthy, rules-based EEA economy leading Europe's offshore energy and carbon-storage transition.",
-      "waverley_view": "Norway combines a sovereign wealth fund of about $2.3 trillion, a transparent fiscal rule and world-class energy and maritime industries, with mainland GDP up 2.6% year-on-year in mid-2026. Inflation of 3.4%, a 4.5% policy rate, Security Act screening and Russia sanctions call for careful planning, but carbon storage, floating offshore wind and green industry offer substantial opportunities.",
+      "waverley_view": "Norway combines a sovereign wealth fund of about $2.3 trillion, a transparent fiscal rule and world-class energy and maritime industries, with mainland GDP up 2.6% year-on-year in mid-2026. Inflation of 3.3%, a 4.5% policy rate, Security Act screening and Russia sanctions call for careful planning, but carbon storage, floating offshore wind and green industry offer substantial opportunities.",
       "best_suited": [
         "Offshore wind and energy services",
         "Carbon capture and storage",
@@ -10155,7 +10306,7 @@
       "what_to_watch": [
         "Norway applies EU sanctions on Russia, including the 21st package from October 2026, so take sanctions advice for any Russia-linked trade or shipping",
         "Acquisitions of 10% or more in businesses covered by the Security Act must be notified and cannot complete before clearance",
-        "Inflation of 3.4% has kept the policy rate at 4.5%, raising financing costs"
+        "Inflation of 3.3% has kept the policy rate at 4.5%, raising financing costs"
       ],
       "related_guides": [
         {
@@ -10175,8 +10326,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=finland"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Consumer price inflation eased to 3.3% in November 2026, from 3.4% in September.",
+        "Norges Bank's policy rate remains at 4.5%, as held on 5 November 2026."
+      ],
       "contact_email_subject": "Norway Gateway Guide"
     },
     {
@@ -10287,8 +10441,8 @@
           "label": "Public debt to GDP, FY26"
         },
         {
-          "value": "9.6%",
-          "label": "Inflation, October 2026"
+          "value": "9.7%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "$41.6bn",
@@ -10301,7 +10455,7 @@
         "IT and digital services building on IT exports above $3.8 billion"
       ],
       "what_to_watch": [
-        "Inflation eased to 9.6% in October 2026 from 10.26% in September, and the policy rate was raised to 12%, keeping local borrowing costs high",
+        "Inflation was 9.7% in November 2026, down from 10.26% in September, and the policy rate was raised to 12%, keeping local borrowing costs high",
         "Security conditions in Balochistan and Khyber Pakhtunkhwa have affected projects, including slower Reko Diq development",
         "Main Afghan border crossings have been largely closed since October 2025, interrupting Central Asian transit trade"
       ],
@@ -10323,10 +10477,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=kazakhstan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The State Bank raised its policy rate by 50 basis points to 12% in October 2026.",
-        "CPI inflation eased to 9.6% in October 2026 from 10.26% in September."
+        "CPI inflation was 9.7% in November 2026, up slightly from 9.6% in October.",
+        "The State Bank policy rate remains at 12% following the October 2026 rise.",
+        "The guide now notes the State Bank is acting to keep inflation expectations anchored, as consumer expectations have risen."
       ],
       "contact_email_subject": "Pakistan Gateway Guide"
     },
@@ -10582,8 +10737,8 @@
           "label": "Public debt to GDP, 2026"
         },
         {
-          "value": "1.7%",
-          "label": "Inflation, October 2026"
+          "value": "2.2%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -10614,10 +10769,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=uruguay"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The central bank raised its 2026 growth forecast to 5.0%.",
-        "Inflation was 1.7% in October 2026, with the policy rate held at 5.50%."
+        "Inflation was 2.2% in November 2026, up from 1.7% in October and below the 3.5% target.",
+        "The central bank held the policy rate at 5.50% in November 2026."
       ],
       "contact_email_subject": "Paraguay Gateway Guide"
     },
@@ -10670,7 +10825,7 @@
       "what_to_watch": [
         "Peru has had nine presidents in a decade, which can slow policy delivery",
         "Community conflicts have delayed major mining projects, and informal gold mining is widespread",
-        "A strong coastal El Niño cut fishmeal output and inflation reached 5.25% in October 2026, above the 1–3% target"
+        "A strong coastal El Niño cut fishmeal output and inflation reached 6.3% in November 2026, above the 1–3% target"
       ],
       "related_guides": [
         {
@@ -10690,10 +10845,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bolivia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation rose to 5.25% in October 2026, above the 1–3% target range.",
-        "The central bank has held its policy rate at 4.25%."
+        "Inflation rose to 6.3% in November 2026, above the 1–3% target range.",
+        "The central bank raised its policy rate from 4.25% to 4.5% in November 2026."
       ],
       "contact_email_subject": "Peru Gateway Guide"
     },
@@ -10718,20 +10873,20 @@
           "label": "GDP growth, 2025"
         },
         {
-          "value": "2.3%",
-          "label": "GDP growth, Q2 2026"
+          "value": "2.1%",
+          "label": "GDP growth, Q3 2026"
         },
         {
           "value": "$7.8bn",
           "label": "Foreign direct investment, 2025"
         },
         {
-          "value": "~$100bn",
-          "label": "Gross reserves, 6.3 months of imports, 2026"
+          "value": "$100.4bn",
+          "label": "Gross reserves, 6.3 months of imports, November 2026"
         },
         {
-          "value": "7.2%",
-          "label": "Headline inflation, September 2026"
+          "value": "7.4%",
+          "label": "Headline inflation, November 2026"
         },
         {
           "value": "$35.6bn",
@@ -10744,7 +10899,7 @@
         "Infrastructure and logistics through public-private partnership concessions and Luzon Economic Corridor projects"
       ],
       "what_to_watch": [
-        "Imported fuel lifted inflation to 7.2% in September 2026, and the policy rate has risen to 5.50%",
+        "Imported fuel has kept inflation high at 7.4% in November 2026, and the policy rate has risen to 5.50%",
         "The 2025 flood-control procurement controversy temporarily slowed public construction while procurement was reviewed",
         "Foreign land ownership is constitutionally restricted, and power and logistics costs exceed regional peers"
       ],
@@ -10766,10 +10921,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=japan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The BSP raised its policy rate by 50 basis points to 5.50% in October 2026, its fourth increase this year.",
-        "Other guide figures were reconfirmed in the November 2026 review."
+        "GDP grew 2.1% in Q3 2026, and Q2 growth was revised to 2.4%.",
+        "Headline inflation eased to 7.4% in November 2026.",
+        "Gross reserves rose to $100.4 billion in November 2026."
       ],
       "contact_email_subject": "Philippines Gateway Guide"
     },
@@ -10798,8 +10954,8 @@
           "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
-          "value": "3.5%",
-          "label": "Inflation, October 2026"
+          "value": "3.1%",
+          "label": "Inflation, November 2026 (flash)"
         },
         {
           "value": "PLN 65.5bn",
@@ -10838,10 +10994,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bulgaria"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Flash estimate shows GDP grew 3.5% year-on-year in the third quarter of 2026, after 3.9% in the second quarter.",
-        "The guide and summary figures now use the third-quarter flash estimate."
+        "Inflation eased to 3.1% in November 2026 on the flash estimate, from 3.5% in October.",
+        "The National Bank of Poland held its reference rate at 3.75% in December 2026."
       ],
       "contact_email_subject": "Poland Gateway Guide"
     },
@@ -10894,7 +11050,7 @@
       "what_to_watch": [
         "Sines needs water, grid, waste and port upgrades before it can host further large projects, so confirm utilities early",
         "The government lacks a parliamentary majority, and parliament rejected its labour reform in June 2026",
-        "Inflation reached 3.8% in October 2026 on higher energy prices, and 2026 storms and wildfires highlight climate risks"
+        "Inflation was 3.4% in November 2026, after energy-driven 3.8% in October, and 2026 storms and wildfires highlight climate risks"
       ],
       "related_guides": [
         {
@@ -10910,8 +11066,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=brazil"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation eased to 3.4% in November 2026 on the flash estimate, from 3.8% in October.",
+        "GDP growth of 2.4% year-on-year in the third quarter of 2026 was confirmed in the final estimate.",
+        "The ECB deposit rate remains at 2.50%."
+      ],
       "contact_email_subject": "Portugal Gateway Guide"
     },
     {
@@ -10947,8 +11107,8 @@
           "label": "Manufacturing PMI, Q2 2026"
         },
         {
-          "value": "5.7%",
-          "label": "Unemployment rate, latest reading"
+          "value": "6.1%",
+          "label": "Unemployment rate, October 2026"
         },
         {
           "value": "$1.2bn",
@@ -10979,8 +11139,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=british-virgin-islands"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The unemployment rate was 6.1% in October 2026 (BLS), up from 5.7% previously reported.",
+        "Other guide figures are unchanged since the October 2026 edition."
+      ],
       "contact_email_subject": "Puerto Rico Gateway Guide"
     },
     {
@@ -11083,8 +11246,8 @@
           "label": "Fixed investment growth, Q2 2026 (year-on-year)"
         },
         {
-          "value": "6.6%",
-          "label": "Inflation, September 2026"
+          "value": "6.9%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "7.9%",
@@ -11127,8 +11290,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=turkey"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP returned to growth of 0.3% year-on-year in the third quarter of 2026, after a revised 0.2% fall in the second quarter.",
+        "Inflation was 6.9% in October 2026, up from 6.6% in September.",
+        "The National Bank of Romania held its policy rate at 6.50% on 12 November 2026."
+      ],
       "contact_email_subject": "Romania Gateway Guide"
     },
     {
@@ -11232,8 +11399,8 @@
           "label": "Registered investment across 799 projects, 2025"
         },
         {
-          "value": "17.2%",
-          "label": "Inflation, September 2026"
+          "value": "19.5%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "74.8%",
@@ -11252,7 +11419,7 @@
       "what_to_watch": [
         "US sanctions in 2026 target the Rwanda Defence Force, four senior officers, the Gasabo Gold Refinery and linked mining companies",
         "Mineral trade in the Great Lakes faces close scrutiny, so rigorous traceability checks are needed",
-        "Inflation reached 17.2% in September 2026 and the policy rate has risen to 8.75%"
+        "Inflation reached 19.5% in October 2026 and the policy rate has risen to 9.5%"
       ],
       "related_guides": [
         {
@@ -11272,8 +11439,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=tanzania"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 19.5% in October 2026, from 17.2% in September.",
+        "The National Bank of Rwanda raised its policy rate by 75 basis points to 9.5% in November 2026."
+      ],
       "contact_email_subject": "Rwanda Gateway Guide"
     },
     {
@@ -11372,7 +11542,7 @@
           "label": "Estimated GDP growth, 2025"
         },
         {
-          "value": "2.2%",
+          "value": "2.0%",
           "label": "IMF-projected GDP growth, 2026"
         },
         {
@@ -11420,8 +11590,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=saint-martin"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "IMF 2026 growth projection updated to 2.0%, from 2.2%, per the May 2026 Article IV consultation.",
+        "Projected 2026 fiscal deficit updated to 8.7% of GDP, from 8.2%."
+      ],
       "contact_email_subject": "Saint Kitts and Nevis Gateway Guide"
     },
     {
@@ -11668,8 +11841,8 @@
           "label": "Import cover of foreign reserves, June 2026"
         },
         {
-          "value": "1.0%",
-          "label": "Inflation, May 2026"
+          "value": "5.8%",
+          "label": "Inflation, June 2026"
         },
         {
           "value": "27%",
@@ -11708,8 +11881,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=australia"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Annual inflation rose to 5.8% in June 2026 on higher fuel prices, after averaging 1.4% in 2025/26.",
+        "Growth, debt and reserve figures were reconfirmed against the IMF's September 2026 Article IV review."
+      ],
       "contact_email_subject": "Samoa Gateway Guide"
     },
     {
@@ -11955,8 +12131,8 @@
           "label": "GDP growth, Q2 2026 (year-on-year, flash)"
         },
         {
-          "value": "5.75%",
-          "label": "National Bank of Serbia key policy rate"
+          "value": "6.0%",
+          "label": "National Bank of Serbia key policy rate, November 2026"
         },
         {
           "value": "44.8%",
@@ -12002,7 +12178,9 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "The new National Assembly held its first session on 17 November 2026.",
-        "A new government must be elected within 90 days of that session."
+        "A new government must be elected within 90 days of that session.",
+        "The National Bank of Serbia raised its key policy rate from 5.75% to 6.0% on 12 November 2026.",
+        "Inflation rose to 4.1% in September 2026, still within the central bank's target band."
       ],
       "contact_email_subject": "Serbia Gateway Guide"
     },
@@ -12035,8 +12213,8 @@
           "label": "Public debt to GDP, 2025"
         },
         {
-          "value": "1.2%",
-          "label": "Inflation, September 2026"
+          "value": "1.05%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "1.75%",
@@ -12075,10 +12253,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=kenya"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation edged up to 1.2% in September 2026.",
-        "The Central Bank of Seychelles kept its policy rate at 1.75% for the fourth quarter of 2026."
+        "Inflation eased to 1.05% in October 2026 from 1.2% in September.",
+        "The policy rate remains at 1.75% for the fourth quarter of 2026."
       ],
       "contact_email_subject": "Seychelles Gateway Guide"
     },
@@ -12107,8 +12285,8 @@
           "label": "IMF projected GDP growth, 2026"
         },
         {
-          "value": "15.66%",
-          "label": "Inflation, August 2026"
+          "value": "18.92%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "2.0",
@@ -12129,7 +12307,7 @@
         "Agro-processing supported by Finance Act 2025 tax exemptions"
       ],
       "what_to_watch": [
-        "Inflation rose to 15.66% in August 2026, and debt is assessed at high risk of distress",
+        "Inflation rose to 18.92% in October 2026, and debt is assessed at high risk of distress",
         "The state distributor owed independent power producers about $113 million in early 2026",
         "The EU suspended €18 million of budget support in October 2026, and mining terms are being renegotiated"
       ],
@@ -12151,8 +12329,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=ghana"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Inflation rose to 18.92% in October 2026, up from 15.66% in August, driven mainly by fuel, housing and utility costs.",
+        "The Bank of Sierra Leone's policy rate stands at 17.25% after its September 2026 increase."
+      ],
       "contact_email_subject": "Sierra Leone Gateway Guide"
     },
     {
@@ -12176,16 +12357,16 @@
           "label": "GDP growth, 2025"
         },
         {
-          "value": "5.4%",
-          "label": "GDP growth, Q3 2026 advance estimate"
+          "value": "6.1%",
+          "label": "GDP growth, Q3 2026"
         },
         {
           "value": "~$151bn",
           "label": "FDI inflows, 2025"
         },
         {
-          "value": "S$553.6bn",
-          "label": "Official foreign reserves, September 2026"
+          "value": "$431.5bn",
+          "label": "Official foreign reserves, October 2026"
         },
         {
           "value": "1.5–2.0%",
@@ -12220,8 +12401,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=brunei"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 6.1% in Q3 2026, above the 5.4% advance estimate.",
+        "The government raised its 2026 growth forecast to around 6.0% in November.",
+        "Official foreign reserves stood at $431.5 billion in October 2026."
+      ],
       "contact_email_subject": "Singapore Gateway Guide"
     },
     {
@@ -12317,8 +12502,8 @@
           "label": "GDP growth, Q3 2026 (year-on-year)"
         },
         {
-          "value": "3.1%",
-          "label": "Consumer price inflation, September 2026"
+          "value": "3.0%",
+          "label": "Consumer price inflation, October 2026"
         },
         {
           "value": "€4.9bn+",
@@ -12365,10 +12550,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=poland"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Flash estimate shows GDP grew 0.3% year-on-year in the third quarter of 2026, the slowest pace since early 2023.",
-        "Growth was supported mainly by domestic demand."
+        "Consumer price inflation eased to 3.0% in October 2026, from 3.1% in September.",
+        "The ECB deposit rate remains at 2.50%."
       ],
       "contact_email_subject": "Slovakia Gateway Guide"
     },
@@ -12379,7 +12564,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=slovenia",
       "content_slug": "slovenia",
       "tagline": "A high-skill, AA-rated euro-area base linking Central Europe, the Adriatic and the Western Balkans.",
-      "waverley_view": "Slovenia grew 4.8% year-on-year in the second quarter of 2026, among the fastest rates in the euro area, with unemployment of 3.8% and public debt falling to 65.1% of GDP. A temporary 22% corporate tax rate and tight labour markets call for careful planning, but generous R&D allowances, the Port of Koper and the JEK2 nuclear programme make it an attractive base for European supply chains.",
+      "waverley_view": "Slovenia grew 4.8% year-on-year in the second quarter of 2026 and 3.7% in the third, among the fastest rates in the euro area, with unemployment of 3.8% and public debt falling to 65.1% of GDP. A temporary 22% corporate tax rate and tight labour markets call for careful planning, but generous R&D allowances, the Port of Koper and the JEK2 nuclear programme make it an attractive base for European supply chains.",
       "best_suited": [
         "Automotive and pharmaceutical manufacturing",
         "Port and rail logistics",
@@ -12409,8 +12594,8 @@
           "label": "Corporate income tax, 2024–2028"
         },
         {
-          "value": "3.3%",
-          "label": "Inflation, October 2026"
+          "value": "3.4%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -12437,8 +12622,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=hungary"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 3.7% year-on-year in the third quarter of 2026, led by household spending and exports.",
+        "Inflation was 3.4% in November 2026, up from 3.3% in October.",
+        "The ECB deposit rate remains at 2.50%."
+      ],
       "contact_email_subject": "Slovenia Gateway Guide"
     },
     {
@@ -12477,8 +12666,8 @@
           "label": "Public debt to GDP, 2025"
         },
         {
-          "value": "3.7%",
-          "label": "Inflation, August 2026"
+          "value": "4.3%",
+          "label": "Inflation, July 2026"
         }
       ],
       "top_opportunities": [
@@ -12505,10 +12694,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=new-zealand"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 3.7% in August 2026 from a peak of 4.6% in June.",
-        "Other guide figures were reconfirmed in the November 2026 review."
+        "Latest confirmed inflation is 4.3% in July 2026, easing from 4.6% in June.",
+        "The 1.5% policy rate, 12.5 months of reserve cover and the 3.0% growth forecast for 2026 were reconfirmed in the Central Bank's September 2026 Monetary Policy Report."
       ],
       "contact_email_subject": "Solomon Islands Gateway Guide"
     },
@@ -12656,7 +12845,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "Inflation rose to 5.2% in October 2026, mainly on fuel costs.",
-        "The Reserve Bank held the repo rate at 7.25% on 19 November 2026."
+        "The Reserve Bank held the repo rate at 7.25% on 19 November 2026.",
+        "GDP returned to growth of 0.4% in the third quarter of 2026 after a dip of 0.1% in the second."
       ],
       "contact_email_subject": "South Africa Gateway Guide"
     },
@@ -12667,7 +12857,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=south-korea",
       "content_slug": "south-korea",
       "tagline": "An advanced, innovation-led economy at the heart of the global semiconductor supply chain, with record exports and FDI.",
-      "waverley_view": "South Korea is enjoying its strongest momentum in years, with record chip-led exports, a large current account surplus, record FDI and capital-market opening. Reliance on imported energy is the main consideration, managed by restoring crude supplies within months of the Hormuz disruption through reserves and new routes, backed by $440.6 billion of reserves.",
+      "waverley_view": "South Korea is enjoying its strongest momentum in years, with record chip-led exports, a large current account surplus, record FDI and capital-market opening. Reliance on imported energy is the main consideration, managed by restoring crude supplies within months of the Hormuz disruption through reserves and new routes, backed by $449.3 billion of reserves.",
       "best_suited": [
         "Semiconductor and AI-infrastructure investors",
         "Battery and shipbuilding supply chains",
@@ -12689,12 +12879,12 @@
           "label": "Actual FDI arrivals in 2025, up 16.3%"
         },
         {
-          "value": "$440.6bn",
-          "label": "Foreign-exchange reserves, 2026"
+          "value": "$449.3bn",
+          "label": "Foreign-exchange reserves, end-November 2026"
         },
         {
-          "value": "2.8%",
-          "label": "Inflation, October 2026"
+          "value": "2.7%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "$120.9bn",
@@ -12733,7 +12923,8 @@
       "whats_changed": [
         "The Bank of Korea raised its base rate to 3.25% in November 2026, its third rise this year.",
         "It raised its growth forecasts to 3.9% for 2026 and 4.1% for 2027.",
-        "Inflation eased to 2.8% in October 2026."
+        "Inflation eased to 2.7% in November 2026.",
+        "Foreign-exchange reserves rose to $449.3 billion at end-November 2026."
       ],
       "contact_email_subject": "South Korea Gateway Guide"
     },
@@ -12820,7 +13011,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=spain",
       "content_slug": "spain",
       "tagline": "One of the euro area's fastest-growing large economies, powered by low-cost renewable energy.",
-      "waverley_view": "Spain grew 2.8% in 2025 and 2.7% year-on-year in the third quarter of 2026, with renewables supplying 55.5% of electricity and flagship projects such as the €4.1 billion CATL–Stellantis battery plant in Aragon. Political fragmentation, inflation of 4.9% and the closure of the EU recovery facility call for careful planning, but Spain's scale and energy advantage make it a strong base for industry and services.",
+      "waverley_view": "Spain grew 2.8% in 2025 and 2.7% year-on-year in the third quarter of 2026, with renewables supplying 55.5% of electricity and flagship projects such as the €4.1 billion CATL–Stellantis battery plant in Aragon. Political fragmentation, inflation of 4.1% and the closure of the EU recovery facility call for careful planning, but Spain's scale and energy advantage make it a strong base for industry and services.",
       "best_suited": [
         "Renewables and storage",
         "Batteries and electric vehicles",
@@ -12861,7 +13052,7 @@
       ],
       "what_to_watch": [
         "No new budget has passed since 2023, parliament rejected the 2027 spending framework and a general election is due by August 2027",
-        "Inflation was 4.9% in October 2026 and unemployment 10.18% in the third quarter",
+        "Inflation was 4.1% in November 2026 (flash estimate) and unemployment 10.18% in the third quarter",
         "The EU recovery facility closes at the end of 2026, and non-EU investors in strategic sectors may need foreign investment authorisation"
       ],
       "related_guides": [
@@ -12878,8 +13069,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=morocco"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Flash estimate shows inflation eased to 4.1% in November 2026, from 4.9% in October.",
+        "The ECB deposit rate remains at 2.50%."
+      ],
       "contact_email_subject": "Spain Gateway Guide"
     },
     {
@@ -12889,7 +13083,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=sri-lanka",
       "content_slug": "sri-lanka",
       "tagline": "A recovering, reform-anchored economy on the main East–West shipping lane, rebuilding investor confidence after the 2022 crisis.",
-      "waverley_view": "Sri Lanka has completed its recovery, with FDI up 72% in 2025, record remittances and port volumes, and a Fitch upgrade to 'B-' under the IMF programme. Reliance on imported energy and Gulf-linked earnings is the main consideration, met by early monetary tightening, cost-reflective energy pricing and reserves of $6.85 billion.",
+      "waverley_view": "Sri Lanka has completed its recovery, with FDI up 72% in 2025, record remittances and port volumes, and a Fitch upgrade to 'B-' under the IMF programme. Reliance on imported energy and Gulf-linked earnings is the main consideration, met by early monetary tightening, cost-reflective energy pricing and reserves of $7.25 billion.",
       "best_suited": [
         "Port, logistics and maritime services",
         "Apparel and light manufacturing",
@@ -12911,8 +13105,8 @@
           "label": "FDI in 2025, up 72%"
         },
         {
-          "value": "$6.85bn",
-          "label": "Gross official reserves, end-September 2026"
+          "value": "$7.25bn",
+          "label": "Gross official reserves, end-November 2026"
         },
         {
           "value": "92.9%",
@@ -12947,10 +13141,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=bangladesh"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation rose to 8.3% in October 2026 from 8.0% in September.",
-        "The Central Bank kept its policy rate at 8.75% at its September 2026 review."
+        "The Central Bank raised its policy rate by 25 basis points to 9% in November 2026.",
+        "Gross official reserves rose to $7.25 billion at end-November 2026."
       ],
       "contact_email_subject": "Sri Lanka Gateway Guide"
     },
@@ -13068,8 +13262,8 @@
           "label": "Central government debt to GDP, 2025"
         },
         {
-          "value": "7.3%",
-          "label": "Inflation, September 2026, down from 13.0%"
+          "value": "8.9%",
+          "label": "Inflation, July 2026, down from 11.4% in December 2025"
         }
       ],
       "top_opportunities": [
@@ -13100,10 +13294,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=trinidad-and-tobago"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased further to 7.3% in September 2026, down from 13.0% at end-2025.",
-        "Growth, debt and reserves figures were reviewed and remain as previously reported."
+        "Inflation figures now follow the official General Bureau of Statistics (ABS) consumer price index.",
+        "Inflation eased to 8.9% in July 2026, from 11.4% in December 2025.",
+        "Growth, debt and reserves figures remain as previously reported."
       ],
       "contact_email_subject": "Suriname Gateway Guide"
     },
@@ -13140,8 +13335,8 @@
           "label": "Riksbank policy rate, November 2026"
         },
         {
-          "value": "1.5%",
-          "label": "CPIF inflation, September 2026"
+          "value": "1.9%",
+          "label": "CPIF inflation, November 2026 (flash)"
         },
         {
           "value": "20.6%",
@@ -13172,8 +13367,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=poland"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Flash estimate shows CPIF inflation rose to 1.9% in November 2026, from 1.1% in October.",
+        "The Riksbank policy rate remains at 2%."
+      ],
       "contact_email_subject": "Sweden Gateway Guide"
     },
     {
@@ -13183,7 +13381,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=switzerland",
       "content_slug": "switzerland",
       "tagline": "A stable, low-tax base for headquarters, life sciences and finance in the heart of Europe.",
-      "waverley_view": "Switzerland pairs a 0% policy rate, inflation of 1.5% and a federal surplus with cantonal corporate tax rates as low as 11.66% and a CHF 926 billion stock of foreign investment. Uncertainty over US tariffs and the ratification of the EU treaty package is the main issue for exporters, but the franc, deep capital markets and strong institutions give investors exceptional resilience.",
+      "waverley_view": "Switzerland pairs a 0% policy rate, inflation of 1.4% and a federal surplus with cantonal corporate tax rates as low as 11.66% and a CHF 926 billion stock of foreign investment. Uncertainty over US tariffs and the ratification of the EU treaty package is the main issue for exporters, but the franc, deep capital markets and strong institutions give investors exceptional resilience.",
       "best_suited": [
         "Regional headquarters and holding companies",
         "Life sciences and medtech",
@@ -13196,8 +13394,8 @@
           "label": "SECO GDP growth forecast, 2026"
         },
         {
-          "value": "1.5%",
-          "label": "Consumer price inflation, October 2026"
+          "value": "1.4%",
+          "label": "Consumer price inflation, November 2026"
         },
         {
           "value": "0%",
@@ -13244,8 +13442,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=france"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Consumer price inflation eased to 1.4% in November 2026.",
+        "The Swiss National Bank held its policy rate at 0% on 10 December 2026."
+      ],
       "contact_email_subject": "Switzerland Gateway Guide"
     },
     {
@@ -13353,8 +13554,8 @@
           "label": "Gross reserves, 3.7 months of imports, 2025"
         },
         {
-          "value": "8.3%",
-          "label": "Inflation, September 2026"
+          "value": "8.4%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "42,000",
@@ -13389,10 +13590,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=cape-verde"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased further to 8.3% in September 2026.",
-        "Other headline figures (debt, reserves, growth) are unchanged from the October 2026 edition."
+        "Inflation was 8.4% in October 2026, broadly stable after 8.3% in September.",
+        "Other headline figures (debt, reserves, growth) are unchanged."
       ],
       "contact_email_subject": "São Tomé and Príncipe Gateway Guide"
     },
@@ -13417,16 +13618,16 @@
           "label": "GDP growth, 2025"
         },
         {
-          "value": "14.36%",
-          "label": "GDP growth, Q3 2026 (advance estimate)"
+          "value": "14.39%",
+          "label": "GDP growth, Q3 2026 (preliminary estimate)"
         },
         {
           "value": "$13.92bn",
           "label": "Approved FDI, January–July 2026"
         },
         {
-          "value": "$596.44bn",
-          "label": "Foreign exchange reserves, October 2026"
+          "value": "$589.64bn",
+          "label": "Foreign exchange reserves, November 2026"
         },
         {
           "value": "2.7%",
@@ -13465,10 +13666,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=philippines"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP grew 14.36% year-on-year in Q3 2026 (advance estimate).",
-        "Foreign exchange reserves were $596.44 billion at end-October 2026."
+        "GDP grew 14.39% year-on-year in Q3 2026 (preliminary estimate).",
+        "DGBAS raised its 2026 growth forecast to 13.28% in November 2026.",
+        "Foreign exchange reserves were $589.64 billion at end-November 2026."
       ],
       "contact_email_subject": "Taiwan Gateway Guide"
     },
@@ -13569,12 +13771,12 @@
           "label": "FDI inflows in 2024, up 28.3%"
         },
         {
-          "value": "$6bn+",
-          "label": "Reserves, 4.3 months of imports, 2026"
+          "value": "~$5.7bn",
+          "label": "Reserves, 4.1 months of imports, October 2026"
         },
         {
-          "value": "4.3%",
-          "label": "Inflation, September 2026"
+          "value": "4.2%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "$5.67bn",
@@ -13609,10 +13811,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=zambia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation held at 4.3% in September 2026, within the 3–5% target.",
-        "The Bank of Tanzania kept its policy rate at 6.25% for the fourth quarter of 2026, with reserves above $6 billion (4.3 months of imports) at end-September."
+        "Inflation eased to 4.2% in October 2026, within the 3–5% target.",
+        "Reserves were about $5.7 billion at end-October 2026, covering 4.1 months of imports.",
+        "The Bank of Tanzania kept its policy rate at 6.25% for the fourth quarter of 2026."
       ],
       "contact_email_subject": "Tanzania Gateway Guide"
     },
@@ -13637,8 +13840,8 @@
           "label": "GDP growth, 2025"
         },
         {
-          "value": "1.9%",
-          "label": "GDP growth, Q2 2026"
+          "value": "2.9%",
+          "label": "GDP growth, Q3 2026"
         },
         {
           "value": "$19.1bn",
@@ -13685,8 +13888,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=vietnam"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "GDP grew 2.9% year-on-year in Q3 2026, and the NESDC raised its 2026 growth forecast to 2.5%.",
+        "Headline inflation eased to 3.13% in November 2026.",
+        "The Bank of Thailand held its policy rate at 1.00% in October 2026."
+      ],
       "contact_email_subject": "Thailand Gateway Guide"
     },
     {
@@ -13827,8 +14034,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=ivory-coast"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The BCEAO held the regional policy rate at 3.00% in December 2026.",
+        "The CFA franc's euro peg, backed by pooled WAEMU reserves, continues to anchor price stability."
+      ],
       "contact_email_subject": "Togo Gateway Guide"
     },
     {
@@ -13838,7 +14048,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=tonga",
       "content_slug": "tonga",
       "tagline": "A stable Pacific monarchy with strong reserves, rebuilding for resilience and opening to tourism, energy and fisheries investment.",
-      "waverley_view": "Tonga grew 4.4% in FY2025, holds reserves covering about 10½ months of imports and has a new government under Prime Minister Lord Fakafanua focused on faster delivery and private-sector facilitation. Disaster exposure, a high risk of debt distress and 9.3% inflation call for careful planning, but grant-funded infrastructure, the 70% renewable-energy target and recovering tourism offer well-supported opportunities.",
+      "waverley_view": "Tonga grew 4.4% in FY2025, holds reserves covering about 11½ months of imports and has a new government under Prime Minister Lord Fakafanua focused on faster delivery and private-sector facilitation. Disaster exposure, a high risk of debt distress and 9.3% inflation call for careful planning, but grant-funded infrastructure, the 70% renewable-energy target and recovering tourism offer well-supported opportunities.",
       "best_suited": [
         "Renewable energy and storage",
         "Resilient infrastructure and construction",
@@ -13852,7 +14062,7 @@
           "label": "Real GDP growth, FY2025"
         },
         {
-          "value": "10½ months",
+          "value": "11½ months",
           "label": "Import cover of foreign reserves"
         },
         {
@@ -13896,8 +14106,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=new-zealand"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "Foreign reserves now cover about 11½ months of imports, according to the ADB's September 2026 outlook.",
+        "Other guide figures are unchanged."
+      ],
       "contact_email_subject": "Tonga Gateway Guide"
     },
     {
@@ -14002,8 +14215,8 @@
           "label": "Foreign investment in 2025, up 30.3%"
         },
         {
-          "value": "92",
-          "label": "Days of import cover in reserves, October 2026"
+          "value": "87",
+          "label": "Days of import cover in reserves, November 2026"
         },
         {
           "value": "82.1%",
@@ -14042,10 +14255,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=egypt"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation was 5.6% in October 2026, unchanged from September.",
-        "The Central Bank of Tunisia held its policy rate at 7% in October 2026."
+        "Inflation was 5.6% in November 2026, unchanged from October.",
+        "Net foreign-currency reserves were 22.9 billion dinars, or 87 days of imports, at the end of November 2026."
       ],
       "contact_email_subject": "Tunisia Gateway Guide"
     },
@@ -14082,8 +14295,8 @@
           "label": "Record EU–Turkey trade"
         },
         {
-          "value": "29.77%",
-          "label": "Inflation, October 2026, down from 32.6% in May"
+          "value": "30.08%",
+          "label": "Inflation, November 2026, down from 32.6% in May"
         },
         {
           "value": "36%",
@@ -14096,7 +14309,7 @@
         "Energy investment in Black Sea gas, renewables and efficiency"
       ],
       "what_to_watch": [
-        "Inflation was 29.77% in October 2026, below May's 32.6% but still high",
+        "Inflation was 30.08% in November 2026, below May's 32.6% but still high",
         "Energy imports leave the external accounts sensitive to oil prices after the 2026 Iran conflict",
         "A 36% policy rate keeps lira borrowing expensive, though rate cuts resumed in October 2026"
       ],
@@ -14114,11 +14327,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=iraq"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Policy rate cut to 36% from 37% in October 2026.",
-        "Annual inflation was 29.77% in October 2026.",
-        "Gross reserves stood at $162.2bn in late October 2026."
+        "Annual inflation was 30.08% in November 2026.",
+        "GDP grew 3.0% year on year in the third quarter of 2026, led by agriculture.",
+        "Policy rate remains at 36% pending the central bank's 10 December 2026 decision."
       ],
       "contact_email_subject": "Turkey Gateway Guide"
     },
@@ -14274,7 +14487,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=uganda",
       "content_slug": "uganda",
       "tagline": "A steady East African growth story on the threshold of becoming an oil producer, with first exports through EACOP targeted for 2027.",
-      "waverley_view": "Uganda has grown above 6% for consecutive years with low inflation, ranks second in Africa for announced greenfield investment and is close to first oil, with the EACOP pipeline nearly complete. Fuel prices have pressured the shilling and external balance, but the central bank's decisive October 2026 rate rise and reserves of $6.1 billion demonstrate a credible commitment to stability.",
+      "waverley_view": "Uganda has grown above 6% for consecutive years with low inflation, ranks second in Africa for announced greenfield investment and is close to first oil, with the EACOP pipeline nearly complete. Fuel prices have pressured the shilling and external balance, but the central bank's decisive October 2026 rate rise and reserves of about $6.9 billion demonstrate a credible commitment to stability.",
       "best_suited": [
         "Oilfield services and engineering",
         "Agribusiness and food processing",
@@ -14296,8 +14509,8 @@
           "label": "FDI inflows in 2024"
         },
         {
-          "value": "$6.1bn",
-          "label": "Gross reserves, end-May 2026"
+          "value": "~$6.9bn",
+          "label": "Gross reserves, late October 2026"
         },
         {
           "value": "~55%",
@@ -14336,10 +14549,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=south-sudan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Headline inflation rose to 5.8% in October 2026 from 4.6% in September, as the weaker shilling and fuel costs fed through.",
-        "The Bank of Uganda expects inflation of 7–7.5% over the next 12 months, following its October rise in the policy rate to 12%."
+        "Headline inflation rose to 7.2% in November 2026.",
+        "The Bank of Uganda held its policy rate at 12% in November and now expects inflation of 7.5–8% over the next 12 months.",
+        "Gross reserves were about $6.9 billion in late October 2026."
       ],
       "contact_email_subject": "Uganda Gateway Guide"
     },
@@ -14502,7 +14716,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=united-kingdom",
       "content_slug": "united-kingdom",
       "tagline": "Europe's leading destination for technology and financial-services investment, with deep capital markets.",
-      "waverley_view": "The UK ranked second in Europe for FDI projects in 2025 with the most FDI-related jobs, kept corporation tax at 25% in the October 2026 Budget and opened new markets with the UK–India agreement in force since July 2026. Inflation of 3.5%, a Bank Rate raised to 4% and tight public finances call for careful planning, and acquisitions in sensitive sectors require National Security and Investment Act approval.",
+      "waverley_view": "The UK ranked second in Europe for FDI projects in 2025 with the most FDI-related jobs, kept corporation tax at 25% in the October 2026 Budget and opened new markets with the UK–India agreement in force since July 2026. Inflation of 3.6%, a Bank Rate raised to 4% and tight public finances call for careful planning, and acquisitions in sensitive sectors require National Security and Investment Act approval.",
       "best_suited": [
         "Financial and professional services",
         "Technology, AI and life sciences",
@@ -14516,8 +14730,8 @@
           "label": "GDP growth, Q2 2026 (year-on-year)"
         },
         {
-          "value": "3.5%",
-          "label": "CPI inflation, September 2026"
+          "value": "3.6%",
+          "label": "CPI inflation, October 2026"
         },
         {
           "value": "4%",
@@ -14543,7 +14757,7 @@
       ],
       "what_to_watch": [
         "Acquisitions in 17 sensitive sectors require mandatory notification under the National Security and Investment Act",
-        "Inflation of 3.5% and a Bank Rate of 4% raise financing costs, with the OBR expecting inflation to peak at 3.8% in early 2027",
+        "Inflation of 3.6% and a Bank Rate of 4% raise financing costs, with the OBR expecting inflation to peak at 3.8% in early 2027",
         "The UK applies extensive sanctions, notably against Russia, so screen counterparties carefully"
       ],
       "related_guides": [
@@ -14564,8 +14778,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=germany"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "CPI inflation rose to 3.6% in October 2026, from 3.5% in September.",
+        "Bank Rate remains 4% after the 5 November 2026 rise; the next decision is due on 17 December 2026."
+      ],
       "contact_email_subject": "United Kingdom Gateway Guide"
     },
     {
@@ -14670,8 +14887,8 @@
           "label": "Goods exports in 2025, a decade high"
         },
         {
-          "value": "4.87%",
-          "label": "Inflation, October 2026"
+          "value": "5.04%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "$2.7bn",
@@ -14702,10 +14919,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=paraguay"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation was 4.87% in October 2026, up from 4.68% in September.",
-        "Inflation remains within the Central Bank's 3–6% tolerance band, slightly above the 4.5% target."
+        "Annual inflation was 5.04% in November 2026, up from 4.87% in October and within the 3–6% tolerance band.",
+        "The Central Bank held its policy rate at 6% on 16 November 2026."
       ],
       "contact_email_subject": "Uruguay Gateway Guide"
     },
@@ -14849,10 +15066,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=turkmenistan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP growth of 8.3% recorded for the first nine months of 2026, after 8.5% in the first half.",
-        "Policy rate remains at 14% after the November 2026 meeting."
+        "Annual inflation was 7.0% in November 2026, down from 7.5% a year earlier.",
+        "Policy rate held at 14% at the November 2026 meeting; the next decision is due on 16 December 2026."
       ],
       "contact_email_subject": "Uzbekistan Gateway Guide"
     },
@@ -14928,7 +15145,8 @@
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
         "A November 2026 no-confidence motion against Prime Minister Jotham Napat was withdrawn before a vote.",
-        "The five-party coalition, holding about 40 of 52 seats, reaffirmed its support for the government."
+        "The five-party coalition, holding about 40 of 52 seats, reaffirmed its support for the government.",
+        "Inflation was 1.2% in the June 2026 quarter, up from 0.8% in the December 2025 quarter."
       ],
       "contact_email_subject": "Vanuatu Gateway Guide"
     },
@@ -15046,8 +15264,8 @@
           "label": "Forecast public debt to GDP, end-2026"
         },
         {
-          "value": "5.09%",
-          "label": "Inflation, October 2026"
+          "value": "3.14%",
+          "label": "Inflation, November 2026"
         }
       ],
       "top_opportunities": [
@@ -15058,7 +15276,7 @@
       "what_to_watch": [
         "Vietnamese goods face an additional 12.5% US duty from July 2026, with further US investigations open",
         "Washington has pressed for tighter controls on transshipment, so origin documentation must be robust",
-        "Inflation reached 5.09% in October 2026, above target, and some sectors remain closed to foreign investors"
+        "Inflation has moved around the 4.5% target in 2026, easing to 3.14% in November, and some sectors remain closed to foreign investors"
       ],
       "related_guides": [
         {
@@ -15078,10 +15296,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=thailand"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation updated to 5.09% year-on-year in October 2026, from 5.08% in September.",
-        "Inflation remains above the 4.5% target; other figures unchanged."
+        "Inflation eased to 3.14% year-on-year in November 2026, back below the 4.5% target.",
+        "The State Bank's refinancing rate remains at 4.50%; other figures unchanged."
       ],
       "contact_email_subject": "Vietnam Gateway Guide"
     },
@@ -15189,8 +15407,8 @@
           "label": "Gross reserves, 2026"
         },
         {
-          "value": "6.3%",
-          "label": "Inflation, October 2026"
+          "value": "6.4%",
+          "label": "Inflation, November 2026"
         },
         {
           "value": "~890,000",
@@ -15225,10 +15443,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=malawi"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation was 6.3% in October 2026, up slightly from 6.1% in September and within the 6–8% target band.",
-        "Higher fuel prices, the return of fuel excise duty and a weaker kwacha lifted non-food inflation in October."
+        "Annual inflation edged up to 6.4% in November 2026, within the 6–8% target band.",
+        "The Bank of Zambia held its policy rate at 10.75% in November 2026."
       ],
       "contact_email_subject": "Zambia Gateway Guide"
     },
