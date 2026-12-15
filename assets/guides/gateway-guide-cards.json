@@ -1,7 +1,7 @@
 {
   "title": "Waverley Gateway Guides: summary cards for the wider-audience page layout",
   "information_current_as_of": "December 2026",
-  "prepared": "2026-12-11",
+  "prepared": "2026-12-15",
   "count": 209,
   "cards": [
     {
@@ -1097,7 +1097,7 @@
         "Downstream manufacturing using Alba aluminium and Bapco feedstock, with full foreign ownership in most sectors"
       ],
       "what_to_watch": [
-        "Shipping through the Strait of Hormuz was still about 65% below pre-war levels in November 2026",
+        "Shipping through the Strait of Hormuz was about 80% below pre-war levels in early December 2026",
         "Iranian strikes hit the Bapco refinery and Alba from March 2026, sharply cutting oil activity",
         "Government debt of about 147% of GDP, with 'B' ratings from Fitch and S&P"
       ],
@@ -1121,8 +1121,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Hormuz shipping was still about 65% below pre-war levels in November 2026.",
-        "Iran attacked US bases in Bahrain again in November 2026."
+        "UKMTO reported Hormuz traffic about 80% below pre-war levels in early December 2026.",
+        "The Central Bank of Bahrain raised its overnight deposit rate to 4.75% on 10 December, following the US Federal Reserve.",
+        "Inflation rose to 4.0% in October 2026."
       ],
       "contact_email_subject": "Bahrain Gateway Guide"
     },
@@ -1286,7 +1287,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=belarus",
       "content_slug": "belarus",
       "tagline": "An industrial economy where the US has begun easing sanctions but EU and UK sanctions remain comprehensive.",
-      "waverley_view": "Belarus has a skilled workforce, inflation of 4.6% and reserves of $14.6bn, and the United States has eased part of its sanctions since late 2025 in return for prisoner releases, including delisting the main potash companies. EU and UK sanctions remain comprehensive, so for now the opportunity is limited to lawfully permitted activity and careful readiness for any further lawful normalisation.",
+      "waverley_view": "Belarus has a skilled workforce, inflation of 4.7% and reserves of $13.7bn, and the United States has eased part of its sanctions since late 2025 in return for prisoner releases, including delisting the main potash companies. EU and UK sanctions remain comprehensive, so for now the opportunity is limited to lawfully permitted activity and careful readiness for any further lawful normalisation.",
       "best_suited": [
         "Existing operators in permitted sectors",
         "US persons in areas covered by US relief",
@@ -1311,8 +1312,8 @@
           "label": "National Bank refinancing rate since June 2026"
         },
         {
-          "value": "$14.6bn",
-          "label": "Gold and foreign exchange reserves, 1 October 2026"
+          "value": "$13.7bn",
+          "label": "Gold and foreign exchange reserves, 1 December 2026"
         },
         {
           "value": "312",
@@ -1347,10 +1348,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=kazakhstan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation was 4.7% in October 2026, up from 4.6% in September.",
-        "The National Bank refinancing rate remains 9.25%; no new US, EU or UK sanctions measures."
+        "Gold and foreign exchange reserves were $13.7bn on 1 December 2026, lower mainly because of falling gold prices.",
+        "No new US, EU or UK sanctions measures; EU and UK sanctions remain comprehensive."
       ],
       "contact_email_subject": "Belarus Gateway Guide"
     },
@@ -1361,7 +1362,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=belgium",
       "content_slug": "belgium",
       "tagline": "The EU's institutional heart, with a world-class port, strong innovation incentives and a central location.",
-      "waverley_view": "Belgium combines direct access to the EU institutions with Port of Antwerp-Bruges and an effective 3.75% tax rate on qualifying innovation income, and Flanders alone drew 285 foreign projects in 2025. High deficits under EU procedure, a November 2026 government crisis and inflation of 5.09% call for careful planning, but life sciences, logistics and energy transition offer lasting opportunities.",
+      "waverley_view": "Belgium combines direct access to the EU institutions with Port of Antwerp-Bruges and an effective 3.75% tax rate on qualifying innovation income, and Flanders alone drew 285 foreign projects in 2025. High deficits under EU procedure, the government's resignation in December 2026 and inflation of 5.09% call for careful planning, but life sciences, logistics and energy transition offer lasting opportunities.",
       "best_suited": [
         "Life sciences and biotech",
         "Chemicals and energy transition",
@@ -1401,7 +1402,7 @@
         "EU headquarters, regulatory and defence-industry functions in Brussels"
       ],
       "what_to_watch": [
-        "The King gave Prime Minister De Wever more time on 16 November 2026, but the 2027 budget is still unagreed and 2027 will start on provisional monthly budgets",
+        "The King accepted Prime Minister De Wever's resignation on 12 December 2026 after budget talks failed; a caretaker government is in office and 2027 will start on provisional monthly budgets",
         "Belgium is under an EU excessive deficit procedure, and a capital gains tax of up to 10% is pending",
         "Most immobilised Russian central bank assets are held at Euroclear in Brussels; EU sanctions apply to all Russia-related dealings"
       ],
@@ -1425,9 +1426,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "On 16 November 2026 the King gave Prime Minister De Wever more time to agree the 2027 budget.",
-        "Without a deal, Belgium will start 2027 on provisional monthly budgets.",
-        "Inflation eased slightly to 5.09% in November 2026, with energy prices up 34%."
+        "The King accepted Prime Minister De Wever's resignation on 12 December 2026 after the coalition failed to agree a budget.",
+        "A caretaker government is in office; a new majority or an early election are the options under discussion."
       ],
       "contact_email_subject": "Belgium Gateway Guide"
     },
@@ -1959,7 +1959,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=brazil",
       "content_slug": "brazil",
       "tagline": "Latin America's largest economy, offering scale in energy, agribusiness, infrastructure and one of the world's deepest pools of FDI.",
-      "waverley_view": "Brazil combines record oil output, booming agriculture, record exports, FDI of $86.6 billion over twelve months and $372.6 billion of reserves. High public debt and interest rates, and fiscal policy in President Lula's new term, are the main considerations, with the Selic held at 13.75% in November after five cuts, and long-term contracts, regulators and capital markets providing continuity.",
+      "waverley_view": "Brazil combines record oil output, booming agriculture, record exports, FDI of $86.6 billion over twelve months and $372.6 billion of reserves. High public debt and interest rates, and fiscal policy in President Lula's new term, are the main considerations, with the Selic held at 13.75% in November and December after five cuts, and long-term contracts, regulators and capital markets providing continuity.",
       "best_suited": [
         "Infrastructure and concessions",
         "Oil, gas and renewables",
@@ -2023,8 +2023,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual IPCA inflation rose slightly to 4.63% in October 2026, from 4.58% in September, still just above the 4.5% tolerance ceiling.",
-        "The Selic remains at 13.75%, the level held at the 4 November 2026 Copom meeting."
+        "The Copom held the Selic at 13.75% on 9 December 2026.",
+        "This was its second consecutive hold after five cuts."
       ],
       "contact_email_subject": "Brazil Gateway Guide"
     },
@@ -2314,10 +2314,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=ghana"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "IMF staff reached agreement on the sixth Extended Credit Facility review in November 2026, with Board approval expected in mid-January 2027.",
-        "The IMF raised its 2026 growth forecast to 4.4%."
+        "Burkina Faso announced its withdrawal from the Extractive Industries Transparency Initiative on 3 December 2026.",
+        "The BCEAO held its policy rate at 3.00% on 2 December 2026."
       ],
       "contact_email_subject": "Burkina Faso Gateway Guide"
     },
@@ -3350,8 +3350,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The DRC and AFC/M23 agreed a negotiating roadmap in Doha in August 2026.",
-        "Fighting continued in South Kivu in November 2026."
+        "On 7 December 2026 the European Commission proposed removing the DRC from the EU list of high-risk third countries for money laundering, subject to European Parliament and Council scrutiny.",
+        "This follows the DRC's October 2026 exit from the FATF grey list."
       ],
       "contact_email_subject": "Congo DRC Gateway Guide"
     },
@@ -3422,8 +3422,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The central bank cut its policy rate by 25 basis points to 2.75% in November 2026.",
-        "Annual inflation was 0.55% in October 2026, positive for a second month after 16 months of falling prices."
+        "Annual inflation rose to 0.78% in November 2026, from 0.55% in October.",
+        "Prices rose 0.70% in the month, the third consecutive monthly rise, but inflation remains below the 2–4% target range."
       ],
       "contact_email_subject": "Costa Rica Gateway Guide"
     },
@@ -4161,7 +4161,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=egypt",
       "content_slug": "egypt",
       "tagline": "Africa's top FDI destination, with a large reforming economy, a competitive cost base and an export platform to Europe, Africa and the Gulf.",
-      "waverley_view": "Egypt is delivering its strongest growth in years, record reserves of $57.5bn and around $15bn of FDI in 2025, anchored by an IMF programme and a flexible exchange rate. External financing needs and regional shocks are the main considerations, best managed through hard-currency earning projects or development-finance co-financing.",
+      "waverley_view": "Egypt is delivering its strongest growth in years, record reserves of $57.5bn and around $15bn of FDI in 2025, anchored by a now-completed IMF programme and a flexible exchange rate. External financing needs and regional shocks are the main considerations, best managed through hard-currency earning projects or development-finance co-financing.",
       "best_suited": [
         "Export manufacturing and logistics",
         "Renewable energy developers",
@@ -4225,8 +4225,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "IMF staff reached agreement with Egypt in November 2026 on the final programme review, worth about $2.3 billion, subject to IMF Board approval before the arrangement expires on 15 December.",
-        "The pound recovered to around EGP 53.75 per dollar in November 2026 after a record low of about EGP 56.4 in October."
+        "The IMF completed the final review of Egypt's programme on 11 December 2026, releasing $2.3 billion.",
+        "Disbursements under the EFF and RSF arrangements total $9.5 billion, and the EFF has now concluded."
       ],
       "contact_email_subject": "Egypt Gateway Guide"
     },
@@ -4641,7 +4641,7 @@
         "Capital markets and state-enterprise share sales through the Ethiopian Securities Exchange and the sovereign wealth fund"
       ],
       "what_to_watch": [
-        "Ethiopia has been in default on its sole Eurobond since December 2023, with a bondholder agreement endorsed in August 2026",
+        "Ethiopia has been in default on its sole Eurobond since December 2023, and the exchange offer vote closed on 11 December 2026, with settlement planned for 18 December if approved",
         "Fighting resumed in Tigray in September 2026 and continued in November, including near the Eritrean border; armed activity persists in Amhara and Oromia, and ties with Eritrea were cut",
         "Inflation was 14.6% in October 2026, and a gap of about 11% with the parallel exchange rate persists"
       ],
@@ -4663,10 +4663,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=somalia"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation eased to 14.6% in October 2026, a third monthly fall.",
-        "Clashes were reported with Eritrean forces around Badme in November 2026."
+        "Ethiopia launched its Eurobond exchange offer on 25 November 2026.",
+        "Voting closed on 11 December, with settlement planned for 18 December if bondholders approve."
       ],
       "contact_email_subject": "Ethiopia Gateway Guide"
     },
@@ -4717,7 +4717,7 @@
         "Salmon farming, seafood processing and nature-based tourism, with leisure visitors at their highest since 2007"
       ],
       "what_to_watch": [
-        "Argentina has opened sanction proceedings against more than 60 companies, shareholders and suppliers linked to oil activity around the Islands; ITLOS rejected its request for provisional measures on 28 November 2026",
+        "Argentina has opened sanction proceedings against nearly 70 companies, shareholders and suppliers linked to oil activity around the Islands; ITLOS rejected its request for provisional measures on 28 November 2026",
         "Squid seasons have been weak four years running, and EU tariffs of 6–18% apply to fish exports",
         "A small labour market, a housing shortage and remote access constrain staffing and logistics"
       ],
@@ -4733,9 +4733,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "On 28 November 2026 the International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures by 18 votes to 3.",
-        "Sea Lion development drilling is now expected from March 2027, with first oil still targeted for 2028.",
-        "Argentine sanction proceedings now cover more than 60 companies, shareholders and suppliers."
+        "Argentina opened sanction proceedings against four more companies and shareholders on 3 December 2026, bringing the total to nearly 70.",
+        "The 28 November 2026 ITLOS rejection of Argentina's request for provisional measures and the Sea Lion timetable are unchanged."
       ],
       "contact_email_subject": "Falkland Islands / Malvinas Gateway Guide"
     },
@@ -4934,7 +4933,7 @@
         "Industrial investment in aerospace, life sciences, chemicals and decarbonisation, supported by Business France, France 2030 and Bpifrance"
       ],
       "what_to_watch": [
-        "The 2027 budget targets a 5% deficit through €54 billion of savings; the National Assembly rejected it on 5 November and it is now before the Senate, so tax changes are possible",
+        "The 2027 budget targets a 5% deficit through €54 billion of savings; the government invoked Article 49.3 on 11 December, with final adoption planned for 18 December",
         "The presidential election on 18 April and 2 May 2027 may shift economic policy",
         "Acquisitions in defence, energy and critical technologies require prior foreign investment screening approval"
       ],
@@ -4958,9 +4957,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "GDP fell 0.2% in the third quarter of 2026, revised from 0.1%.",
-        "Inflation eased to 2.9% in November 2026 from 3.4% in October.",
-        "The National Assembly rejected the 2027 finance bill on 5 November 2026 and it passed to the Senate."
+        "A joint committee of both chambers failed to agree the 2027 finance bill.",
+        "The government invoked Article 49.3 in the National Assembly on 11 December 2026; the National Rally said it would not back censure.",
+        "Final adoption of the 2027 budget is planned for 18 December 2026."
       ],
       "contact_email_subject": "France Gateway Guide"
     },
@@ -5233,7 +5232,7 @@
       ],
       "what_to_watch": [
         "Public debt of around 72–76% of GDP carries a high risk of debt distress, according to the IMF and World Bank",
-        "A presidential election is scheduled for 5 December 2026, with an election-year spending cap in the IMF programme",
+        "President Adama Barrow won a third term on 5 December 2026 with about 39% of the vote; the IMF programme includes an election-year spending cap",
         "The Sanyang deep-sea port has been delayed, and customary land tenure outside Greater Banjul can lead to competing claims"
       ],
       "related_guides": [
@@ -5256,9 +5255,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation rose to 6.3% in October 2026, from 6.1% in September.",
-        "The central bank held its policy rate at 14% on 26 November 2026.",
-        "Gross reserves were $546.8 million (4.2 months of imports) at end-October 2026."
+        "President Adama Barrow was re-elected for a third term on 5 December 2026 with about 39% of the vote.",
+        "The guide now reflects the post-election period and policy continuity with IMF, World Bank and EU partners."
       ],
       "contact_email_subject": "Gambia Gateway Guide"
     },
@@ -6502,8 +6500,8 @@
           "label": "Annual inflation, October 2026"
         },
         {
-          "value": "~2.69m",
-          "label": "Rials per dollar, open market, 3 October 2026"
+          "value": "3m+",
+          "label": "Rials per dollar, open market, late November 2026"
         },
         {
           "value": "~640,000",
@@ -6517,7 +6515,7 @@
       ],
       "what_to_watch": [
         "US, UN, EU and UK sanctions prohibit new investment and most trade, and US secondary sanctions reach non-US firms in most sectors",
-        "The war that began in February 2026 continues: on 23 November Iran ordered the Strait of Hormuz kept closed, and the US blockade remains",
+        "The war that began in February 2026 continues: Iran keeps the Strait of Hormuz closed, will bar ships calling at Israeli ports from 1 January 2027, and the US blockade remains",
         "Since September 2026 the US applies a presumption of denial to Iran-related licence applications"
       ],
       "related_guides": [
@@ -6540,8 +6538,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "On 23 November 2026 Iran ordered its navy to keep the Strait of Hormuz closed until its seven conditions are met.",
-        "Qatar renewed its mediation in late November, without a breakthrough so far."
+        "The rial passed 3 million per dollar on the open market in late November 2026.",
+        "On 11 December Iran said ships calling at Israeli ports will be barred from the Strait of Hormuz for up to 24 months from 1 January 2027.",
+        "The US designated a further Iran-linked shipping network on 8 December, and President Trump has signalled that strikes could resume after the New Year without a deal."
       ],
       "contact_email_subject": "Iran Gateway Guide"
     },
@@ -6552,7 +6551,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=iraq",
       "content_slug": "iraq",
       "tagline": "OPEC's second-largest producer, recovering fast and widening both its export routes and its non-oil economy.",
-      "waverley_view": "Iraq has restored crude exports to more than 3.4 million barrels a day, inflation is contained and the new government is prioritising diversification, banking reform and investment, backed by flagship energy and port projects. Screening for Iran-linked groups and careful choice of banking partners are essential, and investors who build in these safeguards are well placed for the recovery.",
+      "waverley_view": "Iraq has raised crude exports to 3.6 million barrels a day, above pre-war levels, inflation is contained and the new government is prioritising diversification, banking reform and investment, backed by flagship energy and port projects. Screening for Iran-linked groups and careful choice of banking partners are essential, and investors who build in these safeguards are well placed for the recovery.",
       "best_suited": [
         "Energy and energy services",
         "Infrastructure and logistics",
@@ -6562,8 +6561,8 @@
       ],
       "key_figures": [
         {
-          "value": "3.4m+",
-          "label": "Barrels a day of crude exports, early October 2026"
+          "value": "3.6m",
+          "label": "Barrels a day of crude exports, late November 2026"
         },
         {
           "value": "3.3%",
@@ -6616,8 +6615,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The 3.4 million barrels a day export figure is now labelled as covering the first weeks of October 2026.",
-        "The card's export figure has been relabelled to match."
+        "The oil minister said in late November 2026 that crude exports had been raised to 3.6 million barrels a day, above pre-war levels.",
+        "Monthly oil revenue recovered to $8.8 billion in October 2026."
       ],
       "contact_email_subject": "Iraq Gateway Guide"
     },
@@ -6700,7 +6699,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=israel",
       "content_slug": "israel",
       "tagline": "A world-class innovation economy rebounding strongly from the 2026 conflict, with record foreign investment in technology.",
-      "waverley_view": "Israel's technology sector, record foreign investment and $237bn of reserves underpin a strong rebound, with growth forecast at 4% in 2026 and inflation low at 1.1%. Regional security and the post-election political picture need watching, and investors should apply EU differentiation rules and focus on activity within Israel's pre-1967 lines.",
+      "waverley_view": "Israel's technology sector, record foreign investment and $237bn of reserves underpin a strong rebound, with growth forecast at 4% in 2026 and inflation low at 1.1%. Regional security and the new government's policy agenda need watching, and investors should apply EU differentiation rules and focus on activity within Israel's pre-1967 lines.",
       "best_suited": [
         "Strategic acquirers in technology",
         "Multinational R&D centres",
@@ -6714,8 +6713,8 @@
           "label": "Record foreign direct investment in 2025"
         },
         {
-          "value": "15.4%",
-          "label": "Annualised GDP growth, Q2 2026"
+          "value": "8%",
+          "label": "Annualised GDP growth, Q3 2026"
         },
         {
           "value": "4.0%",
@@ -6742,7 +6741,7 @@
       "what_to_watch": [
         "Ceasefires with Hamas, Hezbollah and Iran are holding but remain uncertain after the early-2026 conflict",
         "EU rules exclude settlement goods from trade preferences, and Ireland and Spain restrict them further",
-        "Opposition leader Gadi Eisenkot has until 6 December to form a government, and the outcome will shape fiscal policy"
+        "Gadi Eisenkot's minority government took office on 10 December, and its budget and policy choices will shape fiscal policy"
       ],
       "related_guides": [
         {
@@ -6760,8 +6759,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Annual inflation eased to 1.1% in October 2026, just below the Bank of Israel's 1–3% target range.",
-        "The shekel weakened to about 3.38 per dollar in late November, its weakest in 14 months."
+        "Gadi Eisenkot's minority government won a 58–50 Knesset confidence vote and took office on 10 December 2026.",
+        "GDP grew 8% annualised in Q3 2026, and the Bank of Israel held its rate at 3.25% on 23 November."
       ],
       "contact_email_subject": "Israel Gateway Guide"
     },
@@ -7421,7 +7420,7 @@
       "what_to_watch": [
         "Kuwait has no pipeline bypassing the Strait of Hormuz, so oil exports depend on its reopening",
         "Iranian strikes have hit the Mina Al-Ahmadi refinery and power and desalination plants since March 2026",
-        "The IMF projects a 16.7% contraction in 2026, with a deficit of about 20% of GDP"
+        "The EU plans to add Kuwait to its high-risk AML third-country list, meaning enhanced due diligence for EU-linked business"
       ],
       "related_guides": [
         {
@@ -7443,8 +7442,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Hormuz transits were still about 65% below pre-war levels in November 2026.",
-        "Iranian drone and missile strikes on Kuwait continued into November 2026."
+        "The European Commission proposed on 7 December 2026 to add Kuwait to the EU high-risk anti-money-laundering list; it takes effect 20 days after publication in the Official Journal.",
+        "The Central Bank of Kuwait raised its discount rate to 4.00% on 10 December.",
+        "UKMTO reported Hormuz traffic about 80% below pre-war levels in early December 2026."
       ],
       "contact_email_subject": "Kuwait Gateway Guide"
     },
@@ -8542,8 +8542,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=ivory-coast"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "The EU renewed its Mali sanctions framework in December 2026, to December 2027.",
+        "The BCEAO held its policy rate at 3.00% in December 2026."
+      ],
       "contact_email_subject": "Mali Gateway Guide"
     },
     {
@@ -9488,7 +9491,7 @@
         "Agribusiness and consumer goods with robust supply-chain tracing"
       ],
       "what_to_watch": [
-        "The US, UK, EU and Canada maintain targeted sanctions, including on the Defence Ministry, both foreign-exchange state banks and MOGE",
+        "The US, UK, EU and Canada maintain targeted sanctions, including on the Defence Ministry, both foreign-exchange state banks and MOGE; the UK added five officers in November 2026",
         "Myanmar is on the FATF call-for-action list, requiring enhanced due diligence on all transactions",
         "Armed conflict continues, conflict finance affects gems, jade and timber, and the ICJ found Myanmar responsible for Rohingya genocide in November 2026"
       ],
@@ -9512,8 +9515,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "On 19 November 2026 the International Court of Justice found that Myanmar committed genocide against the Rohingya in 2017.",
-        "Targeted Western sanctions and the FATF call-for-action listing are unchanged; the FATF may consider countermeasures in February 2027."
+        "After the ICJ's genocide ruling, the UK sanctioned five senior Myanmar military officers in November 2026.",
+        "The UK plans legislation to stop aviation-fuel exports to Myanmar.",
+        "The FATF call-for-action listing is unchanged; the FATF may consider countermeasures in February 2027."
       ],
       "contact_email_subject": "Myanmar Gateway Guide"
     },
@@ -9966,7 +9970,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=niger",
       "content_slug": "niger",
       "tagline": "One of Africa's fastest-growing economies as a new crude oil exporter, under a military government with significant security and compliance considerations.",
-      "waverley_view": "Niger's growth is around 7% as oil exports rise through the WAPCO pipeline, prices are falling and its IMF programme remains on track. The country is led by a military government, faces active insurgency, is subject to targeted EU sanctions and US entry and assistance restrictions, and has nationalised resource assets, so investment needs sanctions and legal counsel, security planning and political-risk insurance.",
+      "waverley_view": "Niger's growth is around 7% as oil exports rise through the WAPCO pipeline, prices are falling and the IMF approved a new $203 million programme in December 2026. The country is led by a military government, faces active insurgency, is subject to targeted EU sanctions and US entry and assistance restrictions, and has nationalised resource assets, so investment needs sanctions and legal counsel, security planning and political-risk insurance.",
       "best_suited": [
         "Oilfield services and local content",
         "Energy-minerals partners with state firms",
@@ -10028,8 +10032,12 @@
           "url": "https://www.lordwaverley.com/guide.html?country=benin"
         }
       ],
-      "whats_changed_label": "",
-      "whats_changed": [],
+      "whats_changed_label": "December 2026 update",
+      "whats_changed": [
+        "In December 2026 the IMF Board completed the tenth and final review of Niger's Extended Credit Facility, releasing about $33 million.",
+        "The IMF also approved a new 38-month Extended Credit Facility arrangement of about $203 million.",
+        "The BCEAO held its policy rate at 3.00% in December 2026."
+      ],
       "contact_email_subject": "Niger Gateway Guide"
     },
     {
@@ -10380,7 +10388,7 @@
       ],
       "what_to_watch": [
         "Drone strikes between February and June 2026 damaged facilities at Duqm, Salalah and Sohar",
-        "Strait of Hormuz traffic remained about 65% below pre-war levels in November 2026, with no ceasefire",
+        "Strait of Hormuz traffic remained about 80% below pre-war levels in early December 2026",
         "Oil still provides about 70% of government revenue"
       ],
       "related_guides": [
@@ -10403,8 +10411,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Hormuz traffic remained about 65% below pre-war levels in November 2026.",
-        "No ceasefire was in place at the end of November 2026."
+        "UKMTO reported Hormuz traffic about 80% below pre-war levels in early December 2026.",
+        "The Central Bank of Oman raised its repo rate to 4.75% on 10 December, following the US Federal Reserve."
       ],
       "contact_email_subject": "Oman Gateway Guide"
     },
@@ -10551,8 +10559,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "In November 2026 the Board of Peace told the UN Security Council that faster implementation is needed to sustain the Gaza truce.",
-        "Israeli government formation, led by Gadi Eisenkot, remained unresolved in late November 2026."
+        "Israel approved deployment of the international stabilisation force in Gaza in late November 2026, and the Board of Peace expects it within 30 to 60 days.",
+        "A new Israeli government under Gadi Eisenkot took office on 10 December 2026."
       ],
       "contact_email_subject": "Palestine (West Bank and Gaza) Gateway Guide"
     },
@@ -10847,8 +10855,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Inflation rose to 6.3% in November 2026, above the 1–3% target range.",
-        "The central bank raised its policy rate from 4.25% to 4.5% in November 2026."
+        "The central bank held its policy rate at 4.5% in December 2026, after raising it in November.",
+        "It said it would adjust policy further if needed."
       ],
       "contact_email_subject": "Peru Gateway Guide"
     },
@@ -11193,7 +11201,7 @@
       ],
       "what_to_watch": [
         "Strikes in March 2026 damaged 17% of LNG capacity, with repairs expected to take three to five years",
-        "LNG loadings were still running at roughly half the pre-war pace in early November 2026",
+        "LNG exports of about 3.3 million tonnes in November 2026 were roughly half the pre-war level",
         "The IMF projects a 15.6% contraction in 2026"
       ],
       "related_guides": [
@@ -11214,10 +11222,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=oman"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "LNG loadings at Ras Laffan recovered to roughly half the pre-war pace in early November, up from about one-third.",
-        "The central bank held its deposit rate at 4.10% after the US Federal Reserve kept rates unchanged in October."
+        "LNG exports reached about 3.3 million tonnes in November 2026, roughly half the pre-war level and the highest since the war began.",
+        "Qatar Central Bank raised its deposit rate to 4.35% after the US Federal Reserve raised rates in December."
       ],
       "contact_email_subject": "Qatar Gateway Guide"
     },
@@ -11305,7 +11313,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=russia",
       "content_slug": "russia",
       "tagline": "A large economy currently closed to most Western investment by sanctions, with diplomacy active but no relief granted.",
-      "waverley_view": "Russia has scale, resources and strong external buffers, including $699.4bn of reserves and low public debt, but US, EU and UK sanctions prohibit most new Western investment and Russian counter-measures make exits slow and costly. For now the opportunity is limited to lawfully permitted activity, such as food, agriculture and medicine, and careful readiness for any future lawful easing.",
+      "waverley_view": "Russia has scale, resources and strong external buffers, including $687.1bn of reserves and low public debt, but US, EU and UK sanctions prohibit most new Western investment and Russian counter-measures make exits slow and costly. For now the opportunity is limited to lawfully permitted activity, such as food, agriculture and medicine, and careful readiness for any future lawful easing.",
       "best_suited": [
         "Existing operators in permitted sectors",
         "Food, agriculture and medicine supply",
@@ -11326,8 +11334,8 @@
           "label": "Annual inflation, 2 November 2026"
         },
         {
-          "value": "$699.4bn",
-          "label": "International reserves, 20 November 2026"
+          "value": "$687.1bn",
+          "label": "International reserves, end-November 2026"
         },
         {
           "value": "18.3%",
@@ -11344,7 +11352,7 @@
         "Scenario plans and relationships kept ready for any lawful normalisation"
       ],
       "what_to_watch": [
-        "US, EU and UK sanctions prohibit most new Western investment and continue to expand",
+        "US, EU and UK sanctions prohibit most new Western investment and continue to expand, with a 22nd EU package agreed in December 2026",
         "Exits need Government Commission approval, with a minimum 60% discount and a 35% budget contribution",
         "Sale proceeds and many payments are held onshore in roubles and cannot move freely abroad"
       ],
@@ -11364,9 +11372,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "International reserves were $699.4bn on 20 November 2026 and annual inflation was 6.95% on 2 November.",
-        "The UK sanctioned all ten of Russia's largest oil producers in November 2026.",
-        "US envoys met President Putin on 12 November after Abu Dhabi talks; no sanctions have been eased."
+        "International reserves were $687.1bn at the end of November 2026.",
+        "EU ambassadors agreed a 22nd sanctions package on 11 December 2026, targeting about 60 banks and more shadow-fleet vessels.",
+        "Peace talks continue, but no sanctions have been eased."
       ],
       "contact_email_subject": "Russia Gateway Guide"
     },
@@ -11986,8 +11994,8 @@
           "label": "Foreign-exchange reserves"
         },
         {
-          "value": "1.9%",
-          "label": "Inflation, September 2026"
+          "value": "1.7%",
+          "label": "Inflation, October 2026"
         },
         {
           "value": "7m",
@@ -12026,10 +12034,11 @@
           "url": "https://www.lordwaverley.com/guide.html?country=jordan"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Third-quarter flash GDP showed output up 1.3% on the quarter and non-oil activity up 1.9% year on year.",
-        "SAMA held its repo rate at 4.50% after the US Federal Reserve kept rates unchanged in October."
+        "The FY2027 budget projects spending of SR1.392 trillion and a deficit of about 3.6% of GDP.",
+        "SAMA raised its repo rate to 4.75% after the US Federal Reserve raised rates in December.",
+        "Inflation eased to 1.7% in October 2026."
       ],
       "contact_email_subject": "Saudi Arabia Gateway Guide"
     },
@@ -12104,9 +12113,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "IMF Board approval of the $2.2bn programme, first targeted for November 2026, is still pending.",
-        "The National Assembly rejected the 2026 revised budget, which the President enacted by decree on 19 November 2026.",
-        "The official creditor committee for the debt treatment has yet to be formed."
+        "The IMF has said the 2027 budget must enter into force before its Board considers the $2.2bn programme.",
+        "No IMF Board date had been announced as of mid-December 2026."
       ],
       "contact_email_subject": "Senegal Gateway Guide"
     },
@@ -12748,7 +12756,7 @@
         "Livestock, agribusiness and fisheries exports to Gulf and East African markets"
       ],
       "what_to_watch": [
-        "Al-Shabaab is under a UN sanctions regime renewed in December 2025 and national counter-terrorism listings, requiring rigorous screening of all partners",
+        "Al-Shabaab is under a UN sanctions regime renewed in November 2026 to November 2027 and national counter-terrorism listings, requiring rigorous screening of all partners",
         "Al-Shabaab controls large rural areas, and elections are set for April and May 2027 after a contested term extension",
         "Somaliland's status is disputed, and the banking sector is small with limited correspondent links"
       ],
@@ -12766,10 +12774,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=djibouti"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The main opposition bloc boycotted the government-convened election talks in November 2026.",
-        "Parliamentary elections remain set for April 2027 and the presidential vote for May 2027."
+        "The UN Security Council renewed the al-Shabaab sanctions regime in November 2026 (Resolution 2839) until 30 November 2027.",
+        "Puntland and Jubaland leaders were due in Mogadishu for electoral talks on 14 December 2026; elections remain set for April and May 2027."
       ],
       "contact_email_subject": "Somalia Gateway Guide"
     },
@@ -12999,8 +13007,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "President Kiir dissolved the unity government in September 2026.",
-        "Elections remain set for 11 February 2027, with voter registration completed in November 2026."
+        "Voter registration closed on 5 December 2026 after a seven-day extension.",
+        "Elections remain set for 11 February 2027, with campaigning due to start on 27 December 2026."
       ],
       "contact_email_subject": "South Sudan Gateway Guide"
     },
@@ -13196,7 +13204,7 @@
       ],
       "what_to_watch": [
         "The war between the army and the RSF continues, with fighting in Kordofan, Darfur and Blue Nile and no agreed truce",
-        "UN sanctions run to December 2026; the US has designated both army and RSF leaders, and the UK and EU list both sides",
+        "UN sanctions were extended in December 2026 to 12 February 2027; the US has designated both army and RSF leaders, and the UK and EU list both sides",
         "The EU has banned purchase, import and transport of Sudanese gold since July 2026, and US measures deny government credit"
       ],
       "related_guides": [
@@ -13219,9 +13227,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Official annual inflation eased to 28.3% in September 2026.",
-        "The pound reached a record of about 10,000 per dollar on the parallel market in October 2026.",
-        "UN Darfur sanctions run to 11 December 2026 pending a renewal vote."
+        "The UN Security Council extended the Darfur arms embargo and targeted sanctions in December 2026 by two months, to 12 February 2027 (resolution 2841).",
+        "The Security Council is expected to consider the regime again before February 2027."
       ],
       "contact_email_subject": "Sudan Gateway Guide"
     },
@@ -13309,7 +13316,7 @@
       "page_url": "https://www.lordwaverley.com/guide.html?country=sweden",
       "content_slug": "sweden",
       "tagline": "An innovative, low-debt Nordic economy leading Europe's clean-industry, nuclear and defence build-out.",
-      "waverley_view": "Sweden combines a 20.6% corporate tax, general government debt of 35.1% of GDP and FDI inflows of SEK 287 billion in 2025 with major projects in nuclear power, green steel and batteries. Government formation after the September 2026 election and FDI screening in sensitive sectors call for careful planning, but strong institutions and cross-party support for defence and energy make it an attractive Northern European base.",
+      "waverley_view": "Sweden combines a 20.6% corporate tax, general government debt of 35.1% of GDP and FDI inflows of SEK 287 billion in 2025 with major projects in nuclear power, green steel and batteries. A government needing cross-party support after the September 2026 election and FDI screening in sensitive sectors call for careful planning, but strong institutions and cross-party support for defence and energy make it an attractive Northern European base.",
       "best_suited": [
         "Technology and fintech",
         "Nuclear and clean energy",
@@ -13336,7 +13343,7 @@
         },
         {
           "value": "1.9%",
-          "label": "CPIF inflation, November 2026 (flash)"
+          "label": "CPIF inflation, November 2026"
         },
         {
           "value": "20.6%",
@@ -13349,7 +13356,7 @@
         "Defence and resilience as spending rises towards 3.5% of GDP by 2030"
       ],
       "what_to_watch": [
-        "No new government has yet been formed after the September 2026 election; an extraordinary election is required if four prime-ministerial votes fail",
+        "Parliament approved Ulf Kristersson for a second term as prime minister on 30 November 2026; his government will need cross-party support for new policies",
         "Investments in protected sectors need notification to the Inspectorate of Strategic Products, with fines of up to SEK 100 million for failing to notify",
         "The Riksbank raised its rate to 2% in November 2026, and investors carry krona exchange-rate risk"
       ],
@@ -13369,8 +13376,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Flash estimate shows CPIF inflation rose to 1.9% in November 2026, from 1.1% in October.",
-        "The Riksbank policy rate remains at 2%."
+        "Parliament approved Ulf Kristersson for a second term as prime minister on 30 November 2026, removing the prospect of an extraordinary election.",
+        "CPIF inflation was confirmed at 1.9% in November 2026, up from 1.1% in October."
       ],
       "contact_email_subject": "Sweden Gateway Guide"
     },
@@ -13496,7 +13503,7 @@
         "Engineering and supply work in World Bank-funded electricity, water and health programmes"
       ],
       "what_to_watch": [
-        "Persons linked to the former regime, Captagon trafficking, ISIS, al-Qa'ida and Iran remain designated, so every partner must be screened",
+        "Persons linked to the former regime, Captagon trafficking, ISIS, al-Qa'ida and Iran remain designated, and some controlled items still need US export licences, so every partner must be screened",
         "Syria remains on the FATF grey list, and correspondent banking is still thin",
         "ISIS remnants and Israeli military activity in the south persist"
       ],
@@ -13520,8 +13527,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "US defence exports to Syria under the ITAR moved from a policy of denial to case-by-case licence review on 1 October 2026.",
-        "ITAR-controlled transactions involving Syria still require a licence, assessed case by case."
+        "On 8 December 2026 the US Commerce Department moved Syria to low-risk Country Group B, removing licence requirements for uncontrolled goods.",
+        "Licences may still be needed for controlled items and restricted end users."
       ],
       "contact_email_subject": "Syria Gateway Guide"
     },
@@ -14628,8 +14635,8 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "The 10 November Abu Dhabi talks agreed a prisoner exchange but no settlement or ceasefire.",
-        "European partners are expected to join the next round of talks."
+        "IMF staff and Ukraine reached agreement on 6 December 2026 on the combined second and third programme reviews, which would lift total disbursements to $3.9bn once the IMF Board approves.",
+        "US, European and Ukrainian officials continued to coordinate on peace talks in December; no settlement has been reached."
       ],
       "contact_email_subject": "Ukraine Gateway Guide"
     },
@@ -14680,7 +14687,7 @@
         "Energy logistics, as a second bypass pipeline to Fujairah doubles capacity by 2027"
       ],
       "what_to_watch": [
-        "Shipping through the Strait of Hormuz was still about 65% below pre-war levels in November 2026",
+        "Shipping through the Strait of Hormuz was about 80% below pre-war levels in early December 2026",
         "Iranian missiles and drones have targeted the UAE, including the Fujairah oil zone in May 2026",
         "Iran-linked trade requires careful sanctions screening of counterparties"
       ],
@@ -14704,8 +14711,9 @@
       ],
       "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Hormuz shipping was still about 65% below pre-war levels in November 2026.",
-        "The guide's Hormuz risk entry now reflects November rather than October conditions."
+        "UKMTO reported Hormuz traffic about 80% below pre-war levels in early December 2026.",
+        "The UAE Central Bank raised its base rate to 4.15% after the US Federal Reserve raised rates in December.",
+        "Dubai inflation rose to 5.5% in October 2026."
       ],
       "contact_email_subject": "United Arab Emirates Gateway Guide"
     },
@@ -15219,11 +15227,10 @@
           "url": "https://www.lordwaverley.com/guide.html?country=brazil"
         }
       ],
-      "whats_changed_label": "November 2026 update",
+      "whats_changed_label": "December 2026 update",
       "whats_changed": [
-        "Officially reported oil output rose to 1.224 million barrels a day in October 2026 (1.158 million on OPEC secondary sources).",
-        "The official exchange rate reached about 902 bolívars per dollar on 11 November 2026.",
-        "On 2 November the US reaffirmed a phased plan placing elections after recovery and reconciliation; no election date has been set."
+        "OFAC issued General License 5BB, deferring authorised transactions in the PDVSA 2020 bond to 22 January 2027.",
+        "US sanctions on the government, PDVSA and the central bank remain in force, and EU measures run to 10 January 2027."
       ],
       "contact_email_subject": "Venezuela Gateway Guide"
     },
