@@ -99,7 +99,7 @@
         a.href = urlFor(l[0]);
         a.lang = l[0];
         a.hreflang = l[0];
-        a.textContent = l[1];
+        a.textContent = l[0] === 'en' ? 'English (root language)' : l[1];
         if (l[0] === langCode) a.setAttribute('aria-current', 'true');
         a.addEventListener('click', function () { store(l[0]); });
         li.appendChild(a);
