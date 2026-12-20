@@ -30,7 +30,6 @@ NOTES FOR THE DEVELOPER
     The individual source guides do not need a copy of the site menu.
   * Guide files are stored in assets/guides/html/ and assets/guides/pdf/.
   * Article links point to the existing files on www.lordwaverley.com.
-  * The language selector (EN) is a placeholder for the 14 language versions.
 
 COUNTRY NAMING
   * Timor-Leste must be shown as "East Timor" in headings and lists:
@@ -57,3 +56,16 @@ COUNTRY NAMING
   * Existing routes, regional styling, Cape Verde and East Timor names are preserved.
   * The complete 209-country summary catalogue is in assets/guides/gateway-guide-cards.json.
   * Guide HTML, PDF and viewer cache versions are 20261128.
+
+LANGUAGES
+  * English is the root language. Translated copies of the four main pages sit in language folders:
+    fr es pt de it ru ar fa tr hi zh ja ko id (for example /fr/index.html).
+  * On a first visit, assets/i18n.js opens the visitor's browser language if it is one of these,
+    otherwise English. The language menu in the header lets visitors switch, and their choice is remembered.
+  * Gateway Guides, articles and other documents stay in English.
+  * The language folders are generated. Do not edit them by hand. After changing an English page, run:
+        python3 tools/build_i18n.py
+    Translations are in i18n/<lang>.json, item by item against i18n/en.json. The script lists any
+    English text that has no translation yet; it shows in English on the translated pages until added.
+  * Arabic and Persian pages are laid out right to left. Script fonts for Arabic, Persian and Hindi
+    are in assets/fonts (SIL Open Font License).

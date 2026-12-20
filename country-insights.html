@@ -16,6 +16,25 @@ img{max-width:100%}
 a{color:#7A5C2E}a:hover{color:#4F3B1C}
 button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCBA4;outline-offset:2px}
 </style>
+<!-- i18n:head -->
+<link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/country-insights.html">
+<link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/country-insights.html">
+<link rel="alternate" hreflang="es" href="https://www.lordwaverley.com/es/country-insights.html">
+<link rel="alternate" hreflang="pt" href="https://www.lordwaverley.com/pt/country-insights.html">
+<link rel="alternate" hreflang="de" href="https://www.lordwaverley.com/de/country-insights.html">
+<link rel="alternate" hreflang="it" href="https://www.lordwaverley.com/it/country-insights.html">
+<link rel="alternate" hreflang="ru" href="https://www.lordwaverley.com/ru/country-insights.html">
+<link rel="alternate" hreflang="ar" href="https://www.lordwaverley.com/ar/country-insights.html">
+<link rel="alternate" hreflang="fa" href="https://www.lordwaverley.com/fa/country-insights.html">
+<link rel="alternate" hreflang="tr" href="https://www.lordwaverley.com/tr/country-insights.html">
+<link rel="alternate" hreflang="hi" href="https://www.lordwaverley.com/hi/country-insights.html">
+<link rel="alternate" hreflang="zh" href="https://www.lordwaverley.com/zh/country-insights.html">
+<link rel="alternate" hreflang="ja" href="https://www.lordwaverley.com/ja/country-insights.html">
+<link rel="alternate" hreflang="ko" href="https://www.lordwaverley.com/ko/country-insights.html">
+<link rel="alternate" hreflang="id" href="https://www.lordwaverley.com/id/country-insights.html">
+<link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/country-insights.html">
+<script src="assets/i18n.js?v=c348b4c4"></script>
+<!-- /i18n:head -->
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1A2433; background: #F7F5F0; line-height: 1.6; min-height: 100vh">
@@ -86,6 +105,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   var BAND = {"Europe": "#5B7286", "Africa": "#A88B57", "Middle East": "#9C6B5E", "Eurasia": "#7B6F8E", "Asia East": "#5E8580", "Asia West": "#8E8456", "Oceania": "#4F7A93", "North America": "#6C7A89", "Latin America": "#B07A5A", "Caribbean": "#5C8F8A"};
   var TINT = {"Europe": "#EBEEF0", "Africa": "#F5F1EB", "Middle East": "#F3EDEC", "Eurasia": "#EFEEF1", "Asia East": "#ECF0F0", "Asia West": "#F1F0EB", "Oceania": "#EAEFF2", "North America": "#EDEFF1", "Latin America": "#F6EFEB", "Caribbean": "#EBF2F1"};
   var ACCENT = {"Europe": "#4D6172", "Africa": "#8F764A", "Middle East": "#855B50", "Eurasia": "#695E79", "Asia East": "#50716D", "Asia West": "#797049", "Oceania": "#43687D", "North America": "#5C6874", "Latin America": "#96684C", "Caribbean": "#4E7A75"};
+  var LW = window.LW || { lang: 'en', root: '', t: function (s, v) { return s.replace(/\{(\w+)\}/g, function (m, k) { return v[k]; }); }, country: function (code, name) { return name; } };
+  function T(s, v) { return LW.t(s, v || {}); }
+  var NAME = {};
+  DATA.forEach(function (d) { NAME[d[4]] = LW.country(d[1].split(' ').pop(), d[0], d[4]); });
+  var COLLATOR = typeof Intl !== 'undefined' && Intl.Collator ? new Intl.Collator(LW.lang) : { compare: function (a, b) { return a < b ? -1 : a > b ? 1 : 0; } };
   var params = new URLSearchParams(location.search);
 
   var requestedRegion = params.get('region');
@@ -104,28 +128,29 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
       var on = r === region;
       var b = document.createElement('button');
       b.type = 'button';
-      b.textContent = r === 'All' ? 'All regions' : r;
+      b.textContent = r === 'All' ? T('All regions') : T(r);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       b.style.cssText = 'font: inherit; font-size: 14px; cursor: pointer; min-height: 44px; padding: 10px 16px; border-radius: 2px; border: 1px solid ' + (on ? '#1F2A3A' : '#D5CEC0') + '; background: ' + (on ? '#1F2A3A' : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : '#1F2A3A');
       b.addEventListener('click', function () { region = r; update(); });
       filter.appendChild(b);
     });
   }
-  function normalise(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); }
+  function normalise(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, ''); }
   function update() {
     var q = normalise(input.value);
     var shown = DATA.filter(function (d) {
-      return (region === 'All' || d[2] === region || (region === 'Asia' && (d[2] === 'Asia East' || d[2] === 'Asia West')) || (region === 'Americas' && (d[2] === 'North America' || d[2] === 'Latin America' || d[2] === 'Caribbean'))) && (!q || normalise(d[0]).indexOf(q) !== -1);
+      return (region === 'All' || d[2] === region || (region === 'Asia' && (d[2] === 'Asia East' || d[2] === 'Asia West')) || (region === 'Americas' && (d[2] === 'North America' || d[2] === 'Latin America' || d[2] === 'Caribbean'))) && (!q || normalise(d[0]).indexOf(q) !== -1 || normalise(NAME[d[4]]).indexOf(q) !== -1);
     });
+    if (LW.lang !== 'en') shown.sort(function (a, b) { return REGIONS.indexOf(a[2]) - REGIONS.indexOf(b[2]) || COLLATOR.compare(NAME[a[4]], NAME[b[4]]); });
     grid.innerHTML = shown.map(function (d, i) {
-      var heading = i === 0 || shown[i - 1][2] !== d[2] ? '<h2 style="grid-column: 1 / -1; margin: 24px 0 4px; padding-left: 14px; border-left: 5px solid ' + BAND[d[2]] + '; font-size: 24px; color: #1F2A3A">' + esc(d[2]) + '</h2>' : '';
-      var tag = d[3] ? d[2] + ' · ' + d[3] : d[2];
+      var heading = i === 0 || shown[i - 1][2] !== d[2] ? '<h2 style="grid-column: 1 / -1; margin: 24px 0 4px; padding-inline-start: 14px; border-inline-start: 5px solid ' + BAND[d[2]] + '; font-size: 24px; color: #1F2A3A">' + esc(T(d[2])) + '</h2>' : '';
+      var tag = d[3] ? T(d[2]) + ' · ' + d[3] : T(d[2]);
       return heading + '<a href="guide.html?country=' + d[4] + '" style="background: ' + TINT[d[2]] + '; border: 1px solid ' + BAND[d[2]] + '; border-top: 4px solid ' + BAND[d[2]] + '; text-decoration: none; color: #1F2A3A; padding: 24px; display: flex; flex-direction: column; gap: 18px; min-height: 140px; justify-content: space-between">' +
-        '<span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-family: \'Cormorant Garamond\', Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.1; color: ' + ACCENT[d[2]] + '">' + esc(d[0]) + '</span>' +
-        '<span style="flex: none; display: flex; gap: 6px">' + d[1].split(' ').map(function (c) { return '<img src="assets/flags/' + c.toLowerCase() + '.svg" alt="" width="40" height="30" loading="lazy" style="width: 40px; height: 30px; object-fit: cover; border: 1px solid #D5CEC0; border-radius: 2px; background: #FFFFFF">'; }).join('') + '</span></span>' +
+        '<span style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px"><span style="font-family: \'Cormorant Garamond\', Georgia, serif; font-size: 26px; font-weight: 600; line-height: 1.1; color: ' + ACCENT[d[2]] + '">' + esc(NAME[d[4]]) + '</span>' +
+        '<span style="flex: none; display: flex; gap: 6px">' + d[1].split(' ').map(function (c) { return '<img src="' + LW.root + 'assets/flags/' + c.toLowerCase() + '.svg" alt="" width="40" height="30" loading="lazy" style="width: 40px; height: 30px; object-fit: cover; border: 1px solid #D5CEC0; border-radius: 2px; background: #FFFFFF">'; }).join('') + '</span></span>' +
         '<span style="display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #4A5568"><span>' + esc(tag) + '</span>' + arrow + '</span></a>';
     }).join('');
-    countLine.textContent = 'Showing ' + shown.length + ' of ' + DATA.length + ' country profiles';
+    countLine.textContent = T('Showing {n} of {total} country profiles', { n: shown.length, total: DATA.length });
     empty.hidden = shown.length !== 0;
     drawButtons();
     var url = new URL(location.href);

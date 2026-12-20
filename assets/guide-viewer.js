@@ -842,25 +842,28 @@
 };
   var country = new URLSearchParams(location.search).get('country');
   var guide = Object.prototype.hasOwnProperty.call(guides, country) ? guides[country] : null;
+  var LW = window.LW || { root: '', t: function (s, v) { return s.replace(/\{(\w+)\}/g, function (m, k) { return v[k]; }); }, country: function (code, name) { return name; } };
+  function T(s, v) { return LW.t(s, v || {}); }
   var title = document.getElementById('guide-title');
   var status = document.getElementById('guide-status');
   var frame = document.getElementById('guide-frame');
   var pdf = document.getElementById('guide-pdf');
   if (!guide) {
-    title.textContent = 'Guide not found';
-    status.textContent = 'Choose a country from the country list to read its guide.';
+    title.textContent = T('Guide not found');
+    status.textContent = T('Choose a country from the country list to read its guide.');
     return;
   }
-  title.textContent = guide[0];
-  document.title = guide[0] + ' | Lord Waverley Gateway Guide';
-  frame.title = guide[0] + ' Gateway Guide';
-  pdf.href = 'assets/guides/pdf/' + guide[1] + '?v=' + guideVersion;
-  pdf.setAttribute('aria-label', 'Download the PDF guide to ' + guide[0]);
+  var name = LW.country((window.LW_CODES || {})[country], guide[0], country);
+  title.textContent = name;
+  document.title = T('{country} | Lord Waverley Gateway Guide', { country: name });
+  frame.title = T('{country} Gateway Guide', { country: name });
+  pdf.href = LW.root + 'assets/guides/pdf/' + guide[1] + '?v=' + guideVersion;
+  pdf.setAttribute('aria-label', T('Download the PDF guide to {country}', { country: name }));
   pdf.hidden = false;
   function unavailable() {
     frame.hidden = true;
     status.hidden = false;
-    status.textContent = 'The online guide could not be loaded. You can still download the PDF above.';
+    status.textContent = T('The online guide could not be loaded. You can still download the PDF above.');
   }
   frame.addEventListener('error', unavailable);
   frame.addEventListener('load', function () {
@@ -893,5 +896,5 @@
       status.hidden = true;
     }
   });
-  frame.src = 'assets/guides/html/' + country + '.html?v=' + guideVersion;
+  frame.src = LW.root + 'assets/guides/html/' + country + '.html?v=' + guideVersion;
 })();
