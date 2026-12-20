@@ -15,9 +15,9 @@ from i18n_common import PAGES, walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
-LANGS = ['fr', 'es', 'es-mx', 'pt', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
+LANGS = ['fr', 'es', 'es-mx', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
 RTL = {'ar', 'fa', 'he'}
-HTML_LANG = {'es-mx': 'es-MX'}
+HTML_LANG = {'es-mx': 'es-MX', 'pt-br': 'pt-BR'}
 SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi'}
 # Strings used by page scripts rather than the HTML itself.
 SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia West', 'Oceania', 'North America',
@@ -47,7 +47,7 @@ def write(path, text):
 def country_names(lang, codes):
     """Country names in the page language from CLDR (Babel), so they do not depend on the browser."""
     from babel import Locale
-    loc = Locale.parse(lang.replace('-', '_').replace('_mx', '_MX'))
+    loc = Locale.parse(HTML_LANG.get(lang, lang).replace('-', '_'))
     return {c: loc.territories[c] for c in sorted(set(codes.values()) | {'TW', 'FK'}) if c in loc.territories}
 
 
