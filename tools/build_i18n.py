@@ -15,8 +15,9 @@ from i18n_common import PAGES, walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
-LANGS = ['fr', 'es', 'pt', 'de', 'it', 'ru', 'ar', 'fa', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
+LANGS = ['fr', 'es', 'es-mx', 'pt', 'de', 'it', 'ru', 'ar', 'fa', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
 RTL = {'ar', 'fa'}
+HTML_LANG = {'es-mx': 'es-MX'}
 SCRIPT_FONTS = {'ar', 'fa', 'hi'}
 # Strings used by page scripts rather than the HTML itself.
 SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia West', 'Oceania', 'North America',
@@ -48,7 +49,7 @@ def head_block(page, lang, strings, codes):
     lines = [HEAD_START]
     for code in ['en'] + LANGS:
         url = SITE + ('' if code == 'en' else code + '/') + ('' if page == 'index.html' else page)
-        lines.append('<link rel="alternate" hreflang="%s" href="%s">' % (code, url))
+        lines.append('<link rel="alternate" hreflang="%s" href="%s">' % (HTML_LANG.get(code, code), url))
     lines.append('<link rel="alternate" hreflang="x-default" href="%s">' % (SITE + ('' if page == 'index.html' else page)))
     if lang in SCRIPT_FONTS:
         lines.append('<link rel="stylesheet" href="../assets/fonts/%s.css">' % lang)
@@ -108,7 +109,7 @@ for lang in LANGS:
         src = read(page)
         src = re.sub(re.escape(HEAD_START) + r'.*?' + re.escape(HEAD_END) + r'\n?', '', src, flags=re.S)
         out = walk(src, t, t, t)
-        attrs = 'lang="%s"%s data-root="../"' % (lang, ' dir="rtl"' if lang in RTL else '')
+        attrs = 'lang="%s"%s data-root="../"' % (HTML_LANG.get(lang, lang), ' dir="rtl"' if lang in RTL else '')
         out = re.sub(r'<html[^>]*>', '<html %s>' % attrs, out, count=1)
         out = rewrite_urls(out)
         strings = {k: table[k] for k in SCRIPT_KEYS if k in table}

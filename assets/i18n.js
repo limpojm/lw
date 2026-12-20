@@ -3,13 +3,14 @@
 (function () {
   'use strict';
   var LANGS = [
-    ['en', 'English'], ['fr', 'Français'], ['es', 'Español'], ['pt', 'Português'], ['de', 'Deutsch'],
+    ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português'], ['de', 'Deutsch'],
     ['it', 'Italiano'], ['ru', 'Русский'], ['ar', 'العربية'], ['fa', 'فارسی'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var html = document.documentElement;
   var lang = html.getAttribute('lang') || 'en';
+  var langCode = lang.toLowerCase();
   var root = html.getAttribute('data-root') || '';
   var KEY = 'lw-lang';
   var page = location.pathname.split('/').pop() || 'index.html';
@@ -22,12 +23,14 @@
   function store(code) { try { localStorage.setItem(KEY, code); } catch (e) { /* storage unavailable */ } }
 
   // Open the visitor's language on their first visit to the English pages.
-  if (lang === 'en' && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {
+  if (langCode === 'en' && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {
     var choice = stored();
     if (!choice) {
       var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
       for (var i = 0; i < prefs.length; i++) {
-        var base = String(prefs[i]).toLowerCase().split('-')[0];
+        var full = String(prefs[i]).toLowerCase();
+        if (CODES.indexOf(full) > -1 && full !== 'en') { choice = full; break; }
+        var base = full.split('-')[0];
         if (base === 'in') base = 'id';
         if (base === 'en') break;
         if (CODES.indexOf(base) > -1) { choice = base; break; }
@@ -54,7 +57,7 @@
     },
     country: function (code, english, slug) {
       if (lang === 'en') return english;
-      if (slug === 'east-timor') return EAST_TIMOR[lang] || english;
+      if (slug === 'east-timor') return EAST_TIMOR[langCode] || EAST_TIMOR[langCode.split('-')[0]] || english;
       if (slug === 'taiwan') code = 'TW';
       if (slug && slug.indexOf('falkland') === 0) code = 'FK';
       if (!regionNames || !code) return english;
@@ -86,7 +89,7 @@
       var details = document.createElement('details');
       details.className = 'lw-lang';
       details.setAttribute('translate', 'no');
-      var current = LANGS.filter(function (l) { return l[0] === lang; })[0] || LANGS[0];
+      var current = LANGS.filter(function (l) { return l[0] === langCode; })[0] || LANGS[0];
       details.innerHTML = '<summary aria-label="' + window.LW.t('Language') + '"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"></path></svg><span>' + current[1] + '</span></summary>';
       var list = document.createElement('ul');
       LANGS.forEach(function (l) {
@@ -96,7 +99,7 @@
         a.lang = l[0];
         a.hreflang = l[0];
         a.textContent = l[1];
-        if (l[0] === lang) a.setAttribute('aria-current', 'true');
+        if (l[0] === langCode) a.setAttribute('aria-current', 'true');
         a.addEventListener('click', function () { store(l[0]); });
         li.appendChild(a);
         list.appendChild(li);
