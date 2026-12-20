@@ -59,7 +59,7 @@ COUNTRY NAMING
 
 LANGUAGES
   * English is the root language. Translated copies of the four main pages sit in language folders:
-    fr es es-mx pt de it ru kk uz ar fa tr hi zh ja ko id (for example /fr/index.html; es is Spain, es-mx Mexico).
+    fr es es-mx pt de it ru kk uz ar fa he tr hi zh ja ko id (for example /fr/index.html; es is Spain, es-mx Mexico).
   * On a first visit, assets/i18n.js opens the visitor's browser language if it is one of these,
     otherwise English. The language menu in the header lets visitors switch, and their choice is remembered.
   * Gateway Guides, articles and other documents stay in English.
@@ -67,5 +67,5 @@ LANGUAGES
         python3 tools/build_i18n.py
     Translations are in i18n/<lang>.json, item by item against i18n/en.json. The script lists any
     English text that has no translation yet; it shows in English on the translated pages until added.
-  * Arabic and Persian pages are laid out right to left. Script fonts for Arabic, Persian and Hindi
+  * Arabic, Persian and Hebrew pages are laid out right to left. Script fonts for Arabic, Persian, Hebrew and Hindi
     are in assets/fonts (SIL Open Font License).

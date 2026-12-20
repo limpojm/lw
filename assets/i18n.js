@@ -4,7 +4,7 @@
   'use strict';
   var LANGS = [
     ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português'], ['de', 'Deutsch'],
-    ['it', 'Italiano'], ['ru', 'Русский'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['tr', 'Türkçe'],
+    ['it', 'Italiano'], ['ru', 'Русский'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
@@ -44,7 +44,7 @@
 
   var strings = window.LW_STRINGS || {};
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
-    ru: 'Восточный Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste' };
+    ru: 'Восточный Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 
@@ -82,7 +82,7 @@
       '.lw-lang li a:hover,.lw-lang li a[aria-current]{background:#13223A;color:#DCCBA4!important}' +
       '.lw-lang-list a{color:inherit;text-decoration:none}.lw-lang-list a:hover{color:#DCCBA4}' +
       '[dir=rtl] a svg,[dir=rtl] button svg{transform:scaleX(-1)}' +
-      'html[lang=ar] *,html[lang=fa] *,html[lang=hi] *{letter-spacing:0!important}';
+      'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *{letter-spacing:0!important}';
     document.head.appendChild(style);
 
     var nav = document.querySelector('nav[aria-label]');
