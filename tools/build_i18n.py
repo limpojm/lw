@@ -15,7 +15,7 @@ from i18n_common import PAGES, walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
-LANGS = ['fr', 'es', 'es-mx', 'pt', 'de', 'it', 'ru', 'ar', 'fa', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
+LANGS = ['fr', 'es', 'es-mx', 'pt', 'de', 'it', 'ru', 'kk', 'uz', 'ar', 'fa', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
 RTL = {'ar', 'fa'}
 HTML_LANG = {'es-mx': 'es-MX'}
 SCRIPT_FONTS = {'ar', 'fa', 'hi'}
@@ -44,6 +44,13 @@ def write(path, text):
         f.write(text)
 
 
+def country_names(lang, codes):
+    """Country names in the page language from CLDR (Babel), so they do not depend on the browser."""
+    from babel import Locale
+    loc = Locale.parse(lang.replace('-', '_').replace('_mx', '_MX'))
+    return {c: loc.territories[c] for c in sorted(set(codes.values()) | {'TW', 'FK'}) if c in loc.territories}
+
+
 def head_block(page, lang, strings, codes):
     prefix = '' if lang == 'en' else '../'
     lines = [HEAD_START]
@@ -57,6 +64,8 @@ def head_block(page, lang, strings, codes):
         lines.append('<script>window.LW_STRINGS=%s;</script>' % json.dumps(strings, ensure_ascii=False))
     if codes and page == 'guide.html':
         lines.append('<script>window.LW_CODES=%s;</script>' % json.dumps(codes, separators=(',', ':')))
+    if codes and lang != 'en' and page in ('guide.html', 'country-insights.html'):
+        lines.append('<script>window.LW_NAMES=%s;</script>' % json.dumps(country_names(lang, codes), ensure_ascii=False, separators=(',', ':')))
     lines.append('<script src="%sassets/i18n.js?v=%s"></script>' % (prefix, VERSION))
     lines.append(HEAD_END)
     return '\n'.join(lines)

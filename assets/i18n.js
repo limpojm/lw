@@ -4,7 +4,7 @@
   'use strict';
   var LANGS = [
     ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português'], ['de', 'Deutsch'],
-    ['it', 'Italiano'], ['ru', 'Русский'], ['ar', 'العربية'], ['fa', 'فارسی'], ['tr', 'Türkçe'],
+    ['it', 'Italiano'], ['ru', 'Русский'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
@@ -44,7 +44,7 @@
 
   var strings = window.LW_STRINGS || {};
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
-    ru: 'Восточный Тимор', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste' };
+    ru: 'Восточный Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 
@@ -60,6 +60,7 @@
       if (slug === 'east-timor') return EAST_TIMOR[langCode] || EAST_TIMOR[langCode.split('-')[0]] || english;
       if (slug === 'taiwan') code = 'TW';
       if (slug && slug.indexOf('falkland') === 0) code = 'FK';
+      if (window.LW_NAMES && window.LW_NAMES[code]) return window.LW_NAMES[code];
       if (!regionNames || !code) return english;
       var name;
       try { name = regionNames.of(code); } catch (e) { name = null; }
