@@ -22,6 +22,17 @@
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function store(code) { try { localStorage.setItem(KEY, code); } catch (e) { /* storage unavailable */ } }
 
+  // Editor view: add ?languages=all to any page address to list every language in the menu
+  // in this browser (for checking translations); ?languages=off returns to the public view.
+  var EDITOR_KEY = 'lw-all-languages';
+  var editor = false;
+  try {
+    var flag = new URLSearchParams(location.search).get('languages');
+    if (flag === 'all') localStorage.setItem(EDITOR_KEY, '1');
+    if (flag === 'off') localStorage.removeItem(EDITOR_KEY);
+    editor = localStorage.getItem(EDITOR_KEY) === '1';
+  } catch (e) { editor = false; }
+
   // The first of the visitor's browser languages that the site has (English counts), or null.
   function browserChoice() {
     var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
@@ -89,11 +100,12 @@
 
     // The menus offer English (the root language) and the visitor's own language.
     // If the visitor's browser language is not one the site has, every language is listed.
+    // Visitors whose browser language is English, or one the site does not have, see no menu on the English pages.
     var other = langCode !== 'en' ? langCode : browserChoice();
-    var offered = other && other !== 'en' ? LANGS.filter(function (l) { return l[0] === 'en' || l[0] === other; }) : LANGS;
+    var offered = editor ? LANGS : other && other !== 'en' ? LANGS.filter(function (l) { return l[0] === 'en' || l[0] === other; }) : [];
 
     var nav = document.querySelector('nav[aria-label]');
-    if (nav) {
+    if (nav && offered.length) {
       var details = document.createElement('details');
       details.className = 'lw-lang';
       details.setAttribute('translate', 'no');
@@ -108,7 +120,7 @@
         a.hreflang = l[0];
         a.textContent = l[0] === 'en' ? 'English (root language)' : l[1];
         if (l[0] === langCode) a.setAttribute('aria-current', 'true');
-        a.addEventListener('click', function () { store(l[0]); });
+        a.addEventListener('click', function () { if (!editor) store(l[0]); });
         li.appendChild(a);
         list.appendChild(li);
       });
@@ -122,13 +134,14 @@
 
     Array.prototype.forEach.call(document.querySelectorAll('.lw-lang-list'), function (el) {
       el.innerHTML = '';
+      if (!offered.length) { el.style.display = 'none'; return; }
       offered.forEach(function (l, i) {
         if (i) el.appendChild(document.createTextNode(' · '));
         var a = document.createElement('a');
         a.href = urlFor(l[0]);
         a.lang = l[0];
         a.textContent = l[1];
-        a.addEventListener('click', function () { store(l[0]); });
+        a.addEventListener('click', function () { if (!editor) store(l[0]); });
         el.appendChild(a);
       });
     });

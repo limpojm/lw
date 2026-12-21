@@ -67,5 +67,9 @@ LANGUAGES
         python3 tools/build_i18n.py
     Translations are in i18n/<lang>.json, item by item against i18n/en.json. The script lists any
     English text that has no translation yet; it shows in English on the translated pages until added.
+  * Visitors whose browser is in English (or a language the site does not have) see no language menu.
+    Visitors in a translated language see that language and English. To check every language,
+    add ?languages=all to any page address (for example lordwaverley.com/?languages=all); the full
+    menu then stays on in that browser until ?languages=off is used.
   * Arabic, Persian and Hebrew pages are laid out right to left. Script fonts for Arabic, Persian, Hebrew and Hindi
     are in assets/fonts (SIL Open Font License).
