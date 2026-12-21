@@ -22,20 +22,22 @@
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function store(code) { try { localStorage.setItem(KEY, code); } catch (e) { /* storage unavailable */ } }
 
+  // The first of the visitor's browser languages that the site has (English counts), or null.
+  function browserChoice() {
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < prefs.length; i++) {
+      var full = String(prefs[i]).toLowerCase();
+      if (CODES.indexOf(full) > -1) return full;
+      var base = full.split('-')[0];
+      if (base === 'in') base = 'id';
+      if (CODES.indexOf(base) > -1) return base;
+    }
+    return null;
+  }
+
   // Open the visitor's language on their first visit to the English pages.
   if (langCode === 'en' && !/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)) {
-    var choice = stored();
-    if (!choice) {
-      var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
-      for (var i = 0; i < prefs.length; i++) {
-        var full = String(prefs[i]).toLowerCase();
-        if (CODES.indexOf(full) > -1 && full !== 'en') { choice = full; break; }
-        var base = full.split('-')[0];
-        if (base === 'in') base = 'id';
-        if (base === 'en') break;
-        if (CODES.indexOf(base) > -1) { choice = base; break; }
-      }
-    }
+    var choice = stored() || browserChoice();
     if (choice && choice !== 'en' && CODES.indexOf(choice) > -1) {
       location.replace(urlFor(choice));
       return;
@@ -92,8 +94,12 @@
       details.setAttribute('translate', 'no');
       var current = LANGS.filter(function (l) { return l[0] === langCode; })[0] || LANGS[0];
       details.innerHTML = '<summary aria-label="' + window.LW.t('Language') + '"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9s1.3-6.3 3.8-9z"></path></svg><span>' + current[1] + '</span></summary>';
+      // The menu offers English (the root language) and the visitor's own language.
+      // If the visitor's browser language is not one the site has, every language is listed.
+      var other = langCode !== 'en' ? langCode : browserChoice();
+      var offered = other && other !== 'en' ? LANGS.filter(function (l) { return l[0] === 'en' || l[0] === other; }) : LANGS;
       var list = document.createElement('ul');
-      LANGS.forEach(function (l) {
+      offered.forEach(function (l) {
         var li = document.createElement('li');
         var a = document.createElement('a');
         a.href = urlFor(l[0]);
