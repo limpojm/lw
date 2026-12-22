@@ -385,6 +385,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     <p class="lw-dialog-intro">Tell us about your organisation and the services you offer. We will be in touch where there is a fit.</p>
     <input type="hidden" name="_subject" value="Supplier registration">
     <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
     <input type="hidden" name="Site language" value="en" data-site-language>
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
     <label><span>Name <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
@@ -435,17 +436,43 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
   form.querySelector('[data-close-supplier]').addEventListener('click', close);
   dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); });
   if (location.hash === '#register-supplier') open();
+  var params = new URLSearchParams(location.search);
+  if (params.get('registered') === '1') {
+    open();
+    status.textContent = t('Thank you. Your registration has been received.');
+  }
+  var nextField = form.querySelector('input[name="_next"]');
+  if (nextField) nextField.value = location.origin + location.pathname + '?registered=1';
+  var fallback = false;
+  function plainSubmit() {
+    // Hand over to an ordinary form post, which FormSubmit always accepts; it returns to this page afterwards.
+    fallback = true;
+    HTMLFormElement.prototype.submit.call(form);
+  }
   form.addEventListener('submit', function (e) {
-    if (!window.fetch || !window.FormData) return;
+    if (fallback || !window.fetch || !window.FormData) return;
     e.preventDefault();
     submit.disabled = true;
     status.classList.remove('is-error');
     status.textContent = t('Sending…');
-    fetch('https://formsubmit.co/ajax/office@lordwaverley.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
-      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
-      .then(function () { form.reset(); status.textContent = t('Thank you. Your registration has been received.'); })
-      .catch(function () { status.classList.add('is-error'); status.textContent = t('Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.'); })
-      .then(function () { submit.disabled = false; });
+    var controller = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (controller) controller.abort(); }, 15000);
+    fetch('https://formsubmit.co/ajax/office@lordwaverley.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: controller ? controller.signal : undefined })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        clearTimeout(timer);
+        submit.disabled = false;
+        if (res.ok && String(res.j.success) !== 'false') {
+          form.reset();
+          status.textContent = t('Thank you. Your registration has been received.');
+        } else if (res.j && res.j.message) {
+          status.classList.add('is-error');
+          status.textContent = res.j.message;
+        } else {
+          plainSubmit();
+        }
+      })
+      .catch(function () { clearTimeout(timer); plainSubmit(); });
   });
 })();
 </script>
