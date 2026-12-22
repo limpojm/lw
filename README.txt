@@ -73,3 +73,13 @@ LANGUAGES
     menu then stays on in that browser until ?languages=off is used.
   * Arabic, Persian and Hebrew pages are laid out right to left. Script fonts for Arabic, Persian, Hebrew and Hindi
     are in assets/fonts (SIL Open Font License).
+
+SUPPLIER REGISTRATION (ON HOLD)
+  * The "Register as a Supplier" form is built and translated but its button is removed from the
+    home page for now. The form is still in index.html (dialog id "supplier-form") with fields:
+    Name, Organisation, Website, Email, Sector, Country, Preferred marketplace, Services offered,
+    all required. It can be opened directly with index.html#register-supplier.
+  * To bring it back: add a button with the attribute data-open-supplier to the hero buttons.
+  * It currently posts to FormSubmit, which did not work reliably. The plan is to switch to
+    Web3Forms (web3forms.com): get an access key for office@lordwaverley.com, then post to
+    https://api.web3forms.com/submit with the access_key field.
