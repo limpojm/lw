@@ -389,13 +389,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     <input type="hidden" name="Site language" value="en" data-site-language>
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
     <label><span>Ім’я <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
-    <label><span>Організація</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>Організація <b aria-hidden="true">*</b></span><input type="text" name="Organisation" required autocomplete="organization"></label>
     <label><span>Вебсайт <b aria-hidden="true">*</b></span><input type="text" name="Website" required inputmode="url" autocomplete="url" placeholder="www.example.com"></label>
     <label><span>Електронна пошта <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
     <label><span>Галузь <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">Виберіть галузь</option><option value="Agriculture &amp; Food">Сільське господарство та продовольство</option><option value="Defence &amp; Security">Оборона та безпека</option><option value="Education &amp; Training">Освіта та навчання</option><option value="Energy &amp; Natural Resources">Енергетика та природні ресурси</option><option value="Financial Services">Фінансові послуги</option><option value="Healthcare &amp; Pharmaceuticals">Охорона здоров’я та фармацевтика</option><option value="Infrastructure &amp; Construction">Інфраструктура та будівництво</option><option value="Legal &amp; Professional Services">Юридичні та професійні послуги</option><option value="Manufacturing">Обробна промисловість</option><option value="Mining &amp; Minerals">Гірнича справа та корисні копалини</option><option value="Technology &amp; Telecoms">Технології та телекомунікації</option><option value="Tourism &amp; Hospitality">Туризм і гостинність</option><option value="Transport &amp; Logistics">Транспорт і логістика</option><option value="Other">Інше</option></select></label>
-    <label><span>Країна</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>Країна <b aria-hidden="true">*</b></span><input type="text" name="Country" required autocomplete="country-name"></label>
     <label><span>Пріоритетний ринок <b aria-hidden="true">*</b></span><input type="text" name="Preferred marketplace" required></label>
-    <label><span>Послуги, що пропонуються</span><textarea name="Services offered" rows="3"></textarea></label>
+    <label><span>Послуги, що пропонуються <b aria-hidden="true">*</b></span><textarea name="Services offered" required rows="3"></textarea></label>
     <button type="submit" class="lw-dialog-submit">Надіслати заявку</button>
     <p class="lw-dialog-status" role="status" aria-live="polite"></p>
   </form>

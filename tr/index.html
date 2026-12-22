@@ -389,13 +389,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     <input type="hidden" name="Site language" value="en" data-site-language>
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
     <label><span>Ad Soyad <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
-    <label><span>Kuruluş</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>Kuruluş <b aria-hidden="true">*</b></span><input type="text" name="Organisation" required autocomplete="organization"></label>
     <label><span>Web sitesi <b aria-hidden="true">*</b></span><input type="text" name="Website" required inputmode="url" autocomplete="url" placeholder="www.example.com"></label>
     <label><span>E-posta <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
     <label><span>Sektör <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">Sektör seçin</option><option value="Agriculture &amp; Food">Tarım ve Gıda</option><option value="Defence &amp; Security">Savunma ve Güvenlik</option><option value="Education &amp; Training">Eğitim</option><option value="Energy &amp; Natural Resources">Enerji ve Doğal Kaynaklar</option><option value="Financial Services">Finansal Hizmetler</option><option value="Healthcare &amp; Pharmaceuticals">Sağlık ve İlaç</option><option value="Infrastructure &amp; Construction">Altyapı ve İnşaat</option><option value="Legal &amp; Professional Services">Hukuk ve Profesyonel Hizmetler</option><option value="Manufacturing">İmalat</option><option value="Mining &amp; Minerals">Madencilik ve Mineraller</option><option value="Technology &amp; Telecoms">Teknoloji ve Telekomünikasyon</option><option value="Tourism &amp; Hospitality">Turizm ve Konaklama</option><option value="Transport &amp; Logistics">Ulaştırma ve Lojistik</option><option value="Other">Diğer</option></select></label>
-    <label><span>Ülke</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>Ülke <b aria-hidden="true">*</b></span><input type="text" name="Country" required autocomplete="country-name"></label>
     <label><span>Tercih edilen pazar <b aria-hidden="true">*</b></span><input type="text" name="Preferred marketplace" required></label>
-    <label><span>Sunulan hizmetler</span><textarea name="Services offered" rows="3"></textarea></label>
+    <label><span>Sunulan hizmetler <b aria-hidden="true">*</b></span><textarea name="Services offered" required rows="3"></textarea></label>
     <button type="submit" class="lw-dialog-submit">Kaydı gönder</button>
     <p class="lw-dialog-status" role="status" aria-live="polite"></p>
   </form>

@@ -389,13 +389,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     <input type="hidden" name="Site language" value="en" data-site-language>
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
     <label><span>Nom <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
-    <label><span>Organisation</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>Organisation <b aria-hidden="true">*</b></span><input type="text" name="Organisation" required autocomplete="organization"></label>
     <label><span>Site web <b aria-hidden="true">*</b></span><input type="text" name="Website" required inputmode="url" autocomplete="url" placeholder="www.example.com"></label>
     <label><span>E-mail <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
     <label><span>Secteur <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">Choisir un secteur</option><option value="Agriculture &amp; Food">Agriculture et alimentation</option><option value="Defence &amp; Security">Défense et sécurité</option><option value="Education &amp; Training">Éducation et formation</option><option value="Energy &amp; Natural Resources">Énergie et ressources naturelles</option><option value="Financial Services">Services financiers</option><option value="Healthcare &amp; Pharmaceuticals">Santé et produits pharmaceutiques</option><option value="Infrastructure &amp; Construction">Infrastructures et construction</option><option value="Legal &amp; Professional Services">Services juridiques et professionnels</option><option value="Manufacturing">Industrie manufacturière</option><option value="Mining &amp; Minerals">Mines et minerais</option><option value="Technology &amp; Telecoms">Technologies et télécommunications</option><option value="Tourism &amp; Hospitality">Tourisme et hôtellerie</option><option value="Transport &amp; Logistics">Transport et logistique</option><option value="Other">Autre</option></select></label>
-    <label><span>Pays</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>Pays <b aria-hidden="true">*</b></span><input type="text" name="Country" required autocomplete="country-name"></label>
     <label><span>Marché privilégié <b aria-hidden="true">*</b></span><input type="text" name="Preferred marketplace" required></label>
-    <label><span>Services proposés</span><textarea name="Services offered" rows="3"></textarea></label>
+    <label><span>Services proposés <b aria-hidden="true">*</b></span><textarea name="Services offered" required rows="3"></textarea></label>
     <button type="submit" class="lw-dialog-submit">Envoyer l’inscription</button>
     <p class="lw-dialog-status" role="status" aria-live="polite"></p>
   </form>
