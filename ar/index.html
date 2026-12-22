@@ -391,11 +391,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
     <label><span>الاسم <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
     <label><span>المؤسسة</span><input type="text" name="Organisation" autocomplete="organization"></label>
-    <label><span>الموقع الإلكتروني</span><input type="text" name="Website" inputmode="url" autocomplete="url" placeholder="www.example.com"></label>
+    <label><span>الموقع الإلكتروني <b aria-hidden="true">*</b></span><input type="text" name="Website" required inputmode="url" autocomplete="url" placeholder="www.example.com"></label>
     <label><span>البريد الإلكتروني <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
     <label><span>القطاع <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">اختر القطاع</option><option value="Agriculture &amp; Food">الزراعة والأغذية</option><option value="Defence &amp; Security">الدفاع والأمن</option><option value="Education &amp; Training">التعليم والتدريب</option><option value="Energy &amp; Natural Resources">الطاقة والموارد الطبيعية</option><option value="Financial Services">الخدمات المالية</option><option value="Healthcare &amp; Pharmaceuticals">الرعاية الصحية والأدوية</option><option value="Infrastructure &amp; Construction">البنية التحتية والإنشاءات</option><option value="Legal &amp; Professional Services">الخدمات القانونية والمهنية</option><option value="Manufacturing">الصناعة التحويلية</option><option value="Mining &amp; Minerals">التعدين والمعادن</option><option value="Technology &amp; Telecoms">التكنولوجيا والاتصالات</option><option value="Tourism &amp; Hospitality">السياحة والضيافة</option><option value="Transport &amp; Logistics">النقل والخدمات اللوجستية</option><option value="Other">أخرى</option></select></label>
     <label><span>الدولة</span><input type="text" name="Country" autocomplete="country-name"></label>
-    <label><span>السوق المفضّلة</span><input type="text" name="Preferred marketplace"></label>
+    <label><span>السوق المفضّلة <b aria-hidden="true">*</b></span><input type="text" name="Preferred marketplace" required></label>
     <label><span>الخدمات المقدّمة</span><textarea name="Services offered" rows="3"></textarea></label>
     <button type="submit" class="lw-dialog-submit">إرسال التسجيل</button>
     <p class="lw-dialog-status" role="status" aria-live="polite"></p>
