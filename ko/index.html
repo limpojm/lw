@@ -51,7 +51,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="ko" href="https://www.lordwaverley.com/ko/">
 <link rel="alternate" hreflang="id" href="https://www.lordwaverley.com/id/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
-<script>window.LW_STRINGS={"Europe": "유럽", "Africa": "아프리카", "Middle East": "중동", "Eurasia": "유라시아", "Asia East": "동아시아", "Asia West": "서아시아", "Oceania": "오세아니아", "North America": "북미", "Latin America": "라틴아메리카", "Caribbean": "카리브", "All regions": "모든 지역", "Showing {n} of {total} country profiles": "국가 프로필 {total}건 중 {n}건 표시 중", "Showing all {n} pieces": "전체 {n}건 표시 중", "Showing {n} of {total} pieces": "{total}건 중 {n}건 표시 중", "Guide not found": "가이드를 찾을 수 없습니다", "Choose a country from the country list to read its guide.": "목록에서 국가를 선택하여 가이드를 읽어 보세요.", "{country} Gateway Guide": "{country} Gateway 가이드", "Download the PDF guide to {country}": "{country} PDF 가이드 다운로드", "The online guide could not be loaded. You can still download the PDF above.": "온라인 가이드를 불러오지 못했습니다. 위에서 PDF를 내려받을 수 있습니다.", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway 가이드", "Language": "언어"};</script>
+<script>window.LW_STRINGS={"Europe": "유럽", "Africa": "아프리카", "Middle East": "중동", "Eurasia": "유라시아", "Asia East": "동아시아", "Asia West": "서아시아", "Oceania": "오세아니아", "North America": "북미", "Latin America": "라틴아메리카", "Caribbean": "카리브", "All regions": "모든 지역", "Showing {n} of {total} country profiles": "국가 프로필 {total}건 중 {n}건 표시 중", "Showing all {n} pieces": "전체 {n}건 표시 중", "Showing {n} of {total} pieces": "{total}건 중 {n}건 표시 중", "Guide not found": "가이드를 찾을 수 없습니다", "Choose a country from the country list to read its guide.": "목록에서 국가를 선택하여 가이드를 읽어 보세요.", "{country} Gateway Guide": "{country} Gateway 가이드", "Download the PDF guide to {country}": "{country} PDF 가이드 다운로드", "The online guide could not be loaded. You can still download the PDF above.": "온라인 가이드를 불러오지 못했습니다. 위에서 PDF를 내려받을 수 있습니다.", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway 가이드", "Language": "언어", "Sending…": "전송 중…", "Thank you. Your registration has been received.": "감사합니다. 등록이 접수되었습니다.", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "등록을 전송하지 못했습니다. 다시 시도하시거나 office@lordwaverley.com으로 이메일을 보내 주세요."};</script>
 <script src="../assets/i18n.js?v=e52b9373"></script>
 <!-- /i18n:head -->
 </head>
@@ -87,6 +87,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
           <a href="#priority-projects" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">우선 프로젝트 요청</a>
           <a href="#geopolitics" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">지정학 브리핑 요청</a>
           <a href="#current-engagements" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">현재 수행 사례</a>
+          <button type="button" data-open-supplier style="background: transparent; border: 1px solid #DCCBA4; color: #DCCBA4; font: inherit; font-weight: 500; padding: 15px 26px; border-radius: 2px; cursor: pointer">공급업체 등록</button>
         </div>
       </div>
       <div style="flex: 1 1 440px; min-width: 0; border: 1px solid #2C3D58; padding: 28px 30px; background: #13223A">
@@ -378,5 +379,74 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     </div>
   </footer>
 </div>
+<dialog id="supplier-dialog" class="lw-dialog" aria-labelledby="supplier-title">
+  <form id="supplier-form" method="post" action="https://formsubmit.co/office@lordwaverley.com">
+    <button type="button" class="lw-dialog-close" data-close-supplier aria-label="닫기">×</button>
+    <h2 id="supplier-title">공급업체 등록</h2>
+    <p class="lw-dialog-intro">귀사와 제공하는 서비스에 대해 알려 주세요. 적합한 기회가 있으면 연락드리겠습니다.</p>
+    <input type="hidden" name="_subject" value="Supplier registration">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="Site language" value="en" data-site-language>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
+    <label><span>이름 <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
+    <label><span>기관명</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>이메일 <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
+    <label><span>분야 <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">분야 선택</option><option value="Agriculture &amp; Food">농업 및 식품</option><option value="Defence &amp; Security">국방 및 안보</option><option value="Education &amp; Training">교육 및 훈련</option><option value="Energy &amp; Natural Resources">에너지 및 천연자원</option><option value="Financial Services">금융 서비스</option><option value="Healthcare &amp; Pharmaceuticals">보건의료 및 제약</option><option value="Infrastructure &amp; Construction">인프라 및 건설</option><option value="Legal &amp; Professional Services">법률 및 전문 서비스</option><option value="Manufacturing">제조업</option><option value="Mining &amp; Minerals">광업 및 광물</option><option value="Technology &amp; Telecoms">기술 및 통신</option><option value="Tourism &amp; Hospitality">관광 및 숙박</option><option value="Transport &amp; Logistics">운송 및 물류</option><option value="Other">기타</option></select></label>
+    <label><span>국가</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>제공 서비스</span><textarea name="Services offered" rows="3"></textarea></label>
+    <button type="submit" class="lw-dialog-submit">등록 제출</button>
+    <p class="lw-dialog-status" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+<style>
+.lw-dialog{border:0;border-top:4px solid #DCCBA4;padding:0;width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);background:#FFFFFF;color:#0E1A2B;box-shadow:0 24px 64px rgba(0,0,0,.4)}
+.lw-dialog::backdrop{background:rgba(14,26,43,.72)}
+.lw-dialog form{position:relative;display:flex;flex-direction:column;gap:14px;padding:36px 32px 28px;font-family:Inter,system-ui,sans-serif}
+.lw-dialog h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.1}
+.lw-dialog-intro{margin:0 0 6px;font-size:15px;color:#4A5568}
+.lw-dialog label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-dialog label b{color:#9A7B3F;font-weight:600}
+.lw-dialog input,.lw-dialog select,.lw-dialog textarea{font:inherit;font-weight:400;font-size:15px;color:#0E1A2B;padding:10px 12px;border:1px solid #CFC6B4;border-radius:2px;background:#FFFFFF;width:100%;box-sizing:border-box}
+.lw-dialog input:focus,.lw-dialog select:focus,.lw-dialog textarea:focus{outline:2px solid #DCCBA4;outline-offset:1px;border-color:#9A7B3F}
+.lw-dialog .lw-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lw-dialog-submit{margin-top:6px;align-self:flex-start;background:#0E1A2B;color:#DCCBA4;border:0;font:inherit;font-weight:600;padding:13px 24px;border-radius:2px;cursor:pointer}
+.lw-dialog-submit:disabled{opacity:.6;cursor:default}
+.lw-dialog-close{position:absolute;top:10px;inset-inline-end:12px;background:none;border:0;font-size:28px;line-height:1;color:#4A5568;cursor:pointer;padding:4px 8px}
+.lw-dialog-status{margin:0;font-size:14px;color:#1F5E3A}
+.lw-dialog-status.is-error{color:#9B2C2C}
+</style>
+<script>
+(function () {
+  var dialog = document.getElementById('supplier-dialog');
+  var form = document.getElementById('supplier-form');
+  if (!dialog || !form) return;
+  var status = form.querySelector('.lw-dialog-status');
+  var submit = form.querySelector('.lw-dialog-submit');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  form.querySelector('[data-site-language]').value = document.documentElement.lang || 'en';
+  function open() {
+    status.textContent = ''; status.classList.remove('is-error');
+    if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
+    var first = form.querySelector('input[name="Name"]'); if (first) first.focus();
+  }
+  function close() { if (dialog.close) dialog.close(); else dialog.removeAttribute('open'); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-supplier]'), function (b) { b.addEventListener('click', open); });
+  form.querySelector('[data-close-supplier]').addEventListener('click', close);
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); });
+  if (location.hash === '#register-supplier') open();
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    submit.disabled = true;
+    status.classList.remove('is-error');
+    status.textContent = t('Sending…');
+    fetch('https://formsubmit.co/ajax/office@lordwaverley.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
+      .then(function () { form.reset(); status.textContent = t('Thank you. Your registration has been received.'); })
+      .catch(function () { status.classList.add('is-error'); status.textContent = t('Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.'); })
+      .then(function () { submit.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>

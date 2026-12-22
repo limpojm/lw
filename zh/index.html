@@ -51,7 +51,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="ko" href="https://www.lordwaverley.com/ko/">
 <link rel="alternate" hreflang="id" href="https://www.lordwaverley.com/id/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
-<script>window.LW_STRINGS={"Europe": "欧洲", "Africa": "非洲", "Middle East": "中东", "Eurasia": "欧亚", "Asia East": "东亚", "Asia West": "西亚", "Oceania": "大洋洲", "North America": "北美", "Latin America": "拉丁美洲", "Caribbean": "加勒比", "All regions": "全部区域", "Showing {n} of {total} country profiles": "显示 {total} 个国家概况中的 {n} 个", "Showing all {n} pieces": "显示全部 {n} 篇", "Showing {n} of {total} pieces": "显示 {total} 篇中的 {n} 篇", "Guide not found": "未找到指南", "Choose a country from the country list to read its guide.": "请从国家列表中选择一个国家以阅读其指南。", "{country} Gateway Guide": "{country} Gateway 指南", "Download the PDF guide to {country}": "下载{country} PDF 指南", "The online guide could not be loaded. You can still download the PDF above.": "无法加载在线指南。您仍可在上方下载 PDF。", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway 指南", "Language": "语言"};</script>
+<script>window.LW_STRINGS={"Europe": "欧洲", "Africa": "非洲", "Middle East": "中东", "Eurasia": "欧亚", "Asia East": "东亚", "Asia West": "西亚", "Oceania": "大洋洲", "North America": "北美", "Latin America": "拉丁美洲", "Caribbean": "加勒比", "All regions": "全部区域", "Showing {n} of {total} country profiles": "显示 {total} 个国家概况中的 {n} 个", "Showing all {n} pieces": "显示全部 {n} 篇", "Showing {n} of {total} pieces": "显示 {total} 篇中的 {n} 篇", "Guide not found": "未找到指南", "Choose a country from the country list to read its guide.": "请从国家列表中选择一个国家以阅读其指南。", "{country} Gateway Guide": "{country} Gateway 指南", "Download the PDF guide to {country}": "下载{country} PDF 指南", "The online guide could not be loaded. You can still download the PDF above.": "无法加载在线指南。您仍可在上方下载 PDF。", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway 指南", "Language": "语言", "Sending…": "正在提交…", "Thank you. Your registration has been received.": "谢谢。我们已收到您的注册信息。", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "注册信息未能提交。请重试，或发送邮件至 office@lordwaverley.com。"};</script>
 <script src="../assets/i18n.js?v=e52b9373"></script>
 <!-- /i18n:head -->
 </head>
@@ -87,6 +87,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
           <a href="#priority-projects" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">索取重点项目</a>
           <a href="#geopolitics" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">索取地缘政治简报</a>
           <a href="#current-engagements" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">当前合作示例</a>
+          <button type="button" data-open-supplier style="background: transparent; border: 1px solid #DCCBA4; color: #DCCBA4; font: inherit; font-weight: 500; padding: 15px 26px; border-radius: 2px; cursor: pointer">注册成为供应商</button>
         </div>
       </div>
       <div style="flex: 1 1 440px; min-width: 0; border: 1px solid #2C3D58; padding: 28px 30px; background: #13223A">
@@ -378,5 +379,74 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     </div>
   </footer>
 </div>
+<dialog id="supplier-dialog" class="lw-dialog" aria-labelledby="supplier-title">
+  <form id="supplier-form" method="post" action="https://formsubmit.co/office@lordwaverley.com">
+    <button type="button" class="lw-dialog-close" data-close-supplier aria-label="关闭">×</button>
+    <h2 id="supplier-title">注册成为供应商</h2>
+    <p class="lw-dialog-intro">请介绍贵机构及所提供的服务。如有合作契机，我们将与您联系。</p>
+    <input type="hidden" name="_subject" value="Supplier registration">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="Site language" value="en" data-site-language>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
+    <label><span>姓名 <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
+    <label><span>机构</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>电子邮箱 <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
+    <label><span>行业 <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">请选择行业</option><option value="Agriculture &amp; Food">农业与食品</option><option value="Defence &amp; Security">国防与安全</option><option value="Education &amp; Training">教育与培训</option><option value="Energy &amp; Natural Resources">能源与自然资源</option><option value="Financial Services">金融服务</option><option value="Healthcare &amp; Pharmaceuticals">医疗与制药</option><option value="Infrastructure &amp; Construction">基础设施与建筑</option><option value="Legal &amp; Professional Services">法律与专业服务</option><option value="Manufacturing">制造业</option><option value="Mining &amp; Minerals">矿业与矿产</option><option value="Technology &amp; Telecoms">科技与电信</option><option value="Tourism &amp; Hospitality">旅游与酒店</option><option value="Transport &amp; Logistics">交通与物流</option><option value="Other">其他</option></select></label>
+    <label><span>国家/地区</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>所提供的服务</span><textarea name="Services offered" rows="3"></textarea></label>
+    <button type="submit" class="lw-dialog-submit">提交注册</button>
+    <p class="lw-dialog-status" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+<style>
+.lw-dialog{border:0;border-top:4px solid #DCCBA4;padding:0;width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);background:#FFFFFF;color:#0E1A2B;box-shadow:0 24px 64px rgba(0,0,0,.4)}
+.lw-dialog::backdrop{background:rgba(14,26,43,.72)}
+.lw-dialog form{position:relative;display:flex;flex-direction:column;gap:14px;padding:36px 32px 28px;font-family:Inter,system-ui,sans-serif}
+.lw-dialog h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.1}
+.lw-dialog-intro{margin:0 0 6px;font-size:15px;color:#4A5568}
+.lw-dialog label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-dialog label b{color:#9A7B3F;font-weight:600}
+.lw-dialog input,.lw-dialog select,.lw-dialog textarea{font:inherit;font-weight:400;font-size:15px;color:#0E1A2B;padding:10px 12px;border:1px solid #CFC6B4;border-radius:2px;background:#FFFFFF;width:100%;box-sizing:border-box}
+.lw-dialog input:focus,.lw-dialog select:focus,.lw-dialog textarea:focus{outline:2px solid #DCCBA4;outline-offset:1px;border-color:#9A7B3F}
+.lw-dialog .lw-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lw-dialog-submit{margin-top:6px;align-self:flex-start;background:#0E1A2B;color:#DCCBA4;border:0;font:inherit;font-weight:600;padding:13px 24px;border-radius:2px;cursor:pointer}
+.lw-dialog-submit:disabled{opacity:.6;cursor:default}
+.lw-dialog-close{position:absolute;top:10px;inset-inline-end:12px;background:none;border:0;font-size:28px;line-height:1;color:#4A5568;cursor:pointer;padding:4px 8px}
+.lw-dialog-status{margin:0;font-size:14px;color:#1F5E3A}
+.lw-dialog-status.is-error{color:#9B2C2C}
+</style>
+<script>
+(function () {
+  var dialog = document.getElementById('supplier-dialog');
+  var form = document.getElementById('supplier-form');
+  if (!dialog || !form) return;
+  var status = form.querySelector('.lw-dialog-status');
+  var submit = form.querySelector('.lw-dialog-submit');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  form.querySelector('[data-site-language]').value = document.documentElement.lang || 'en';
+  function open() {
+    status.textContent = ''; status.classList.remove('is-error');
+    if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
+    var first = form.querySelector('input[name="Name"]'); if (first) first.focus();
+  }
+  function close() { if (dialog.close) dialog.close(); else dialog.removeAttribute('open'); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-supplier]'), function (b) { b.addEventListener('click', open); });
+  form.querySelector('[data-close-supplier]').addEventListener('click', close);
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); });
+  if (location.hash === '#register-supplier') open();
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    submit.disabled = true;
+    status.classList.remove('is-error');
+    status.textContent = t('Sending…');
+    fetch('https://formsubmit.co/ajax/office@lordwaverley.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
+      .then(function () { form.reset(); status.textContent = t('Thank you. Your registration has been received.'); })
+      .catch(function () { status.classList.add('is-error'); status.textContent = t('Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.'); })
+      .then(function () { submit.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>

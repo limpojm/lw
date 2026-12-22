@@ -52,7 +52,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 <link rel="alternate" hreflang="id" href="https://www.lordwaverley.com/id/">
 <link rel="alternate" hreflang="x-default" href="https://www.lordwaverley.com/">
 <link rel="stylesheet" href="../assets/fonts/hi.css">
-<script>window.LW_STRINGS={"Europe": "यूरोप", "Africa": "अफ़्रीका", "Middle East": "मध्य पूर्व", "Eurasia": "यूरेशिया", "Asia East": "पूर्वी एशिया", "Asia West": "पश्चिमी एशिया", "Oceania": "ओशिनिया", "North America": "उत्तरी अमेरिका", "Latin America": "लैटिन अमेरिका", "Caribbean": "कैरिबियन", "All regions": "सभी क्षेत्र", "Showing {n} of {total} country profiles": "{total} में से {n} देश प्रोफ़ाइल दिखाई जा रही हैं", "Showing all {n} pieces": "सभी {n} प्रकाशन दिखाए जा रहे हैं", "Showing {n} of {total} pieces": "{total} में से {n} प्रकाशन दिखाए जा रहे हैं", "Guide not found": "गाइड नहीं मिली", "Choose a country from the country list to read its guide.": "गाइड पढ़ने के लिए सूची से कोई देश चुनें।", "{country} Gateway Guide": "Gateway गाइड: {country}", "Download the PDF guide to {country}": "PDF गाइड डाउनलोड करें: {country}", "The online guide could not be loaded. You can still download the PDF above.": "ऑनलाइन गाइड लोड नहीं हो सकी। आप ऊपर से PDF अब भी डाउनलोड कर सकते हैं।", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway गाइड", "Language": "भाषा"};</script>
+<script>window.LW_STRINGS={"Europe": "यूरोप", "Africa": "अफ़्रीका", "Middle East": "मध्य पूर्व", "Eurasia": "यूरेशिया", "Asia East": "पूर्वी एशिया", "Asia West": "पश्चिमी एशिया", "Oceania": "ओशिनिया", "North America": "उत्तरी अमेरिका", "Latin America": "लैटिन अमेरिका", "Caribbean": "कैरिबियन", "All regions": "सभी क्षेत्र", "Showing {n} of {total} country profiles": "{total} में से {n} देश प्रोफ़ाइल दिखाई जा रही हैं", "Showing all {n} pieces": "सभी {n} प्रकाशन दिखाए जा रहे हैं", "Showing {n} of {total} pieces": "{total} में से {n} प्रकाशन दिखाए जा रहे हैं", "Guide not found": "गाइड नहीं मिली", "Choose a country from the country list to read its guide.": "गाइड पढ़ने के लिए सूची से कोई देश चुनें।", "{country} Gateway Guide": "Gateway गाइड: {country}", "Download the PDF guide to {country}": "PDF गाइड डाउनलोड करें: {country}", "The online guide could not be loaded. You can still download the PDF above.": "ऑनलाइन गाइड लोड नहीं हो सकी। आप ऊपर से PDF अब भी डाउनलोड कर सकते हैं।", "{country} | Lord Waverley Gateway Guide": "{country} | Lord Waverley Gateway गाइड", "Language": "भाषा", "Sending…": "भेजा जा रहा है…", "Thank you. Your registration has been received.": "धन्यवाद। आपका पंजीकरण प्राप्त हो गया है।", "Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.": "पंजीकरण नहीं भेजा जा सका। कृपया फिर से प्रयास करें या office@lordwaverley.com पर ईमेल करें।"};</script>
 <script src="../assets/i18n.js?v=e52b9373"></script>
 <!-- /i18n:head -->
 </head>
@@ -88,6 +88,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
           <a href="#priority-projects" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">प्राथमिकता परियोजनाओं का अनुरोध करें</a>
           <a href="#geopolitics" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">भू-राजनीतिक बुलेटिन का अनुरोध करें</a>
           <a href="#current-engagements" style="border: 1px solid #DCCBA4; color: #DCCBA4; text-decoration: none; font-weight: 500; padding: 15px 26px; border-radius: 2px">वर्तमान कार्यों के उदाहरण</a>
+          <button type="button" data-open-supplier style="background: transparent; border: 1px solid #DCCBA4; color: #DCCBA4; font: inherit; font-weight: 500; padding: 15px 26px; border-radius: 2px; cursor: pointer">आपूर्तिकर्ता के रूप में पंजीकरण करें</button>
         </div>
       </div>
       <div style="flex: 1 1 440px; min-width: 0; border: 1px solid #2C3D58; padding: 28px 30px; background: #13223A">
@@ -379,5 +380,74 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
     </div>
   </footer>
 </div>
+<dialog id="supplier-dialog" class="lw-dialog" aria-labelledby="supplier-title">
+  <form id="supplier-form" method="post" action="https://formsubmit.co/office@lordwaverley.com">
+    <button type="button" class="lw-dialog-close" data-close-supplier aria-label="बंद करें">×</button>
+    <h2 id="supplier-title">आपूर्तिकर्ता के रूप में पंजीकरण करें</h2>
+    <p class="lw-dialog-intro">अपने संगठन और आपके द्वारा दी जाने वाली सेवाओं के बारे में बताएँ। उपयुक्त अवसर होने पर हम आपसे संपर्क करेंगे।</p>
+    <input type="hidden" name="_subject" value="Supplier registration">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="Site language" value="en" data-site-language>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="lw-hp" aria-hidden="true">
+    <label><span>नाम <b aria-hidden="true">*</b></span><input type="text" name="Name" required autocomplete="name"></label>
+    <label><span>संगठन</span><input type="text" name="Organisation" autocomplete="organization"></label>
+    <label><span>ईमेल <b aria-hidden="true">*</b></span><input type="email" name="Email" required autocomplete="email"></label>
+    <label><span>क्षेत्र <b aria-hidden="true">*</b></span><select name="Sector" required><option value="">क्षेत्र चुनें</option><option value="Agriculture &amp; Food">कृषि और खाद्य</option><option value="Defence &amp; Security">रक्षा और सुरक्षा</option><option value="Education &amp; Training">शिक्षा और प्रशिक्षण</option><option value="Energy &amp; Natural Resources">ऊर्जा और प्राकृतिक संसाधन</option><option value="Financial Services">वित्तीय सेवाएँ</option><option value="Healthcare &amp; Pharmaceuticals">स्वास्थ्य सेवा और औषधि</option><option value="Infrastructure &amp; Construction">अवसंरचना और निर्माण</option><option value="Legal &amp; Professional Services">विधिक और पेशेवर सेवाएँ</option><option value="Manufacturing">विनिर्माण</option><option value="Mining &amp; Minerals">खनन और खनिज</option><option value="Technology &amp; Telecoms">प्रौद्योगिकी और दूरसंचार</option><option value="Tourism &amp; Hospitality">पर्यटन और आतिथ्य</option><option value="Transport &amp; Logistics">परिवहन और लॉजिस्टिक्स</option><option value="Other">अन्य</option></select></label>
+    <label><span>देश</span><input type="text" name="Country" autocomplete="country-name"></label>
+    <label><span>प्रदान की जाने वाली सेवाएँ</span><textarea name="Services offered" rows="3"></textarea></label>
+    <button type="submit" class="lw-dialog-submit">पंजीकरण भेजें</button>
+    <p class="lw-dialog-status" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+<style>
+.lw-dialog{border:0;border-top:4px solid #DCCBA4;padding:0;width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);background:#FFFFFF;color:#0E1A2B;box-shadow:0 24px 64px rgba(0,0,0,.4)}
+.lw-dialog::backdrop{background:rgba(14,26,43,.72)}
+.lw-dialog form{position:relative;display:flex;flex-direction:column;gap:14px;padding:36px 32px 28px;font-family:Inter,system-ui,sans-serif}
+.lw-dialog h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.1}
+.lw-dialog-intro{margin:0 0 6px;font-size:15px;color:#4A5568}
+.lw-dialog label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.lw-dialog label b{color:#9A7B3F;font-weight:600}
+.lw-dialog input,.lw-dialog select,.lw-dialog textarea{font:inherit;font-weight:400;font-size:15px;color:#0E1A2B;padding:10px 12px;border:1px solid #CFC6B4;border-radius:2px;background:#FFFFFF;width:100%;box-sizing:border-box}
+.lw-dialog input:focus,.lw-dialog select:focus,.lw-dialog textarea:focus{outline:2px solid #DCCBA4;outline-offset:1px;border-color:#9A7B3F}
+.lw-dialog .lw-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lw-dialog-submit{margin-top:6px;align-self:flex-start;background:#0E1A2B;color:#DCCBA4;border:0;font:inherit;font-weight:600;padding:13px 24px;border-radius:2px;cursor:pointer}
+.lw-dialog-submit:disabled{opacity:.6;cursor:default}
+.lw-dialog-close{position:absolute;top:10px;inset-inline-end:12px;background:none;border:0;font-size:28px;line-height:1;color:#4A5568;cursor:pointer;padding:4px 8px}
+.lw-dialog-status{margin:0;font-size:14px;color:#1F5E3A}
+.lw-dialog-status.is-error{color:#9B2C2C}
+</style>
+<script>
+(function () {
+  var dialog = document.getElementById('supplier-dialog');
+  var form = document.getElementById('supplier-form');
+  if (!dialog || !form) return;
+  var status = form.querySelector('.lw-dialog-status');
+  var submit = form.querySelector('.lw-dialog-submit');
+  function t(s) { return window.LW ? LW.t(s) : s; }
+  form.querySelector('[data-site-language]').value = document.documentElement.lang || 'en';
+  function open() {
+    status.textContent = ''; status.classList.remove('is-error');
+    if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
+    var first = form.querySelector('input[name="Name"]'); if (first) first.focus();
+  }
+  function close() { if (dialog.close) dialog.close(); else dialog.removeAttribute('open'); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-supplier]'), function (b) { b.addEventListener('click', open); });
+  form.querySelector('[data-close-supplier]').addEventListener('click', close);
+  dialog.addEventListener('click', function (e) { if (e.target === dialog) close(); });
+  if (location.hash === '#register-supplier') open();
+  form.addEventListener('submit', function (e) {
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    submit.disabled = true;
+    status.classList.remove('is-error');
+    status.textContent = t('Sending…');
+    fetch('https://formsubmit.co/ajax/office@lordwaverley.com', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
+      .then(function () { form.reset(); status.textContent = t('Thank you. Your registration has been received.'); })
+      .catch(function () { status.classList.add('is-error'); status.textContent = t('Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.'); })
+      .then(function () { submit.disabled = false; });
+  });
+})();
+</script>
 </body>
 </html>
