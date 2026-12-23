@@ -5,7 +5,8 @@
   var LANGS = [
     ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português (Portugal)'], ['pt-br', 'Português (Brasil)'], ['de', 'Deutsch'],
     ['it', 'Italiano'], ['ru', 'Русский'], ['uk', 'Українська'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
-    ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia']
+    ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia'],
+    ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var html = document.documentElement;
@@ -41,6 +42,7 @@
       if (CODES.indexOf(full) > -1) return full;
       var base = full.split('-')[0];
       if (base === 'in') base = 'id';
+      if (base === 'nb' || base === 'nn') base = 'no';
       if (CODES.indexOf(base) > -1) return base;
     }
     return null;
@@ -57,7 +59,8 @@
 
   var strings = window.LW_STRINGS || {};
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
-    ru: 'Восточный Тимор', uk: 'Східний Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste' };
+    ru: 'Восточный Тимор', uk: 'Східний Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste',
+    sv: 'Östtimor', no: 'Øst-Timor', da: 'Østtimor', hu: 'Kelet-Timor', pl: 'Timor Wschodni' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 

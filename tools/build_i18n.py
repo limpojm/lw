@@ -15,7 +15,7 @@ from i18n_common import PAGES, walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
-LANGS = ['fr', 'es', 'es-mx', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id']
+LANGS = ['fr', 'es', 'es-mx', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id', 'sv', 'no', 'da', 'hu', 'pl']
 RTL = {'ar', 'fa', 'he'}
 HTML_LANG = {'es-mx': 'es-MX', 'pt-br': 'pt-BR'}
 SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi'}
