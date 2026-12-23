@@ -23,10 +23,10 @@ SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi'}
 SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia West', 'Oceania', 'North America',
                'Latin America', 'Caribbean', 'All regions', 'Showing {n} of {total} country profiles',
                'Showing all {n} pieces', 'Showing {n} of {total} pieces', 'Guide not found',
-               'Choose a country from the country list to read its guide.', '{country} Gateway Guide',
+               'Choose a country from the country list to read its guide.', '{country} Country Guide',
                'Download the PDF guide to {country}',
                'The online guide could not be loaded. You can still download the PDF above.',
-               '{country} | Lord Waverley Gateway Guide', 'Language', 'Sending…',
+               '{country} | Lord Waverley Country Guide', 'Language', 'Sending…',
                'Thank you. Your registration has been received.',
                'Sorry, the registration could not be sent. Please try again or email office@lordwaverley.com.']
 # English text deliberately left untranslated (names, article titles that link to English documents).

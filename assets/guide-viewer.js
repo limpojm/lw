@@ -855,8 +855,8 @@
   }
   var name = LW.country((window.LW_CODES || {})[country], guide[0], country);
   title.textContent = name;
-  document.title = T('{country} | Lord Waverley Gateway Guide', { country: name });
-  frame.title = T('{country} Gateway Guide', { country: name });
+  document.title = T('{country} | Lord Waverley Country Guide', { country: name });
+  frame.title = T('{country} Country Guide', { country: name });
   pdf.href = LW.root + 'assets/guides/pdf/' + guide[1] + '?v=' + guideVersion;
   pdf.setAttribute('aria-label', T('Download the PDF guide to {country}', { country: name }));
   pdf.hidden = false;
