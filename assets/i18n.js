@@ -7,7 +7,7 @@
     ['it', 'Italiano'], ['ru', 'Русский'], ['uk', 'Українська'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia'],
     ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski'],
-    ['nl', 'Nederlands'], ['fi', 'Suomi'], ['is', 'Íslenska'], ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['sl', 'Slovenščina'], ['hr', 'Hrvatski'], ['sr', 'Српски'], ['mk', 'Македонски'], ['bg', 'Български'], ['ro', 'Română'], ['el', 'Ελληνικά'], ['sq', 'Shqip'], ['hy', 'Հայերեն'], ['vi', 'Tiếng Việt'], ['bn', 'বাংলা']
+    ['nl', 'Nederlands'], ['fi', 'Suomi'], ['is', 'Íslenska'], ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['sl', 'Slovenščina'], ['hr', 'Hrvatski'], ['sr', 'Српски'], ['mk', 'Македонски'], ['bg', 'Български'], ['ro', 'Română'], ['el', 'Ελληνικά'], ['sq', 'Shqip'], ['hy', 'Հայերեն'], ['vi', 'Tiếng Việt'], ['bn', 'বাংলা'], ['tg', 'Тоҷикӣ'], ['ky', 'Кыргызча'], ['mn', 'Монгол']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var html = document.documentElement;
@@ -62,7 +62,7 @@
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
     ru: 'Восточный Тимор', uk: 'Східний Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste',
     sv: 'Östtimor', no: 'Øst-Timor', da: 'Østtimor', hu: 'Kelet-Timor', pl: 'Timor Wschodni',
-    nl: 'Oost-Timor', fi: 'Itä-Timor', is: 'Austur-Tímor', et: 'Ida-Timor', lv: 'Austrumtimora', lt: 'Rytų Timoras', cs: 'Východní Timor', sk: 'Východný Timor', sl: 'Vzhodni Timor', hr: 'Istočni Timor', sr: 'Источни Тимор', mk: 'Источен Тимор', bg: 'Източен Тимор', ro: 'Timorul de Est', el: 'Ανατολικό Τιμόρ', sq: 'Timori Lindor', hy: 'Արևելյան Թիմոր', vi: 'Đông Timor', bn: 'পূর্ব তিমুর' };
+    nl: 'Oost-Timor', fi: 'Itä-Timor', is: 'Austur-Tímor', et: 'Ida-Timor', lv: 'Austrumtimora', lt: 'Rytų Timoras', cs: 'Východní Timor', sk: 'Východný Timor', sl: 'Vzhodni Timor', hr: 'Istočni Timor', sr: 'Источни Тимор', mk: 'Источен Тимор', bg: 'Източен Тимор', ro: 'Timorul de Est', el: 'Ανατολικό Τιμόρ', sq: 'Timori Lindor', hy: 'Արևելյան Թիմոր', vi: 'Đông Timor', bn: 'পূর্ব তিমুর', tg: 'Тимори Шарқӣ', ky: 'Чыгыш Тимор', mn: 'Зүүн Тимор' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 
@@ -102,6 +102,8 @@
       '.lw-lang-list a{color:inherit;text-decoration:none}.lw-lang-list a:hover{color:#DCCBA4}' +
       '.lw-eng-grid{grid-auto-columns:minmax(0,1fr)}.lw-eng-grid li,.lw-eng-grid li>*{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}' +
       'html[lang=hy] h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.22!important}html[lang=bn] h1,html[lang=vi] h1{line-height:1.2!important}' +
+      '@media (max-width:600px){html:not([lang=en]) h1,html:not([lang=en]) h2,html:not([lang=en]) h3,html:not([lang=en]) section a span{overflow-wrap:anywhere}' +
+      'html[lang=hy] h2{font-size:29px!important}html[lang=hy] [style*="repeat(3, minmax(0, 1fr))"],html[lang=bg] [style*="repeat(3, minmax(0, 1fr))"]{grid-template-columns:1fr!important}}' +
       '[dir=rtl] a svg,[dir=rtl] button svg{transform:scaleX(-1)}' +
       'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *,html[lang=bn] *{letter-spacing:0!important}';
     document.head.appendChild(style);

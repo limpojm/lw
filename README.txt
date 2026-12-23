@@ -59,7 +59,7 @@ COUNTRY NAMING
 
 LANGUAGES
   * English is the root language. Translated copies of the four main pages sit in language folders:
-    fr es es-mx pt pt-br de it ru uk kk uz ar fa he tr hi zh ja ko id sv no da hu pl nl fi is et lv lt cs sk sl hr sr mk bg ro el sq hy vi bn (for example /fr/index.html; es is Spain, es-mx Mexico, pt Portugal, pt-br Brazil).
+    fr es es-mx pt pt-br de it ru uk kk uz ar fa he tr hi zh ja ko id sv no da hu pl nl fi is et lv lt cs sk sl hr sr mk bg ro el sq hy vi bn tg ky mn (for example /fr/index.html; es is Spain, es-mx Mexico, pt Portugal, pt-br Brazil).
   * On a first visit, assets/i18n.js opens the visitor's browser language if it is one of these,
     otherwise English. The language menu in the header lets visitors switch, and their choice is remembered.
   * Gateway Guides, articles and other documents stay in English.
