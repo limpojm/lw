@@ -16,10 +16,10 @@ from i18n_common import PAGES, walk
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
 LANGS = ['fr', 'es', 'es-mx', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id', 'sv', 'no', 'da', 'hu', 'pl',
-         'nl', 'fi', 'is', 'et', 'lv', 'lt', 'cs', 'sk', 'sl', 'hr', 'sr', 'mk', 'bg', 'ro', 'el', 'sq', 'hy', 'vi', 'bn', 'tg', 'ky', 'mn']
-RTL = {'ar', 'fa', 'he'}
+         'nl', 'fi', 'is', 'et', 'lv', 'lt', 'cs', 'sk', 'sl', 'hr', 'sr', 'mk', 'bg', 'ro', 'el', 'sq', 'hy', 'vi', 'bn', 'tg', 'ky', 'mn', 'ka', 'az', 'ur', 'th', 'ms', 'sw', 'be', 'bs', 'cnr', 'ca', 'ga', 'lb', 'mt']
+RTL = {'ar', 'fa', 'he', 'ur'}
 HTML_LANG = {'es-mx': 'es-MX', 'pt-br': 'pt-BR'}
-SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi', 'hy', 'bn'}
+SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi', 'hy', 'bn', 'ka', 'th', 'ur'}
 # Strings used by page scripts rather than the HTML itself.
 SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia West', 'Oceania', 'North America',
                'Latin America', 'Caribbean', 'All regions', 'Showing {n} of {total} country profiles',
@@ -50,7 +50,7 @@ def write(path, text):
 def country_names(lang, codes):
     """Country names in the page language from CLDR (Babel), so they do not depend on the browser."""
     from babel import Locale
-    loc = Locale.parse(HTML_LANG.get(lang, lang).replace('-', '_'))
+    loc = Locale.parse({'cnr': 'sr_Latn_ME'}.get(lang, HTML_LANG.get(lang, lang).replace('-', '_')))
     return {c: loc.territories[c] for c in sorted(set(codes.values()) | {'TW', 'FK'}) if c in loc.territories}
 
 

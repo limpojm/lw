@@ -59,7 +59,7 @@ COUNTRY NAMING
 
 LANGUAGES
   * English is the root language. Translated copies of the four main pages sit in language folders:
-    fr es es-mx pt pt-br de it ru uk kk uz ar fa he tr hi zh ja ko id sv no da hu pl nl fi is et lv lt cs sk sl hr sr mk bg ro el sq hy vi bn tg ky mn (for example /fr/index.html; es is Spain, es-mx Mexico, pt Portugal, pt-br Brazil).
+    fr es es-mx pt pt-br de it ru uk kk uz ar fa he tr hi zh ja ko id sv no da hu pl nl fi is et lv lt cs sk sl hr sr mk bg ro el sq hy vi bn tg ky mn ka az ur th ms sw be bs cnr ca ga lb mt (for example /fr/index.html; es is Spain, es-mx Mexico, pt Portugal, pt-br Brazil).
   * On a first visit, assets/i18n.js opens the visitor's browser language if it is one of these,
     otherwise English. The language menu in the header lets visitors switch, and their choice is remembered.
   * Gateway Guides, articles and other documents stay in English.
@@ -71,7 +71,7 @@ LANGUAGES
     Visitors in a translated language see that language and English. To check every language,
     add ?languages=all to any page address (for example lordwaverley.com/?languages=all); the full
     menu then stays on in that browser until ?languages=off is used.
-  * Arabic, Persian and Hebrew pages are laid out right to left. Script fonts for Arabic, Persian, Hebrew, Hindi, Armenian and Bengali
+  * Arabic, Persian, Urdu and Hebrew pages are laid out right to left. Script fonts for Arabic, Persian, Hebrew, Urdu, Hindi, Bengali, Thai, Armenian and Georgian
     are in assets/fonts (SIL Open Font License).
 
 SUPPLIER REGISTRATION (ON HOLD)
