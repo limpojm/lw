@@ -7,7 +7,7 @@
     ['it', 'Italiano'], ['ru', 'Русский'], ['uk', 'Українська'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia'],
     ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski'],
-    ['nl', 'Nederlands'], ['fi', 'Suomi'], ['is', 'Íslenska'], ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['sl', 'Slovenščina'], ['hr', 'Hrvatski'], ['sr', 'Српски'], ['mk', 'Македонски'], ['bg', 'Български'], ['ro', 'Română'], ['el', 'Ελληνικά'], ['sq', 'Shqip'], ['hy', 'Հայերեն'], ['vi', 'Tiếng Việt'], ['bn', 'বাংলা'], ['tg', 'Тоҷикӣ'], ['ky', 'Кыргызча'], ['mn', 'Монгол']
+    ['nl', 'Nederlands'], ['fi', 'Suomi'], ['is', 'Íslenska'], ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['sl', 'Slovenščina'], ['hr', 'Hrvatski'], ['sr', 'Српски'], ['mk', 'Македонски'], ['bg', 'Български'], ['ro', 'Română'], ['el', 'Ελληνικά'], ['sq', 'Shqip'], ['hy', 'Հայերեն'], ['vi', 'Tiếng Việt'], ['bn', 'বাংলা'], ['tg', 'Тоҷикӣ'], ['ky', 'Кыргызча'], ['mn', 'Монгол'], ['ka', 'ქართული'], ['az', 'Azərbaycanca'], ['ur', 'اردو'], ['th', 'ไทย'], ['ms', 'Bahasa Melayu'], ['sw', 'Kiswahili'], ['be', 'Беларуская'], ['bs', 'Bosanski'], ['cnr', 'Crnogorski'], ['ca', 'Català'], ['ga', 'Gaeilge'], ['lb', 'Lëtzebuergesch'], ['mt', 'Malti']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var html = document.documentElement;
@@ -43,6 +43,7 @@
       if (CODES.indexOf(full) > -1) return full;
       var base = full.split('-')[0];
       if (base === 'in') base = 'id';
+      if (base === 'sr' && /-me$/.test(full)) base = 'cnr';
       if (base === 'nb' || base === 'nn') base = 'no';
       if (CODES.indexOf(base) > -1) return base;
     }
@@ -62,7 +63,7 @@
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
     ru: 'Восточный Тимор', uk: 'Східний Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste',
     sv: 'Östtimor', no: 'Øst-Timor', da: 'Østtimor', hu: 'Kelet-Timor', pl: 'Timor Wschodni',
-    nl: 'Oost-Timor', fi: 'Itä-Timor', is: 'Austur-Tímor', et: 'Ida-Timor', lv: 'Austrumtimora', lt: 'Rytų Timoras', cs: 'Východní Timor', sk: 'Východný Timor', sl: 'Vzhodni Timor', hr: 'Istočni Timor', sr: 'Источни Тимор', mk: 'Источен Тимор', bg: 'Източен Тимор', ro: 'Timorul de Est', el: 'Ανατολικό Τιμόρ', sq: 'Timori Lindor', hy: 'Արևելյան Թիմոր', vi: 'Đông Timor', bn: 'পূর্ব তিমুর', tg: 'Тимори Шарқӣ', ky: 'Чыгыш Тимор', mn: 'Зүүн Тимор' };
+    nl: 'Oost-Timor', fi: 'Itä-Timor', is: 'Austur-Tímor', et: 'Ida-Timor', lv: 'Austrumtimora', lt: 'Rytų Timoras', cs: 'Východní Timor', sk: 'Východný Timor', sl: 'Vzhodni Timor', hr: 'Istočni Timor', sr: 'Источни Тимор', mk: 'Источен Тимор', bg: 'Източен Тимор', ro: 'Timorul de Est', el: 'Ανατολικό Τιμόρ', sq: 'Timori Lindor', hy: 'Արևելյան Թիմոր', vi: 'Đông Timor', bn: 'পূর্ব তিমুর', tg: 'Тимори Шарқӣ', ky: 'Чыгыш Тимор', mn: 'Зүүн Тимор', ka: 'აღმოსავლეთ ტიმორი', az: 'Şərqi Timor', ur: 'مشرقی تیمور', th: 'ติมอร์ตะวันออก', ms: 'Timor Timur', sw: 'Timor ya Mashariki', be: 'Усходні Тымор', bs: 'Istočni Timor', cnr: 'Istočni Timor', ca: 'Timor Oriental', ga: 'Tíomór Thoir', lb: 'Osttimor', mt: 'Timor tal-Lvant' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 
@@ -101,11 +102,11 @@
       '.lw-lang li a:hover,.lw-lang li a[aria-current]{background:#13223A;color:#DCCBA4!important}' +
       '.lw-lang-list a{color:inherit;text-decoration:none}.lw-lang-list a:hover{color:#DCCBA4}' +
       '.lw-eng-grid{grid-auto-columns:minmax(0,1fr)}.lw-eng-grid li,.lw-eng-grid li>*{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}' +
-      'html[lang=hy] h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.22!important}html[lang=bn] h1,html[lang=vi] h1{line-height:1.2!important}' +
+      'html[lang=hy] h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.22!important}html[lang=bn] h1,html[lang=vi] h1,html[lang=ka] h1{line-height:1.2!important}html[lang=th] h1,html[lang=ur] h1{line-height:1.35!important}html[lang=ka] h1{font-size:clamp(34px,4.6vw,64px)!important}' +
       '@media (max-width:600px){html:not([lang=en]) h1,html:not([lang=en]) h2,html:not([lang=en]) h3,html:not([lang=en]) section a span{overflow-wrap:anywhere}' +
-      'html[lang=hy] h2{font-size:29px!important}html[lang=hy] [style*="repeat(3, minmax(0, 1fr))"],html[lang=bg] [style*="repeat(3, minmax(0, 1fr))"]{grid-template-columns:1fr!important}}' +
+      'html[lang=hy] h2{font-size:29px!important}html[lang=hy] [style*="repeat(3, minmax(0, 1fr))"],html[lang=bg] [style*="repeat(3, minmax(0, 1fr))"],html[lang=ga] [style*="repeat(3, minmax(0, 1fr))"],html[lang=ka] [style*="repeat(3, minmax(0, 1fr))"]{grid-template-columns:1fr!important}}' +
       '[dir=rtl] a svg,[dir=rtl] button svg{transform:scaleX(-1)}' +
-      'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *,html[lang=bn] *{letter-spacing:0!important}';
+      'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *,html[lang=bn] *,html[lang=ur] *,html[lang=th] *,html[lang=ka] *{letter-spacing:0!important}';
     document.head.appendChild(style);
 
     // The menus offer English (the root language) and the visitor's own language.
