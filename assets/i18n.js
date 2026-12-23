@@ -6,7 +6,8 @@
     ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português (Portugal)'], ['pt-br', 'Português (Brasil)'], ['de', 'Deutsch'],
     ['it', 'Italiano'], ['ru', 'Русский'], ['uk', 'Українська'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia'],
-    ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski']
+    ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski'],
+    ['nl', 'Nederlands'], ['fi', 'Suomi'], ['is', 'Íslenska'], ['et', 'Eesti'], ['lv', 'Latviešu'], ['lt', 'Lietuvių'], ['cs', 'Čeština'], ['sk', 'Slovenčina'], ['sl', 'Slovenščina'], ['hr', 'Hrvatski'], ['sr', 'Српски'], ['mk', 'Македонски'], ['bg', 'Български'], ['ro', 'Română'], ['el', 'Ελληνικά'], ['sq', 'Shqip'], ['hy', 'Հայերեն'], ['vi', 'Tiếng Việt'], ['bn', 'বাংলা']
   ];
   var CODES = LANGS.map(function (l) { return l[0]; });
   var html = document.documentElement;
@@ -60,7 +61,8 @@
   var strings = window.LW_STRINGS || {};
   var EAST_TIMOR = { en: 'East Timor', fr: 'Timor oriental', es: 'Timor Oriental', pt: 'Timor-Leste', de: 'Osttimor', it: 'Timor Est',
     ru: 'Восточный Тимор', uk: 'Східний Тимор', kk: 'Шығыс Тимор', uz: 'Sharqiy Timor', ar: 'تيمور الشرقية', fa: 'تیمور شرقی', he: 'מזרח טימור', tr: 'Doğu Timor', hi: 'पूर्वी तिमोर', zh: '东帝汶', ja: '東ティモール', ko: '동티모르', id: 'Timor Leste',
-    sv: 'Östtimor', no: 'Øst-Timor', da: 'Østtimor', hu: 'Kelet-Timor', pl: 'Timor Wschodni' };
+    sv: 'Östtimor', no: 'Øst-Timor', da: 'Østtimor', hu: 'Kelet-Timor', pl: 'Timor Wschodni',
+    nl: 'Oost-Timor', fi: 'Itä-Timor', is: 'Austur-Tímor', et: 'Ida-Timor', lv: 'Austrumtimora', lt: 'Rytų Timoras', cs: 'Východní Timor', sk: 'Východný Timor', sl: 'Vzhodni Timor', hr: 'Istočni Timor', sr: 'Источни Тимор', mk: 'Источен Тимор', bg: 'Източен Тимор', ro: 'Timorul de Est', el: 'Ανατολικό Τιμόρ', sq: 'Timori Lindor', hy: 'Արևելյան Թիմոր', vi: 'Đông Timor', bn: 'পূর্ব তিমুর' };
   var regionNames = null;
   try { if (lang !== 'en' && Intl.DisplayNames) regionNames = new Intl.DisplayNames([lang], { type: 'region' }); } catch (e) { regionNames = null; }
 
@@ -92,13 +94,16 @@
       '.lw-lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;color:#E6E9EE;padding:10px 0}' +
       '.lw-lang summary::-webkit-details-marker{display:none}' +
       '.lw-lang summary:hover{color:#FFFFFF}' +
-      '.lw-lang ul{position:absolute;inset-inline-start:0;top:100%;z-index:50;margin:6px 0 0;padding:8px 0;list-style:none;min-width:200px;background:#0E1A2B;border:1px solid #2C3D58;box-shadow:0 12px 32px rgba(0,0,0,.35)}' +
+      '.lw-lang ul{position:absolute;inset-inline-start:0;top:100%;z-index:50;margin:6px 0 0;padding:8px 0;list-style:none;min-width:200px;max-height:70vh;overflow-y:auto;background:#0E1A2B;border:1px solid #2C3D58;box-shadow:0 12px 32px rgba(0,0,0,.35)}' +
+      '.lw-lang:not([open]) ul{display:none}' +
       '@media (min-width:900px){.lw-lang ul{inset-inline-start:auto;inset-inline-end:0}}' +
       '.lw-lang li a{display:block;padding:8px 18px;color:#E6E9EE!important;text-decoration:none;border:0!important}' +
       '.lw-lang li a:hover,.lw-lang li a[aria-current]{background:#13223A;color:#DCCBA4!important}' +
       '.lw-lang-list a{color:inherit;text-decoration:none}.lw-lang-list a:hover{color:#DCCBA4}' +
+      '.lw-eng-grid{grid-auto-columns:minmax(0,1fr)}.lw-eng-grid li,.lw-eng-grid li>*{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}' +
+      'html[lang=hy] h1{font-size:clamp(34px,4.6vw,64px)!important;line-height:1.22!important}html[lang=bn] h1,html[lang=vi] h1{line-height:1.2!important}' +
       '[dir=rtl] a svg,[dir=rtl] button svg{transform:scaleX(-1)}' +
-      'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *{letter-spacing:0!important}';
+      'html[lang=ar] *,html[lang=fa] *,html[lang=he] *,html[lang=hi] *,html[lang=bn] *{letter-spacing:0!important}';
     document.head.appendChild(style);
 
     // The menus offer English (the root language) and the visitor's own language.
@@ -131,6 +136,15 @@
       var links = nav.querySelectorAll('a');
       var cta = links[links.length - 1];
       nav.insertBefore(details, cta && /contact/.test(cta.getAttribute('href') || '') ? cta : null);
+      // Keep the open menu inside narrow screens.
+      var fit = function () {
+        list.style.transform = '';
+        var box = list.getBoundingClientRect();
+        var shift = box.right > window.innerWidth - 12 ? window.innerWidth - 12 - box.right : box.left < 12 ? 12 - box.left : 0;
+        if (shift) list.style.transform = 'translateX(' + Math.round(shift) + 'px)';
+      };
+      details.addEventListener('toggle', fit);
+      window.addEventListener('resize', fit);
       document.addEventListener('click', function (e) { if (!details.contains(e.target)) details.open = false; });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') details.open = false; });
     }

@@ -1,0 +1,5 @@
+/* Script fonts merged into the site's font families (SIL Open Font License, see OFL.txt) */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(noto-sans-armenian-armenian-400-normal.woff2) format('woff2');unicode-range:U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(noto-sans-armenian-armenian-600-normal.woff2) format('woff2');unicode-range:U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(noto-serif-armenian-armenian-400-normal.woff2) format('woff2');unicode-range:U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(noto-serif-armenian-armenian-600-normal.woff2) format('woff2');unicode-range:U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17}
