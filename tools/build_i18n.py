@@ -15,10 +15,10 @@ from i18n_common import PAGES, walk
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.lordwaverley.com/'
-LANGS = ['fr', 'es', 'es-mx', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id', 'sv', 'no', 'da', 'hu', 'pl',
+LANGS = ['fr', 'es', 'es-mx', 'es-ar', 'pt', 'pt-br', 'de', 'it', 'ru', 'uk', 'kk', 'uz', 'ar', 'fa', 'he', 'tr', 'hi', 'zh', 'ja', 'ko', 'id', 'sv', 'no', 'da', 'hu', 'pl',
          'nl', 'fi', 'is', 'et', 'lv', 'lt', 'cs', 'sk', 'sl', 'hr', 'sr', 'mk', 'bg', 'ro', 'el', 'sq', 'hy', 'vi', 'bn', 'tg', 'ky', 'mn', 'ka', 'az', 'ur', 'th', 'ms', 'sw', 'be', 'bs', 'cnr', 'ca', 'ga', 'lb', 'mt']
 RTL = {'ar', 'fa', 'he', 'ur'}
-HTML_LANG = {'es-mx': 'es-MX', 'pt-br': 'pt-BR'}
+HTML_LANG = {'es-mx': 'es-MX', 'es-ar': 'es-AR', 'pt-br': 'pt-BR'}
 SCRIPT_FONTS = {'ar', 'fa', 'he', 'hi', 'hy', 'bn', 'ka', 'th', 'ur'}
 # Strings used by page scripts rather than the HTML itself.
 SCRIPT_KEYS = ['Europe', 'Africa', 'Middle East', 'Eurasia', 'Asia East', 'Asia West', 'Oceania', 'North America',

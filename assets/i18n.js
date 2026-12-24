@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var LANGS = [
-    ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['pt', 'Português (Portugal)'], ['pt-br', 'Português (Brasil)'], ['de', 'Deutsch'],
+    ['en', 'English'], ['fr', 'Français'], ['es', 'Español (España)'], ['es-mx', 'Español (México)'], ['es-ar', 'Español (Argentina)'], ['pt', 'Português (Portugal)'], ['pt-br', 'Português (Brasil)'], ['de', 'Deutsch'],
     ['it', 'Italiano'], ['ru', 'Русский'], ['uk', 'Українська'], ['kk', 'Қазақша'], ['uz', 'Oʻzbekcha'], ['ar', 'العربية'], ['fa', 'فارسی'], ['he', 'עברית'], ['tr', 'Türkçe'],
     ['hi', 'हिन्दी'], ['zh', '中文'], ['ja', '日本語'], ['ko', '한국어'], ['id', 'Bahasa Indonesia'],
     ['sv', 'Svenska'], ['no', 'Norsk'], ['da', 'Dansk'], ['hu', 'Magyar'], ['pl', 'Polski'],
