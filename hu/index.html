@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Stratégiai tanácsadás és gyakorlati útmutatás igazgatóságoknak, befektetőknek és kormányzati szerveknek, amelyek új piacokra lépnének, erősítenék pozíciójukat és eligazodnának az összetett környezetekben.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Piacra lépés</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Lehetőségek feltárása és a piacra lépés támogatása világszerte: kockázatértékelés, partnerkeresés és lokalizációs stratégiák.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Befektetésösztönzés</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Befektetők bevezetése új piacokra, valamint kormányok és vállalatok segítése a külföldi befektetések vonzásában és megszerzésében.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Képviselet</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Állandó helyi jelenlét vállalatok számára, érdekeik képviselete partnerek, forgalmazók és ügyfelek felé.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Stratégiai kapcsolatépítés</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Bemutatás kulcsfontosságú intézményi és vállalati szereplőknek a partnerségek és az együttműködés kiépítése érdekében.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Projektmegvalósítás</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Az elképzeléstől a megvalósításig: az érintettek bevonása, kormányzati kapcsolattartás, partnerek és finanszírozók bemutatása, helyszíni koordináció.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Cikkírás</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Országos és regionális geostratégiai fejlemények, politikai környezetek, cáfolatok és minden kereskedelmi vonatkozású kérdés elemzése.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Szabadkereskedelmi megállapodások áttekintése</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Tanácsadás a szabadkereskedelmi tárgyalások vizsgálatához, a vámok hatásainak értékeléséhez és új piacra jutási lehetőségek azonosításához.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Konferenciarészvétel</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Részvétel fontos nemzetközi konferenciákon az ügyfelek nevében: kapcsolatépítés, szükség esetén felszólalás és teljes körű beszámoló az elhangzottakról.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Magas szintű kereskedelmi delegációk</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programok, amelyek magas szintű találkozókat tesznek lehetővé tisztviselőkkel, üzleti vezetőkkel és befektetőkkel, logisztikai koordinációval.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Fenntartható fejlődés</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Az ENSZ fenntartható fejlődési céljainak (SDG) 2030 utáni napirendjének alakítása, valamint ESG- és CSR-keretrendszerek kidolgozása.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitikai kockázat</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Országos és regionális tájékoztatók igazgatóságoknak és felsővezetőknek a kockázatok és az új fejlemények azonosítására.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Kapcsolatfelvétel</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Kormányzati, parlamenti és multilaterális ügyek</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Állami és regionális fejlemények figyelése és elemzése, médiaelemzéssel és cikkírással támogatva.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Kapcsolatfelvétel</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Piacra lépés és befektetés</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Piacra lépés</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Kapcsolatfelvétel</a></div><p>Lehetőségek feltárása és a piacra lépés támogatása világszerte: kockázatértékelés, partnerkeresés és lokalizációs stratégiák.</p></li>
+            <li><div class="lw-svc-head"><h4>Befektetésösztönzés</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Kapcsolatfelvétel</a></div><p>Befektetők bevezetése új piacokra, valamint kormányok és vállalatok segítése a külföldi befektetések vonzásában és megszerzésében.</p></li>
+            <li><div class="lw-svc-head"><h4>Szabadkereskedelmi megállapodások áttekintése</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Kapcsolatfelvétel</a></div><p>Tanácsadás a szabadkereskedelmi tárgyalások vizsgálatához, a vámok hatásainak értékeléséhez és új piacra jutási lehetőségek azonosításához.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Képviselet és kapcsolatépítés</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Képviselet</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Kapcsolatfelvétel</a></div><p>Állandó helyi jelenlét vállalatok számára, érdekeik képviselete partnerek, forgalmazók és ügyfelek felé.</p></li>
+            <li><div class="lw-svc-head"><h4>Stratégiai kapcsolatépítés</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Kapcsolatfelvétel</a></div><p>Bemutatás kulcsfontosságú intézményi és vállalati szereplőknek a partnerségek és az együttműködés kiépítése érdekében.</p></li>
+            <li><div class="lw-svc-head"><h4>Magas szintű kereskedelmi delegációk</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Kapcsolatfelvétel</a></div><p>Programok, amelyek magas szintű találkozókat tesznek lehetővé tisztviselőkkel, üzleti vezetőkkel és befektetőkkel, logisztikai koordinációval.</p></li>
+            <li><div class="lw-svc-head"><h4>Konferenciarészvétel</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Kapcsolatfelvétel</a></div><p>Részvétel fontos nemzetközi konferenciákon az ügyfelek nevében: kapcsolatépítés, szükség esetén felszólalás és teljes körű beszámoló az elhangzottakról.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Közpolitika és geopolitika</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitikai kockázat</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Kapcsolatfelvétel</a></div><p>Országos és regionális tájékoztatók igazgatóságoknak és felsővezetőknek a kockázatok és az új fejlemények azonosítására.</p></li>
+            <li><div class="lw-svc-head"><h4>Kormányzati, parlamenti és multilaterális ügyek</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Kapcsolatfelvétel</a></div><p>Állami és regionális fejlemények figyelése és elemzése, médiaelemzéssel és cikkírással támogatva.</p></li>
+            <li><div class="lw-svc-head"><h4>Cikkírás</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Kapcsolatfelvétel</a></div><p>Országos és regionális geostratégiai fejlemények, politikai környezetek, cáfolatok és minden kereskedelmi vonatkozású kérdés elemzése.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projektek és fenntartható fejlődés</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Projektmegvalósítás</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Kapcsolatfelvétel</a></div><p>Az elképzeléstől a megvalósításig: az érintettek bevonása, kormányzati kapcsolattartás, partnerek és finanszírozók bemutatása, helyszíni koordináció.</p></li>
+            <li><div class="lw-svc-head"><h4>Fenntartható fejlődés</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Kapcsolatfelvétel</a></div><p>Az ENSZ fenntartható fejlődési céljainak (SDG) 2030 utáni napirendjének alakítása, valamint ESG- és CSR-keretrendszerek kidolgozása.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

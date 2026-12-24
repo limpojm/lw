@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Ushauri wa kimkakati na mwongozo wa vitendo kwa bodi, wawekezaji na mashirika ya serikali yanayotaka kuingia katika masoko mapya, kuimarisha nafasi zao na kufanya kazi katika mazingira magumu.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Kuingia sokoni</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kutambua fursa na kusaidia kuingia katika masoko duniani kote, tathmini za hatari, kutafuta washirika na mikakati ya kuendana na mazingira ya ndani.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Uwekezaji kutoka nje</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kuwatambulisha wawekezaji kwa masoko mapya na kusaidia serikali na kampuni kuvutia na kupata uwekezaji kutoka nje.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Uwakilishi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Uwepo wa kudumu sokoni kwa niaba ya kampuni, tukiwakilisha maslahi yao kwa washirika, wasambazaji na wateja.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Utambulisho wa kimkakati</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kuwezesha utambulisho kwa wadau wakuu wa taasisi na kampuni ili kujenga ushirikiano.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Utekelezaji wa miradi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kutoka wazo hadi utekelezaji kupitia ushirikishwaji wa wadau, mawasiliano na serikali, utambulisho kwa washirika na wafadhili pamoja na uratibu katika eneo husika.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Uandishi wa makala</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Uchambuzi wa matukio ya kijiografia na kimkakati ya kitaifa na kikanda, mazingira ya kisiasa, majibu ya hoja na masuala yote yanayohusu biashara.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Mapitio ya mikataba ya biashara huria</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ushauri wa kuchunguza majadiliano ya biashara huria, kutathmini athari za ushuru na kutambua fursa mpya za kufikia masoko.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Kuhudhuria mikutano</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kuhudhuria mikutano muhimu ya kimataifa kwa niaba ya wateja ili kujenga mahusiano, kuzungumza inapohitajika na kutoa taarifa kamili ya yaliyojadiliwa.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Misafara ya biashara ya ngazi ya juu</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programu zinazowezesha mikutano ya ngazi ya juu na maafisa, viongozi wa biashara na wawekezaji, pamoja na uratibu wa mipangilio.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Maendeleo endelevu</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kuchangia ajenda ya Malengo ya Maendeleo Endelevu ya Umoja wa Mataifa (SDG) baada ya 2030 na kuandaa mifumo ya ESG na CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Hatari za kijiografia na kisiasa</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Taarifa fupi za nchi na kanda kwa bodi na viongozi wakuu, zikibainisha hatari na matukio mapya.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Wasiliana nasi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Serikali, mabunge na mashirika ya kimataifa</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ufuatiliaji na uchambuzi wa matukio ya kitaifa na kikanda, ukisaidiwa na uchambuzi wa vyombo vya habari na uandishi wa makala.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Wasiliana nasi</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Kuingia sokoni na uwekezaji</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Kuingia sokoni</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Wasiliana nasi</a></div><p>Kutambua fursa na kusaidia kuingia katika masoko duniani kote, tathmini za hatari, kutafuta washirika na mikakati ya kuendana na mazingira ya ndani.</p></li>
+            <li><div class="lw-svc-head"><h4>Uwekezaji kutoka nje</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Wasiliana nasi</a></div><p>Kuwatambulisha wawekezaji kwa masoko mapya na kusaidia serikali na kampuni kuvutia na kupata uwekezaji kutoka nje.</p></li>
+            <li><div class="lw-svc-head"><h4>Mapitio ya mikataba ya biashara huria</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Wasiliana nasi</a></div><p>Ushauri wa kuchunguza majadiliano ya biashara huria, kutathmini athari za ushuru na kutambua fursa mpya za kufikia masoko.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Uwakilishi na utambulisho</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Uwakilishi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Wasiliana nasi</a></div><p>Uwepo wa kudumu sokoni kwa niaba ya kampuni, tukiwakilisha maslahi yao kwa washirika, wasambazaji na wateja.</p></li>
+            <li><div class="lw-svc-head"><h4>Utambulisho wa kimkakati</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Wasiliana nasi</a></div><p>Kuwezesha utambulisho kwa wadau wakuu wa taasisi na kampuni ili kujenga ushirikiano.</p></li>
+            <li><div class="lw-svc-head"><h4>Misafara ya biashara ya ngazi ya juu</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Wasiliana nasi</a></div><p>Programu zinazowezesha mikutano ya ngazi ya juu na maafisa, viongozi wa biashara na wawekezaji, pamoja na uratibu wa mipangilio.</p></li>
+            <li><div class="lw-svc-head"><h4>Kuhudhuria mikutano</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Wasiliana nasi</a></div><p>Kuhudhuria mikutano muhimu ya kimataifa kwa niaba ya wateja ili kujenga mahusiano, kuzungumza inapohitajika na kutoa taarifa kamili ya yaliyojadiliwa.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Sera na siasa za kijiografia</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Hatari za kijiografia na kisiasa</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Wasiliana nasi</a></div><p>Taarifa fupi za nchi na kanda kwa bodi na viongozi wakuu, zikibainisha hatari na matukio mapya.</p></li>
+            <li><div class="lw-svc-head"><h4>Serikali, mabunge na mashirika ya kimataifa</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Wasiliana nasi</a></div><p>Ufuatiliaji na uchambuzi wa matukio ya kitaifa na kikanda, ukisaidiwa na uchambuzi wa vyombo vya habari na uandishi wa makala.</p></li>
+            <li><div class="lw-svc-head"><h4>Uandishi wa makala</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Wasiliana nasi</a></div><p>Uchambuzi wa matukio ya kijiografia na kimkakati ya kitaifa na kikanda, mazingira ya kisiasa, majibu ya hoja na masuala yote yanayohusu biashara.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Miradi na maendeleo endelevu</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Utekelezaji wa miradi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Wasiliana nasi</a></div><p>Kutoka wazo hadi utekelezaji kupitia ushirikishwaji wa wadau, mawasiliano na serikali, utambulisho kwa washirika na wafadhili pamoja na uratibu katika eneo husika.</p></li>
+            <li><div class="lw-svc-head"><h4>Maendeleo endelevu</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Wasiliana nasi</a></div><p>Kuchangia ajenda ya Malengo ya Maendeleo Endelevu ya Umoja wa Mataifa (SDG) baada ya 2030 na kuandaa mifumo ya ESG na CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

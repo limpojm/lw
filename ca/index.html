@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Assessorament estratègic i orientació pràctica per a consells d'administració, inversors i organismes públics que volen entrar en mercats nous, reforçar la seva posició i moure's en entorns complexos.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Entrada al mercat</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Identificació d'oportunitats i suport a l'entrada en mercats d'arreu del món, avaluacions de risc, recerca de socis i estratègies de localització.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Inversió estrangera</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Presentació de nous mercats als inversors i ajuda a governs i empreses per atraure i assegurar inversió estrangera.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Representació</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Una presència permanent al mercat en nom de les empreses, que en representa els interessos davant de socis, distribuïdors i clients.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Contactes estratègics</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Facilitació de contactes amb actors institucionals i empresarials clau per crear aliances i col·laboració.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Execució de projectes</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Del concepte a l'execució: participació de les parts interessades, enllaç amb el govern, presentació de socis i finançadors i coordinació sobre el terreny.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Redacció d'articles</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Anàlisi de l'evolució geoestratègica nacional i regional, els entorns polítics, les rèpliques i tots els assumptes relacionats amb el comerç.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Revisió d'acords de lliure comerç</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Assessorament per examinar negociacions de lliure comerç, avaluar els efectes dels aranzels i identificar noves oportunitats d'accés al mercat.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Assistència a conferències</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Assistència a conferències internacionals clau en nom dels clients per establir contactes, intervenir quan calgui i informar àmpliament dels debats.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Missions comercials d'alt nivell</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programes que faciliten reunions d'alt nivell amb càrrecs públics, líders empresarials i inversors, amb coordinació logística.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Desenvolupament sostenible</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Contribució a l'agenda dels Objectius de Desenvolupament Sostenible (SDG) de l'ONU posterior al 2030 i elaboració de marcs ESG i CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Risc geopolític</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Informes de països i regions per a consells d'administració i alta direcció, que identifiquen riscos i novetats.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Contacteu-nos</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Governs, parlaments i organismes multilaterals</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Seguiment i anàlisi de l'evolució estatal i regional, amb el suport de l'anàlisi de mitjans i la redacció d'articles.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Contacteu-nos</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Entrada al mercat i inversió</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Entrada al mercat</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Contacteu-nos</a></div><p>Identificació d'oportunitats i suport a l'entrada en mercats d'arreu del món, avaluacions de risc, recerca de socis i estratègies de localització.</p></li>
+            <li><div class="lw-svc-head"><h4>Inversió estrangera</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Contacteu-nos</a></div><p>Presentació de nous mercats als inversors i ajuda a governs i empreses per atraure i assegurar inversió estrangera.</p></li>
+            <li><div class="lw-svc-head"><h4>Revisió d'acords de lliure comerç</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Contacteu-nos</a></div><p>Assessorament per examinar negociacions de lliure comerç, avaluar els efectes dels aranzels i identificar noves oportunitats d'accés al mercat.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Representació i contactes</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Representació</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Contacteu-nos</a></div><p>Una presència permanent al mercat en nom de les empreses, que en representa els interessos davant de socis, distribuïdors i clients.</p></li>
+            <li><div class="lw-svc-head"><h4>Contactes estratègics</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Contacteu-nos</a></div><p>Facilitació de contactes amb actors institucionals i empresarials clau per crear aliances i col·laboració.</p></li>
+            <li><div class="lw-svc-head"><h4>Missions comercials d'alt nivell</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Contacteu-nos</a></div><p>Programes que faciliten reunions d'alt nivell amb càrrecs públics, líders empresarials i inversors, amb coordinació logística.</p></li>
+            <li><div class="lw-svc-head"><h4>Assistència a conferències</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Contacteu-nos</a></div><p>Assistència a conferències internacionals clau en nom dels clients per establir contactes, intervenir quan calgui i informar àmpliament dels debats.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Polítiques i geopolítica</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Risc geopolític</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Contacteu-nos</a></div><p>Informes de països i regions per a consells d'administració i alta direcció, que identifiquen riscos i novetats.</p></li>
+            <li><div class="lw-svc-head"><h4>Governs, parlaments i organismes multilaterals</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Contacteu-nos</a></div><p>Seguiment i anàlisi de l'evolució estatal i regional, amb el suport de l'anàlisi de mitjans i la redacció d'articles.</p></li>
+            <li><div class="lw-svc-head"><h4>Redacció d'articles</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Contacteu-nos</a></div><p>Anàlisi de l'evolució geoestratègica nacional i regional, els entorns polítics, les rèpliques i tots els assumptes relacionats amb el comerç.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projectes i desenvolupament sostenible</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Execució de projectes</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Contacteu-nos</a></div><p>Del concepte a l'execució: participació de les parts interessades, enllaç amb el govern, presentació de socis i finançadors i coordinació sobre el terreny.</p></li>
+            <li><div class="lw-svc-head"><h4>Desenvolupament sostenible</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Contacteu-nos</a></div><p>Contribució a l'agenda dels Objectius de Desenvolupament Sostenible (SDG) de l'ONU posterior al 2030 i elaboració de marcs ESG i CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

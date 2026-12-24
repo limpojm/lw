@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Pariri strateġiċi u gwida prattika għal bordijiet, investituri u aġenziji governattivi li jixtiequ jidħlu fi swieq ġodda, isaħħu l-pożizzjoni tagħhom u jimxu f'ambjenti kumplessi.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Dħul fis-suq</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Identifikazzjoni ta' opportunitajiet u appoġġ għad-dħul fi swieq madwar id-dinja, valutazzjonijiet tar-riskju, tfittxija għal sħab u strateġiji ta' lokalizzazzjoni.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Investiment barrani</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nintroduċu investituri għal swieq ġodda u ngħinu lill-gvernijiet u lill-kumpaniji jattiraw u jiżguraw investiment barrani.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Rappreżentanza</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Preżenza permanenti fis-suq f'isem il-kumpaniji, li tirrappreżenta l-interessi tagħhom ma' sħab, distributuri u klijenti.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Introduzzjonijiet strateġiċi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Niffaċilitaw kuntatti ma' partijiet interessati istituzzjonali u korporattivi ewlenin biex jinbnew sħubiji u kooperazzjoni.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Implimentazzjoni ta' proġetti</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Mill-kunċett sat-twettiq permezz tal-involviment tal-partijiet interessati, kuntatt mal-gvern, introduzzjoni ma' sħab u finanzjaturi u koordinazzjoni fuq il-post.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Kitba ta' artikli</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analiżi ta' żviluppi ġeostrateġiċi nazzjonali u reġjonali, ambjenti politiċi, risposti u l-kwistjonijiet kollha marbuta mal-kummerċ.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Reviżjoni ta' ftehimiet ta' kummerċ ħieles</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Konsulenza biex jiġu eżaminati negozjati ta' kummerċ ħieles, jiġi vvalutat l-impatt tat-tariffi u jinstabu opportunitajiet ġodda ta' aċċess għas-suq.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Attendenza f'konferenzi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nattendu konferenzi internazzjonali importanti f'isem il-klijenti biex nibnu kuntatti, nitkellmu meta meħtieġ u nagħtu rapport sħiħ tal-proċeduri.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Missjonijiet kummerċjali ta' livell għoli</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programmi li jiffaċilitaw laqgħat ta' livell għoli ma' uffiċjali, mexxejja tan-negozju u investituri, b'koordinazzjoni loġistika.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Żvilupp sostenibbli</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nagħtu forma lill-aġenda tal-Għanijiet ta' Żvilupp Sostenibbli tan-NU (SDG) wara l-2030 u niżviluppaw oqfsa ESG u CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Riskju ġeopolitiku</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Rapporti dwar pajjiżi u reġjuni għal bordijiet u eżekuttivi għolja, li jidentifikaw riskji u żviluppi ġodda.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Ikkuntattjana</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Gvernijiet, parlamenti u organizzazzjonijiet multilaterali</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Monitoraġġ u analiżi ta' żviluppi statali u reġjonali, bl-appoġġ ta' analiżi tal-midja u kitba ta' artikli.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Ikkuntattjana</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Dħul fis-suq u investiment</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Dħul fis-suq</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Ikkuntattjana</a></div><p>Identifikazzjoni ta' opportunitajiet u appoġġ għad-dħul fi swieq madwar id-dinja, valutazzjonijiet tar-riskju, tfittxija għal sħab u strateġiji ta' lokalizzazzjoni.</p></li>
+            <li><div class="lw-svc-head"><h4>Investiment barrani</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Ikkuntattjana</a></div><p>Nintroduċu investituri għal swieq ġodda u ngħinu lill-gvernijiet u lill-kumpaniji jattiraw u jiżguraw investiment barrani.</p></li>
+            <li><div class="lw-svc-head"><h4>Reviżjoni ta' ftehimiet ta' kummerċ ħieles</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Ikkuntattjana</a></div><p>Konsulenza biex jiġu eżaminati negozjati ta' kummerċ ħieles, jiġi vvalutat l-impatt tat-tariffi u jinstabu opportunitajiet ġodda ta' aċċess għas-suq.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Rappreżentanza u introduzzjonijiet</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Rappreżentanza</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Ikkuntattjana</a></div><p>Preżenza permanenti fis-suq f'isem il-kumpaniji, li tirrappreżenta l-interessi tagħhom ma' sħab, distributuri u klijenti.</p></li>
+            <li><div class="lw-svc-head"><h4>Introduzzjonijiet strateġiċi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Ikkuntattjana</a></div><p>Niffaċilitaw kuntatti ma' partijiet interessati istituzzjonali u korporattivi ewlenin biex jinbnew sħubiji u kooperazzjoni.</p></li>
+            <li><div class="lw-svc-head"><h4>Missjonijiet kummerċjali ta' livell għoli</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Ikkuntattjana</a></div><p>Programmi li jiffaċilitaw laqgħat ta' livell għoli ma' uffiċjali, mexxejja tan-negozju u investituri, b'koordinazzjoni loġistika.</p></li>
+            <li><div class="lw-svc-head"><h4>Attendenza f'konferenzi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Ikkuntattjana</a></div><p>Nattendu konferenzi internazzjonali importanti f'isem il-klijenti biex nibnu kuntatti, nitkellmu meta meħtieġ u nagħtu rapport sħiħ tal-proċeduri.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Politika u ġeopolitika</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Riskju ġeopolitiku</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Ikkuntattjana</a></div><p>Rapporti dwar pajjiżi u reġjuni għal bordijiet u eżekuttivi għolja, li jidentifikaw riskji u żviluppi ġodda.</p></li>
+            <li><div class="lw-svc-head"><h4>Gvernijiet, parlamenti u organizzazzjonijiet multilaterali</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Ikkuntattjana</a></div><p>Monitoraġġ u analiżi ta' żviluppi statali u reġjonali, bl-appoġġ ta' analiżi tal-midja u kitba ta' artikli.</p></li>
+            <li><div class="lw-svc-head"><h4>Kitba ta' artikli</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Ikkuntattjana</a></div><p>Analiżi ta' żviluppi ġeostrateġiċi nazzjonali u reġjonali, ambjenti politiċi, risposti u l-kwistjonijiet kollha marbuta mal-kummerċ.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Proġetti u żvilupp sostenibbli</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Implimentazzjoni ta' proġetti</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Ikkuntattjana</a></div><p>Mill-kunċett sat-twettiq permezz tal-involviment tal-partijiet interessati, kuntatt mal-gvern, introduzzjoni ma' sħab u finanzjaturi u koordinazzjoni fuq il-post.</p></li>
+            <li><div class="lw-svc-head"><h4>Żvilupp sostenibbli</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Ikkuntattjana</a></div><p>Nagħtu forma lill-aġenda tal-Għanijiet ta' Żvilupp Sostenibbli tan-NU (SDG) wara l-2030 u niżviluppaw oqfsa ESG u CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

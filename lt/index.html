@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Strateginės konsultacijos ir praktinės gairės valdyboms, investuotojams ir vyriausybinėms institucijoms, siekiančioms įeiti į naujas rinkas, sustiprinti savo pozicijas ir orientuotis sudėtingoje aplinkoje.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Įėjimas į rinką</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Galimybių paieška ir parama įeinant į rinkas visame pasaulyje, rizikos vertinimas, partnerių paieška ir lokalizavimo strategijos.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Užsienio investicijos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Investuotojų supažindinimas su naujomis rinkomis ir pagalba vyriausybėms bei įmonėms pritraukiant ir užsitikrinant užsienio investicijas.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Atstovavimas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nuolatinis įmonių atstovavimas rinkoje, ginant jų interesus santykiuose su partneriais, platintojais ir klientais.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strateginės pažintys</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Pagalba užmezgant ryšius su svarbiausiomis institucijomis ir įmonėmis, siekiant kurti partnerystes ir bendradarbiavimą.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Projektų įgyvendinimas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nuo idėjos iki įgyvendinimo: suinteresuotųjų šalių įtraukimas, ryšiai su vyriausybe, partnerių ir finansuotojų paieška bei koordinavimas vietoje.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Straipsnių rašymas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Nacionalinių ir regioninių geostrateginių įvykių, politinės aplinkos, atsakomųjų straipsnių ir visų su prekyba susijusių klausimų analizė.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Laisvosios prekybos susitarimų vertinimas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Konsultacijos nagrinėjant laisvosios prekybos derybas, vertinant muitų poveikį ir ieškant naujų patekimo į rinką galimybių.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Dalyvavimas konferencijose</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Dalyvavimas svarbiausiose tarptautinėse konferencijose klientų vardu: ryšių užmezgimas, pranešimai prireikus ir išsami renginio ataskaita.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Aukšto lygio prekybos misijos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programos, padedančios surengti aukšto lygio susitikimus su pareigūnais, verslo vadovais ir investuotojais, įskaitant logistikos koordinavimą.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Darnus vystymasis</h3><p style="margin: 0; font-size: 15px; color: #4A5568">JT darnaus vystymosi tikslų (SDG) darbotvarkės po 2030 metų formavimas ir ESG bei CSR sistemų kūrimas.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitinė rizika</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Šalių ir regionų apžvalgos valdyboms ir aukščiausio lygio vadovams, padedančios nustatyti riziką ir naujas tendencijas.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Susisiekti</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Vyriausybės, parlamentai ir daugiašalės organizacijos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Valstybinių ir regioninių įvykių stebėsena ir analizė, paremta žiniasklaidos analize ir straipsnių rašymu.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Susisiekti</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Įėjimas į rinką ir investicijos</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Įėjimas į rinką</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Susisiekti</a></div><p>Galimybių paieška ir parama įeinant į rinkas visame pasaulyje, rizikos vertinimas, partnerių paieška ir lokalizavimo strategijos.</p></li>
+            <li><div class="lw-svc-head"><h4>Užsienio investicijos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Susisiekti</a></div><p>Investuotojų supažindinimas su naujomis rinkomis ir pagalba vyriausybėms bei įmonėms pritraukiant ir užsitikrinant užsienio investicijas.</p></li>
+            <li><div class="lw-svc-head"><h4>Laisvosios prekybos susitarimų vertinimas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Susisiekti</a></div><p>Konsultacijos nagrinėjant laisvosios prekybos derybas, vertinant muitų poveikį ir ieškant naujų patekimo į rinką galimybių.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Atstovavimas ir pažintys</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Atstovavimas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Susisiekti</a></div><p>Nuolatinis įmonių atstovavimas rinkoje, ginant jų interesus santykiuose su partneriais, platintojais ir klientais.</p></li>
+            <li><div class="lw-svc-head"><h4>Strateginės pažintys</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Susisiekti</a></div><p>Pagalba užmezgant ryšius su svarbiausiomis institucijomis ir įmonėmis, siekiant kurti partnerystes ir bendradarbiavimą.</p></li>
+            <li><div class="lw-svc-head"><h4>Aukšto lygio prekybos misijos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Susisiekti</a></div><p>Programos, padedančios surengti aukšto lygio susitikimus su pareigūnais, verslo vadovais ir investuotojais, įskaitant logistikos koordinavimą.</p></li>
+            <li><div class="lw-svc-head"><h4>Dalyvavimas konferencijose</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Susisiekti</a></div><p>Dalyvavimas svarbiausiose tarptautinėse konferencijose klientų vardu: ryšių užmezgimas, pranešimai prireikus ir išsami renginio ataskaita.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Politika ir geopolitika</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitinė rizika</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Susisiekti</a></div><p>Šalių ir regionų apžvalgos valdyboms ir aukščiausio lygio vadovams, padedančios nustatyti riziką ir naujas tendencijas.</p></li>
+            <li><div class="lw-svc-head"><h4>Vyriausybės, parlamentai ir daugiašalės organizacijos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Susisiekti</a></div><p>Valstybinių ir regioninių įvykių stebėsena ir analizė, paremta žiniasklaidos analize ir straipsnių rašymu.</p></li>
+            <li><div class="lw-svc-head"><h4>Straipsnių rašymas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Susisiekti</a></div><p>Nacionalinių ir regioninių geostrateginių įvykių, politinės aplinkos, atsakomųjų straipsnių ir visų su prekyba susijusių klausimų analizė.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projektai ir darnus vystymasis</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Projektų įgyvendinimas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Susisiekti</a></div><p>Nuo idėjos iki įgyvendinimo: suinteresuotųjų šalių įtraukimas, ryšiai su vyriausybe, partnerių ir finansuotojų paieška bei koordinavimas vietoje.</p></li>
+            <li><div class="lw-svc-head"><h4>Darnus vystymasis</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Susisiekti</a></div><p>JT darnaus vystymosi tikslų (SDG) darbotvarkės po 2030 metų formavimas ir ESG bei CSR sistemų kūrimas.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

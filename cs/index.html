@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Strategické poradenství a praktické vedení pro představenstva, investory a vládní agentury, které chtějí vstoupit na nové trhy, posílit své postavení a zorientovat se ve složitém prostředí.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Vstup na trh</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vyhledávání příležitostí a podpora vstupu na trhy po celém světě, posouzení rizik, hledání partnerů a lokalizační strategie.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Zahraniční investice</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Uvádění investorů na nové trhy a pomoc vládám a firmám při získávání a zajišťování zahraničních investic.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Zastupování</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Stálé zastoupení firem přímo na trhu a hájení jejich zájmů u partnerů, distributorů a klientů.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strategické kontakty</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Zprostředkování kontaktů s klíčovými institucionálními a firemními partnery s cílem budovat partnerství a spolupráci.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Realizace projektů</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Od koncepce po realizaci: zapojení zúčastněných stran, jednání s vládou, představení partnerům a financujícím subjektům a koordinace na místě.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Psaní článků</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analýza národního a regionálního geostrategického vývoje, politického prostředí, polemik a všech záležitostí souvisejících s obchodem.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Posouzení dohod o volném obchodu</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Poradenství při posuzování jednání o dohodách o volném obchodu, hodnocení dopadů cel a hledání nových příležitostí přístupu na trh.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Účast na konferencích</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Účast na významných mezinárodních konferencích jménem klientů: navazování kontaktů, vystoupení podle potřeby a úplná zpráva o průběhu.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Obchodní mise na vysoké úrovni</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programy zprostředkující jednání na vysoké úrovni s úředníky, vedoucími představiteli firem a investory, včetně logistické koordinace.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Udržitelný rozvoj</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Utváření agendy cílů udržitelného rozvoje OSN (SDG) po roce 2030 a tvorba rámců ESG a CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitické riziko</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Přehledy o zemích a regionech pro představenstva a vrcholové vedení, které upozorňují na rizika a nový vývoj.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Kontaktovat</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Vládní, parlamentní a multilaterální záležitosti</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Sledování a analýza státního a regionálního vývoje, podpořené analýzou médií a psaním článků.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Kontaktovat</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Vstup na trh a investice</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Vstup na trh</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Kontaktovat</a></div><p>Vyhledávání příležitostí a podpora vstupu na trhy po celém světě, posouzení rizik, hledání partnerů a lokalizační strategie.</p></li>
+            <li><div class="lw-svc-head"><h4>Zahraniční investice</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Kontaktovat</a></div><p>Uvádění investorů na nové trhy a pomoc vládám a firmám při získávání a zajišťování zahraničních investic.</p></li>
+            <li><div class="lw-svc-head"><h4>Posouzení dohod o volném obchodu</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Kontaktovat</a></div><p>Poradenství při posuzování jednání o dohodách o volném obchodu, hodnocení dopadů cel a hledání nových příležitostí přístupu na trh.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Zastupování a kontakty</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Zastupování</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Kontaktovat</a></div><p>Stálé zastoupení firem přímo na trhu a hájení jejich zájmů u partnerů, distributorů a klientů.</p></li>
+            <li><div class="lw-svc-head"><h4>Strategické kontakty</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Kontaktovat</a></div><p>Zprostředkování kontaktů s klíčovými institucionálními a firemními partnery s cílem budovat partnerství a spolupráci.</p></li>
+            <li><div class="lw-svc-head"><h4>Obchodní mise na vysoké úrovni</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Kontaktovat</a></div><p>Programy zprostředkující jednání na vysoké úrovni s úředníky, vedoucími představiteli firem a investory, včetně logistické koordinace.</p></li>
+            <li><div class="lw-svc-head"><h4>Účast na konferencích</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Kontaktovat</a></div><p>Účast na významných mezinárodních konferencích jménem klientů: navazování kontaktů, vystoupení podle potřeby a úplná zpráva o průběhu.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Politika a geopolitika</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitické riziko</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Kontaktovat</a></div><p>Přehledy o zemích a regionech pro představenstva a vrcholové vedení, které upozorňují na rizika a nový vývoj.</p></li>
+            <li><div class="lw-svc-head"><h4>Vládní, parlamentní a multilaterální záležitosti</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Kontaktovat</a></div><p>Sledování a analýza státního a regionálního vývoje, podpořené analýzou médií a psaním článků.</p></li>
+            <li><div class="lw-svc-head"><h4>Psaní článků</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Kontaktovat</a></div><p>Analýza národního a regionálního geostrategického vývoje, politického prostředí, polemik a všech záležitostí souvisejících s obchodem.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projekty a udržitelný rozvoj</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Realizace projektů</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Kontaktovat</a></div><p>Od koncepce po realizaci: zapojení zúčastněných stran, jednání s vládou, představení partnerům a financujícím subjektům a koordinace na místě.</p></li>
+            <li><div class="lw-svc-head"><h4>Udržitelný rozvoj</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Kontaktovat</a></div><p>Utváření agendy cílů udržitelného rozvoje OSN (SDG) po roce 2030 a tvorba rámců ESG a CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

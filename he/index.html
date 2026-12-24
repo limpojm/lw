@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -160,19 +174,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">ייעוץ אסטרטגי והכוונה מעשית לדירקטוריונים, למשקיעים ולגופים ממשלתיים המבקשים להיכנס לשווקים חדשים, לחזק את מעמדם ולפעול בסביבות מורכבות.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">כניסה לשווקים</h3><p style="margin: 0; font-size: 15px; color: #4A5568">זיהוי הזדמנויות ותמיכה בכניסה לשווקים ברחבי העולם, הערכת סיכונים, איתור שותפים ואסטרטגיות התאמה מקומית.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">משיכת השקעות</h3><p style="margin: 0; font-size: 15px; color: #4A5568">היכרות של משקיעים עם שווקים חדשים וסיוע לממשלות ולחברות במשיכת השקעות ובהבטחתן.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">ייצוג</h3><p style="margin: 0; font-size: 15px; color: #4A5568">נוכחות ייעודית בשוק מטעם חברות, תוך ייצוג האינטרסים שלהן מול שותפים, מפיצים ולקוחות.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">היכרויות אסטרטגיות</h3><p style="margin: 0; font-size: 15px; color: #4A5568">יצירת קשר עם גורמים מוסדיים ועסקיים מרכזיים לבניית שותפויות ושיתופי פעולה.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">יישום פרויקטים</h3><p style="margin: 0; font-size: 15px; color: #4A5568">מהרעיון ועד הביצוע, באמצעות שיתוף בעלי עניין, קשר עם ממשלות, היכרות עם שותפים וגורמי מימון ותיאום בשטח.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">כתיבת מאמרים</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ניתוח התפתחויות גיאו-אסטרטגיות לאומיות ואזוריות, הסביבה הפוליטית, מאמרי תגובה וכל הנושאים הקשורים לסחר.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">בחינת הסכמי סחר חופשי</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ייעוץ לבחינת משא ומתן על הסכמי סחר חופשי, הערכת השפעת המכסים וזיהוי הזדמנויות חדשות לגישה לשווקים.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">השתתפות בכנסים</h3><p style="margin: 0; font-size: 15px; color: #4A5568">השתתפות בכנסים בינלאומיים מרכזיים מטעם לקוחות לשם יצירת קשרים, נשיאת דברים בעת הצורך ומסירת תדריך מלא על הנעשה בכנס.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">משלחות סחר בכירות</h3><p style="margin: 0; font-size: 15px; color: #4A5568">תוכניות פגישות ברמה הבכירה עם נציגי ממשל, מנהיגים עסקיים ומשקיעים, כולל תיאום לוגיסטי.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">פיתוח בר-קיימא</h3><p style="margin: 0; font-size: 15px; color: #4A5568">תרומה לעיצוב סדר היום של יעדי הפיתוח בר-הקיימא של האו״ם לאחר 2030 ופיתוח מסגרות ESG ואחריות תאגידית.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">סיכון גיאופוליטי</h3><p style="margin: 0; font-size: 15px; color: #4A5568">תדריכים לפי מדינה ואזור לדירקטוריונים ולהנהלה הבכירה, המזהים סיכונים ומגמות מתפתחות.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">יצירת קשר</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">ממשלות, פרלמנטים וארגונים רב-לאומיים</h3><p style="margin: 0; font-size: 15px; color: #4A5568">מעקב וניתוח של התפתחויות לאומיות ואזוריות, בתמיכת מודיעין תקשורתי וכתיבת מאמרים.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">יצירת קשר</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>כניסה לשווקים והשקעות</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>כניסה לשווקים</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">יצירת קשר</a></div><p>זיהוי הזדמנויות ותמיכה בכניסה לשווקים ברחבי העולם, הערכת סיכונים, איתור שותפים ואסטרטגיות התאמה מקומית.</p></li>
+            <li><div class="lw-svc-head"><h4>משיכת השקעות</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">יצירת קשר</a></div><p>היכרות של משקיעים עם שווקים חדשים וסיוע לממשלות ולחברות במשיכת השקעות ובהבטחתן.</p></li>
+            <li><div class="lw-svc-head"><h4>בחינת הסכמי סחר חופשי</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">יצירת קשר</a></div><p>ייעוץ לבחינת משא ומתן על הסכמי סחר חופשי, הערכת השפעת המכסים וזיהוי הזדמנויות חדשות לגישה לשווקים.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>ייצוג והיכרויות</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>ייצוג</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">יצירת קשר</a></div><p>נוכחות ייעודית בשוק מטעם חברות, תוך ייצוג האינטרסים שלהן מול שותפים, מפיצים ולקוחות.</p></li>
+            <li><div class="lw-svc-head"><h4>היכרויות אסטרטגיות</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">יצירת קשר</a></div><p>יצירת קשר עם גורמים מוסדיים ועסקיים מרכזיים לבניית שותפויות ושיתופי פעולה.</p></li>
+            <li><div class="lw-svc-head"><h4>משלחות סחר בכירות</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">יצירת קשר</a></div><p>תוכניות פגישות ברמה הבכירה עם נציגי ממשל, מנהיגים עסקיים ומשקיעים, כולל תיאום לוגיסטי.</p></li>
+            <li><div class="lw-svc-head"><h4>השתתפות בכנסים</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">יצירת קשר</a></div><p>השתתפות בכנסים בינלאומיים מרכזיים מטעם לקוחות לשם יצירת קשרים, נשיאת דברים בעת הצורך ומסירת תדריך מלא על הנעשה בכנס.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>מדיניות וגיאופוליטיקה</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>סיכון גיאופוליטי</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">יצירת קשר</a></div><p>תדריכים לפי מדינה ואזור לדירקטוריונים ולהנהלה הבכירה, המזהים סיכונים ומגמות מתפתחות.</p></li>
+            <li><div class="lw-svc-head"><h4>ממשלות, פרלמנטים וארגונים רב-לאומיים</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">יצירת קשר</a></div><p>מעקב וניתוח של התפתחויות לאומיות ואזוריות, בתמיכת מודיעין תקשורתי וכתיבת מאמרים.</p></li>
+            <li><div class="lw-svc-head"><h4>כתיבת מאמרים</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">יצירת קשר</a></div><p>ניתוח התפתחויות גיאו-אסטרטגיות לאומיות ואזוריות, הסביבה הפוליטית, מאמרי תגובה וכל הנושאים הקשורים לסחר.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>פרויקטים ופיתוח בר-קיימא</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>יישום פרויקטים</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">יצירת קשר</a></div><p>מהרעיון ועד הביצוע, באמצעות שיתוף בעלי עניין, קשר עם ממשלות, היכרות עם שותפים וגורמי מימון ותיאום בשטח.</p></li>
+            <li><div class="lw-svc-head"><h4>פיתוח בר-קיימא</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">יצירת קשר</a></div><p>תרומה לעיצוב סדר היום של יעדי הפיתוח בר-הקיימא של האו״ם לאחר 2030 ופיתוח מסגרות ESG ואחריות תאגידית.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

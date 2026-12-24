@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Strateegesch Berodung a praktesch Orientéierung fir Verwaltungsréit, Investisseuren a staatlech Agencen, déi nei Mäert erschléissen, hir Positioun stäerken a sech a komplexen Ëmfelder zurechtfanne wëllen.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Maartzougang</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Méiglechkeeten erkennen an de Maartzougang weltwäit ënnerstëtzen, mat Risikoanalysen, Partnersich a Lokaliséierungsstrategien.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Auslännesch Investissementer</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Investisseuren nei Mäert virstellen a Regierungen a Betriber hëllefen, auslännesch Investissementer unzezéien an ofzesécheren.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Vertriedung</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Eng fest Presenz um Maart am Numm vu Betriber, déi hir Interesse bei Partner, Distributeuren a Clientë vertrëtt.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strateegesch Kontakter</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kontakter mat wichtegen institutionellen a geschäftlechen Acteuren hierstellen, fir Partnerschaften an Zesummenaarbecht opzebauen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Ëmsetzung vu Projeten</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vun der Iddi bis zur Ëmsetzung: Abannung vun de Bedeelegten, Kontakt mat der Regierung, Virstellung vu Partner a Finanzéierer a Koordinatioun op der Plaz.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Artikele schreiwen</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analys vun nationalen a regionale geostrateegeschen Entwécklungen, politeschen Ëmfelder, Géigendarstellungen an all handelsbezunnen Themen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Préiwung vu Fräihandelsofkommes</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Berodung fir Fräihandelsverhandlungen ze préiwen, d'Auswierkunge vun Zollen ze bewäerten an nei Méiglechkeete fir de Maartzougang ze fannen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Participatioun u Konferenzen</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Participatioun u wichtegen internationale Konferenzen am Numm vu Clienten, fir Kontakter ze knäppen, wann néideg ze schwätzen a vollstänneg doriwwer ze berichten.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Handelsmissiounen op héijem Niveau</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programmer mat Reuniounen op héijem Niveau mat Beamten, Wirtschaftsleaderen an Investisseuren, mat logistescher Koordinatioun.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Nohalteg Entwécklung</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Matgestaltung vun der Agenda vun den UN-Ziler fir nohalteg Entwécklung (SDG) no 2030 an Ausschaffe vun ESG- a CSR-Kaderen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitescht Risiko</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Briefingen iwwer Länner a Regioune fir Verwaltungsréit an Top-Management, déi Risiken an nei Entwécklungen opweisen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Kontakt ophuelen</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Regierungen, Parlamenter a multilateral Organisatiounen</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Suivi an Analys vu staatlechen a regionalen Entwécklungen, ënnerstëtzt duerch Medienanalys an Artikelen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Kontakt ophuelen</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Maartzougang an Investissementer</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Maartzougang</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Kontakt ophuelen</a></div><p>Méiglechkeeten erkennen an de Maartzougang weltwäit ënnerstëtzen, mat Risikoanalysen, Partnersich a Lokaliséierungsstrategien.</p></li>
+            <li><div class="lw-svc-head"><h4>Auslännesch Investissementer</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Kontakt ophuelen</a></div><p>Investisseuren nei Mäert virstellen a Regierungen a Betriber hëllefen, auslännesch Investissementer unzezéien an ofzesécheren.</p></li>
+            <li><div class="lw-svc-head"><h4>Préiwung vu Fräihandelsofkommes</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Kontakt ophuelen</a></div><p>Berodung fir Fräihandelsverhandlungen ze préiwen, d'Auswierkunge vun Zollen ze bewäerten an nei Méiglechkeete fir de Maartzougang ze fannen.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Vertriedung a Kontakter</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Vertriedung</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Kontakt ophuelen</a></div><p>Eng fest Presenz um Maart am Numm vu Betriber, déi hir Interesse bei Partner, Distributeuren a Clientë vertrëtt.</p></li>
+            <li><div class="lw-svc-head"><h4>Strateegesch Kontakter</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Kontakt ophuelen</a></div><p>Kontakter mat wichtegen institutionellen a geschäftlechen Acteuren hierstellen, fir Partnerschaften an Zesummenaarbecht opzebauen.</p></li>
+            <li><div class="lw-svc-head"><h4>Handelsmissiounen op héijem Niveau</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Kontakt ophuelen</a></div><p>Programmer mat Reuniounen op héijem Niveau mat Beamten, Wirtschaftsleaderen an Investisseuren, mat logistescher Koordinatioun.</p></li>
+            <li><div class="lw-svc-head"><h4>Participatioun u Konferenzen</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Kontakt ophuelen</a></div><p>Participatioun u wichtegen internationale Konferenzen am Numm vu Clienten, fir Kontakter ze knäppen, wann néideg ze schwätzen a vollstänneg doriwwer ze berichten.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Politik a Geopolitik</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitescht Risiko</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Kontakt ophuelen</a></div><p>Briefingen iwwer Länner a Regioune fir Verwaltungsréit an Top-Management, déi Risiken an nei Entwécklungen opweisen.</p></li>
+            <li><div class="lw-svc-head"><h4>Regierungen, Parlamenter a multilateral Organisatiounen</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Kontakt ophuelen</a></div><p>Suivi an Analys vu staatlechen a regionalen Entwécklungen, ënnerstëtzt duerch Medienanalys an Artikelen.</p></li>
+            <li><div class="lw-svc-head"><h4>Artikele schreiwen</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Kontakt ophuelen</a></div><p>Analys vun nationalen a regionale geostrateegeschen Entwécklungen, politeschen Ëmfelder, Géigendarstellungen an all handelsbezunnen Themen.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projeten an nohalteg Entwécklung</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Ëmsetzung vu Projeten</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Kontakt ophuelen</a></div><p>Vun der Iddi bis zur Ëmsetzung: Abannung vun de Bedeelegten, Kontakt mat der Regierung, Virstellung vu Partner a Finanzéierer a Koordinatioun op der Plaz.</p></li>
+            <li><div class="lw-svc-head"><h4>Nohalteg Entwécklung</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Kontakt ophuelen</a></div><p>Matgestaltung vun der Agenda vun den UN-Ziler fir nohalteg Entwécklung (SDG) no 2030 an Ausschaffe vun ESG- a CSR-Kaderen.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -160,19 +174,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">คำปรึกษาเชิงกลยุทธ์และแนวทางปฏิบัติสำหรับคณะกรรมการบริษัท นักลงทุน และหน่วยงานรัฐที่ต้องการเข้าสู่ตลาดใหม่ เสริมสร้างสถานะ และดำเนินงานในสภาพแวดล้อมที่ซับซ้อน</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การเข้าสู่ตลาด</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ค้นหาโอกาสและสนับสนุนการเข้าสู่ตลาดทั่วโลก การประเมินความเสี่ยง การหาพันธมิตร และกลยุทธ์การปรับให้เข้ากับท้องถิ่น</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การลงทุนจากต่างประเทศ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">แนะนำนักลงทุนสู่ตลาดใหม่ และช่วยเหลือรัฐบาลและบริษัทในการดึงดูดและได้มาซึ่งการลงทุนจากต่างประเทศ</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การเป็นตัวแทน</h3><p style="margin: 0; font-size: 15px; color: #4A5568">เป็นตัวแทนประจำในตลาดให้แก่บริษัท ดูแลผลประโยชน์ต่อพันธมิตร ผู้จัดจำหน่าย และลูกค้า</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การแนะนำเชิงกลยุทธ์</h3><p style="margin: 0; font-size: 15px; color: #4A5568">อำนวยความสะดวกในการแนะนำให้รู้จักกับผู้มีส่วนได้ส่วนเสียหลักทั้งสถาบันและองค์กรธุรกิจ เพื่อสร้างความร่วมมือ</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การดำเนินโครงการ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ตั้งแต่แนวคิดจนถึงการส่งมอบ ผ่านการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสีย การประสานงานกับรัฐบาล การแนะนำพันธมิตรและแหล่งเงินทุน พร้อมการประสานงานในพื้นที่</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การเขียนบทความ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">วิเคราะห์พัฒนาการทางภูมิยุทธศาสตร์ระดับประเทศและภูมิภาค สภาพแวดล้อมทางการเมือง บทความโต้แย้ง และทุกเรื่องที่เกี่ยวข้องกับการค้า</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การทบทวนความตกลงการค้าเสรี</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ให้คำปรึกษาเพื่อพิจารณาการเจรจาการค้าเสรี ประเมินผลกระทบของภาษีศุลกากร และค้นหาโอกาสใหม่ในการเข้าถึงตลาด</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การเข้าร่วมการประชุม</h3><p style="margin: 0; font-size: 15px; color: #4A5568">เข้าร่วมการประชุมระหว่างประเทศที่สำคัญในนามของลูกค้า เพื่อสร้างเครือข่าย กล่าวสุนทรพจน์เมื่อจำเป็น และสรุปรายงานการประชุมอย่างครบถ้วน</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">คณะผู้แทนการค้าระดับสูง</h3><p style="margin: 0; font-size: 15px; color: #4A5568">โปรแกรมที่อำนวยความสะดวกในการประชุมระดับสูงกับเจ้าหน้าที่รัฐ ผู้นำธุรกิจ และนักลงทุน พร้อมการประสานงานด้านโลจิสติกส์</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">การพัฒนาที่ยั่งยืน</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ร่วมกำหนดวาระเป้าหมายการพัฒนาที่ยั่งยืน (SDG) ของสหประชาชาติหลังปี 2030 และพัฒนากรอบ ESG และ CSR</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">ความเสี่ยงทางภูมิรัฐศาสตร์</h3><p style="margin: 0; font-size: 15px; color: #4A5568">รายงานสรุประดับประเทศและภูมิภาคสำหรับคณะกรรมการและผู้บริหารระดับสูง ระบุความเสี่ยงและพัฒนาการใหม่</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">ติดต่อเรา</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">รัฐบาล รัฐสภา และองค์กรพหุภาคี</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ติดตามและวิเคราะห์พัฒนาการระดับรัฐและภูมิภาค โดยมีการวิเคราะห์สื่อและการเขียนบทความสนับสนุน</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">ติดต่อเรา</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>การเข้าสู่ตลาดและการลงทุน</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>การเข้าสู่ตลาด</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">ติดต่อเรา</a></div><p>ค้นหาโอกาสและสนับสนุนการเข้าสู่ตลาดทั่วโลก การประเมินความเสี่ยง การหาพันธมิตร และกลยุทธ์การปรับให้เข้ากับท้องถิ่น</p></li>
+            <li><div class="lw-svc-head"><h4>การลงทุนจากต่างประเทศ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">ติดต่อเรา</a></div><p>แนะนำนักลงทุนสู่ตลาดใหม่ และช่วยเหลือรัฐบาลและบริษัทในการดึงดูดและได้มาซึ่งการลงทุนจากต่างประเทศ</p></li>
+            <li><div class="lw-svc-head"><h4>การทบทวนความตกลงการค้าเสรี</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">ติดต่อเรา</a></div><p>ให้คำปรึกษาเพื่อพิจารณาการเจรจาการค้าเสรี ประเมินผลกระทบของภาษีศุลกากร และค้นหาโอกาสใหม่ในการเข้าถึงตลาด</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>การเป็นตัวแทนและการแนะนำ</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>การเป็นตัวแทน</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">ติดต่อเรา</a></div><p>เป็นตัวแทนประจำในตลาดให้แก่บริษัท ดูแลผลประโยชน์ต่อพันธมิตร ผู้จัดจำหน่าย และลูกค้า</p></li>
+            <li><div class="lw-svc-head"><h4>การแนะนำเชิงกลยุทธ์</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">ติดต่อเรา</a></div><p>อำนวยความสะดวกในการแนะนำให้รู้จักกับผู้มีส่วนได้ส่วนเสียหลักทั้งสถาบันและองค์กรธุรกิจ เพื่อสร้างความร่วมมือ</p></li>
+            <li><div class="lw-svc-head"><h4>คณะผู้แทนการค้าระดับสูง</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">ติดต่อเรา</a></div><p>โปรแกรมที่อำนวยความสะดวกในการประชุมระดับสูงกับเจ้าหน้าที่รัฐ ผู้นำธุรกิจ และนักลงทุน พร้อมการประสานงานด้านโลจิสติกส์</p></li>
+            <li><div class="lw-svc-head"><h4>การเข้าร่วมการประชุม</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">ติดต่อเรา</a></div><p>เข้าร่วมการประชุมระหว่างประเทศที่สำคัญในนามของลูกค้า เพื่อสร้างเครือข่าย กล่าวสุนทรพจน์เมื่อจำเป็น และสรุปรายงานการประชุมอย่างครบถ้วน</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>นโยบายและภูมิรัฐศาสตร์</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>ความเสี่ยงทางภูมิรัฐศาสตร์</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">ติดต่อเรา</a></div><p>รายงานสรุประดับประเทศและภูมิภาคสำหรับคณะกรรมการและผู้บริหารระดับสูง ระบุความเสี่ยงและพัฒนาการใหม่</p></li>
+            <li><div class="lw-svc-head"><h4>รัฐบาล รัฐสภา และองค์กรพหุภาคี</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">ติดต่อเรา</a></div><p>ติดตามและวิเคราะห์พัฒนาการระดับรัฐและภูมิภาค โดยมีการวิเคราะห์สื่อและการเขียนบทความสนับสนุน</p></li>
+            <li><div class="lw-svc-head"><h4>การเขียนบทความ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">ติดต่อเรา</a></div><p>วิเคราะห์พัฒนาการทางภูมิยุทธศาสตร์ระดับประเทศและภูมิภาค สภาพแวดล้อมทางการเมือง บทความโต้แย้ง และทุกเรื่องที่เกี่ยวข้องกับการค้า</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>โครงการและการพัฒนาที่ยั่งยืน</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>การดำเนินโครงการ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">ติดต่อเรา</a></div><p>ตั้งแต่แนวคิดจนถึงการส่งมอบ ผ่านการมีส่วนร่วมของผู้มีส่วนได้ส่วนเสีย การประสานงานกับรัฐบาล การแนะนำพันธมิตรและแหล่งเงินทุน พร้อมการประสานงานในพื้นที่</p></li>
+            <li><div class="lw-svc-head"><h4>การพัฒนาที่ยั่งยืน</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">ติดต่อเรา</a></div><p>ร่วมกำหนดวาระเป้าหมายการพัฒนาที่ยั่งยืน (SDG) ของสหประชาชาติหลังปี 2030 และพัฒนากรอบ ESG และ CSR</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Strategiske råd og praktisk veiledning for styrer, investorer og offentlige etater som ønsker å gå inn i nye markeder, styrke sin posisjon og navigere i komplekse omgivelser.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Markedsinngang</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi identifiserer muligheter og støtter markedsinngang globalt, med risikovurderinger, partnersøk og lokaliseringsstrategier.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Inngående investeringer</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi introduserer investorer for nye markeder og hjelper myndigheter og bedrifter med å tiltrekke og sikre inngående investeringer.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Representasjon</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi er bedriftenes faste tilstedeværelse i markedet og representerer deres interesser overfor partnere, distributører og kunder.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strategiske introduksjoner</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi formidler kontakt med sentrale institusjonelle og kommersielle aktører for å bygge partnerskap og samarbeid.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Prosjektgjennomføring</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Fra idé til gjennomføring gjennom dialog med interessenter, kontakt med myndigheter, introduksjoner til partnere og finansiering samt koordinering på stedet.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Artikkelskriving</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analyse av nasjonal og regional geostrategisk utvikling, politiske forhold, tilsvar og alle handelsrelaterte spørsmål.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Gjennomgang av frihandelsavtaler</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Rådgivning for å granske frihandelsforhandlinger, vurdere konsekvenser av toll og identifisere nye muligheter for markedsadgang.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Konferansedeltakelse</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi deltar på viktige internasjonale konferanser på vegne av kunder for å knytte kontakter, holde innlegg ved behov og gi en fullstendig orientering om det som skjedde.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Handelsdelegasjoner på høyt nivå</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programmer som legger til rette for møter på høyt nivå med myndighetspersoner, næringslivsledere og investorer, med logistisk koordinering.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Bærekraftig utvikling</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vi bidrar til å forme FNs agenda for bærekraftsmålene (SDG) etter 2030 og utvikler rammeverk for ESG og CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitisk risiko</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Lands- og regionorienteringer for styrer og toppledere som identifiserer risiko og ny utvikling.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Ta kontakt</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Myndigheter, parlamenter og multilaterale organisasjoner</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Overvåking og analyse av statlig og regional utvikling, støttet av medieanalyse og artikkelskriving.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Ta kontakt</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Markedsinngang og investeringer</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Markedsinngang</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Ta kontakt</a></div><p>Vi identifiserer muligheter og støtter markedsinngang globalt, med risikovurderinger, partnersøk og lokaliseringsstrategier.</p></li>
+            <li><div class="lw-svc-head"><h4>Inngående investeringer</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Ta kontakt</a></div><p>Vi introduserer investorer for nye markeder og hjelper myndigheter og bedrifter med å tiltrekke og sikre inngående investeringer.</p></li>
+            <li><div class="lw-svc-head"><h4>Gjennomgang av frihandelsavtaler</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Ta kontakt</a></div><p>Rådgivning for å granske frihandelsforhandlinger, vurdere konsekvenser av toll og identifisere nye muligheter for markedsadgang.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Representasjon og introduksjoner</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Representasjon</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Ta kontakt</a></div><p>Vi er bedriftenes faste tilstedeværelse i markedet og representerer deres interesser overfor partnere, distributører og kunder.</p></li>
+            <li><div class="lw-svc-head"><h4>Strategiske introduksjoner</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Ta kontakt</a></div><p>Vi formidler kontakt med sentrale institusjonelle og kommersielle aktører for å bygge partnerskap og samarbeid.</p></li>
+            <li><div class="lw-svc-head"><h4>Handelsdelegasjoner på høyt nivå</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Ta kontakt</a></div><p>Programmer som legger til rette for møter på høyt nivå med myndighetspersoner, næringslivsledere og investorer, med logistisk koordinering.</p></li>
+            <li><div class="lw-svc-head"><h4>Konferansedeltakelse</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Ta kontakt</a></div><p>Vi deltar på viktige internasjonale konferanser på vegne av kunder for å knytte kontakter, holde innlegg ved behov og gi en fullstendig orientering om det som skjedde.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Politikk og geopolitikk</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitisk risiko</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Ta kontakt</a></div><p>Lands- og regionorienteringer for styrer og toppledere som identifiserer risiko og ny utvikling.</p></li>
+            <li><div class="lw-svc-head"><h4>Myndigheter, parlamenter og multilaterale organisasjoner</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Ta kontakt</a></div><p>Overvåking og analyse av statlig og regional utvikling, støttet av medieanalyse og artikkelskriving.</p></li>
+            <li><div class="lw-svc-head"><h4>Artikkelskriving</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Ta kontakt</a></div><p>Analyse av nasjonal og regional geostrategisk utvikling, politiske forhold, tilsvar og alle handelsrelaterte spørsmål.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Prosjekter og bærekraftig utvikling</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Prosjektgjennomføring</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Ta kontakt</a></div><p>Fra idé til gjennomføring gjennom dialog med interessenter, kontakt med myndigheter, introduksjoner til partnere og finansiering samt koordinering på stedet.</p></li>
+            <li><div class="lw-svc-head"><h4>Bærekraftig utvikling</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Ta kontakt</a></div><p>Vi bidrar til å forme FNs agenda for bærekraftsmålene (SDG) etter 2030 og utvikler rammeverk for ESG og CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

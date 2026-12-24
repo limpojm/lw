@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Стратешки савети и практичне смернице за управне одборе, инвеститоре и државне агенције које желе да уђу на нова тржишта, ојачају свој положај и снађу се у сложеном окружењу.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Улазак на тржиште</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Препознавање прилика и подршка уласку на тржишта широм света, процене ризика, проналажење партнера и стратегије локализације.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Стране инвестиције</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Упознавање инвеститора са новим тржиштима и помоћ владама и компанијама у привлачењу и обезбеђивању страних инвестиција.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Заступање</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Стално присуство на тржишту у име компанија и заступање њихових интереса пред партнерима, дистрибутерима и клијентима.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Стратешка упознавања</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Повезивање са кључним институционалним и корпоративним актерима ради изградње партнерстава и сарадње.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Спровођење пројеката</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Од идеје до реализације: укључивање заинтересованих страна, веза са владом, упознавање са партнерима и финансијерима и координација на терену.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Писање чланака</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Анализа националних и регионалних геостратешких кретања, политичког окружења, одговора на тврдње и свих питања у вези са трговином.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Преглед споразума о слободној трговини</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Саветовање при разматрању преговора о слободној трговини, процени ефеката царина и проналажењу нових могућности приступа тржишту.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Учешће на конференцијама</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Учешће на важним међународним конференцијама у име клијената ради умрежавања, излагања по потреби и потпуног извештаја о раду.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Трговинске мисије на високом нивоу</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Програми који омогућавају састанке на високом нивоу са званичницима, пословним лидерима и инвеститорима, уз логистичку координацију.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Одрживи развој</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Обликовање програма циљева одрживог развоја УН (SDG) после 2030. и израда оквира ESG и CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Геополитички ризик</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Прегледи земаља и региона за управне одборе и највише руководиоце, са приказом ризика и нових кретања.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Јавите се</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Владе, парламенти и мултилатералне организације</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Праћење и анализа државних и регионалних кретања, уз подршку медијске анализе и писања чланака.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Јавите се</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Улазак на тржиште и инвестиције</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Улазак на тржиште</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Јавите се</a></div><p>Препознавање прилика и подршка уласку на тржишта широм света, процене ризика, проналажење партнера и стратегије локализације.</p></li>
+            <li><div class="lw-svc-head"><h4>Стране инвестиције</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Јавите се</a></div><p>Упознавање инвеститора са новим тржиштима и помоћ владама и компанијама у привлачењу и обезбеђивању страних инвестиција.</p></li>
+            <li><div class="lw-svc-head"><h4>Преглед споразума о слободној трговини</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Јавите се</a></div><p>Саветовање при разматрању преговора о слободној трговини, процени ефеката царина и проналажењу нових могућности приступа тржишту.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Заступање и упознавања</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Заступање</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Јавите се</a></div><p>Стално присуство на тржишту у име компанија и заступање њихових интереса пред партнерима, дистрибутерима и клијентима.</p></li>
+            <li><div class="lw-svc-head"><h4>Стратешка упознавања</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Јавите се</a></div><p>Повезивање са кључним институционалним и корпоративним актерима ради изградње партнерстава и сарадње.</p></li>
+            <li><div class="lw-svc-head"><h4>Трговинске мисије на високом нивоу</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Јавите се</a></div><p>Програми који омогућавају састанке на високом нивоу са званичницима, пословним лидерима и инвеститорима, уз логистичку координацију.</p></li>
+            <li><div class="lw-svc-head"><h4>Учешће на конференцијама</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Јавите се</a></div><p>Учешће на важним међународним конференцијама у име клијената ради умрежавања, излагања по потреби и потпуног извештаја о раду.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Политика и геополитика</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Геополитички ризик</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Јавите се</a></div><p>Прегледи земаља и региона за управне одборе и највише руководиоце, са приказом ризика и нових кретања.</p></li>
+            <li><div class="lw-svc-head"><h4>Владе, парламенти и мултилатералне организације</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Јавите се</a></div><p>Праћење и анализа државних и регионалних кретања, уз подршку медијске анализе и писања чланака.</p></li>
+            <li><div class="lw-svc-head"><h4>Писање чланака</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Јавите се</a></div><p>Анализа националних и регионалних геостратешких кретања, политичког окружења, одговора на тврдње и свих питања у вези са трговином.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Пројекти и одрживи развој</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Спровођење пројеката</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Јавите се</a></div><p>Од идеје до реализације: укључивање заинтересованих страна, веза са владом, упознавање са партнерима и финансијерима и координација на терену.</p></li>
+            <li><div class="lw-svc-head"><h4>Одрживи развој</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Јавите се</a></div><p>Обликовање програма циљева одрживог развоја УН (SDG) после 2030. и израда оквира ESG и CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

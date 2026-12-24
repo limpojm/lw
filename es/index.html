@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Asesoramiento estratégico y orientación práctica para consejos de administración, inversores y organismos públicos que buscan entrar en nuevos mercados, reforzar su posición y desenvolverse en entornos complejos.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Entrada en mercados</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Identificación de oportunidades y apoyo a la entrada en mercados de todo el mundo, evaluación de riesgos, búsqueda de socios y estrategias de localización.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Inversión extranjera</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Presentación de inversores a nuevos mercados y apoyo a gobiernos y empresas para atraer y asegurar inversión extranjera.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Representación</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Presencia dedicada en el mercado para empresas, representando sus intereses ante socios, distribuidores y clientes.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Contactos estratégicos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Facilitamos presentaciones a actores institucionales y empresariales clave para construir alianzas y colaboración.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Ejecución de proyectos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Del concepto a la ejecución mediante el diálogo con las partes interesadas, la interlocución con gobiernos, la presentación de socios y financiadores y la coordinación sobre el terreno.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Redacción de artículos</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Análisis de la evolución geoestratégica nacional y regional, los entornos políticos, réplicas y todos los asuntos relacionados con el comercio.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Revisión de tratados de libre comercio</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Asesoría para analizar las negociaciones de tratados de libre comercio, evaluar el impacto arancelario e identificar nuevas oportunidades de acceso a mercados.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Asistencia a conferencias</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Asistencia a las principales conferencias internacionales en nombre de los clientes para ampliar contactos, intervenir cuando sea necesario y ofrecer un informe completo de lo tratado.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Misiones comerciales ejecutivas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programas de reuniones de alto nivel con autoridades, líderes empresariales e inversores, con coordinación logística.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Desarrollo sostenible</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Contribuimos a la agenda posterior a 2030 de los Objetivos de Desarrollo Sostenible (ODS) de la ONU y desarrollamos marcos ESG y de RSC.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Riesgo geopolítico</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Informes por país y por región para consejos de administración y alta dirección, que identifican riesgos y tendencias emergentes.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Contactar</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Gobierno, parlamentos y organismos multilaterales</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Seguimiento y análisis de la evolución nacional y regional, con el apoyo de inteligencia de medios y redacción de artículos.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Contactar</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Entrada en mercados e inversión</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Entrada en mercados</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Contactar</a></div><p>Identificación de oportunidades y apoyo a la entrada en mercados de todo el mundo, evaluación de riesgos, búsqueda de socios y estrategias de localización.</p></li>
+            <li><div class="lw-svc-head"><h4>Inversión extranjera</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Contactar</a></div><p>Presentación de inversores a nuevos mercados y apoyo a gobiernos y empresas para atraer y asegurar inversión extranjera.</p></li>
+            <li><div class="lw-svc-head"><h4>Revisión de tratados de libre comercio</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Contactar</a></div><p>Asesoría para analizar las negociaciones de tratados de libre comercio, evaluar el impacto arancelario e identificar nuevas oportunidades de acceso a mercados.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Representación y contactos</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Representación</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Contactar</a></div><p>Presencia dedicada en el mercado para empresas, representando sus intereses ante socios, distribuidores y clientes.</p></li>
+            <li><div class="lw-svc-head"><h4>Contactos estratégicos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Contactar</a></div><p>Facilitamos presentaciones a actores institucionales y empresariales clave para construir alianzas y colaboración.</p></li>
+            <li><div class="lw-svc-head"><h4>Misiones comerciales ejecutivas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Contactar</a></div><p>Programas de reuniones de alto nivel con autoridades, líderes empresariales e inversores, con coordinación logística.</p></li>
+            <li><div class="lw-svc-head"><h4>Asistencia a conferencias</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Contactar</a></div><p>Asistencia a las principales conferencias internacionales en nombre de los clientes para ampliar contactos, intervenir cuando sea necesario y ofrecer un informe completo de lo tratado.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Políticas y geopolítica</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Riesgo geopolítico</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Contactar</a></div><p>Informes por país y por región para consejos de administración y alta dirección, que identifican riesgos y tendencias emergentes.</p></li>
+            <li><div class="lw-svc-head"><h4>Gobierno, parlamentos y organismos multilaterales</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Contactar</a></div><p>Seguimiento y análisis de la evolución nacional y regional, con el apoyo de inteligencia de medios y redacción de artículos.</p></li>
+            <li><div class="lw-svc-head"><h4>Redacción de artículos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Contactar</a></div><p>Análisis de la evolución geoestratégica nacional y regional, los entornos políticos, réplicas y todos los asuntos relacionados con el comercio.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Proyectos y desarrollo sostenible</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Ejecución de proyectos</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Contactar</a></div><p>Del concepto a la ejecución mediante el diálogo con las partes interesadas, la interlocución con gobiernos, la presentación de socios y financiadores y la coordinación sobre el terreno.</p></li>
+            <li><div class="lw-svc-head"><h4>Desarrollo sostenible</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Contactar</a></div><p>Contribuimos a la agenda posterior a 2030 de los Objetivos de Desarrollo Sostenible (ODS) de la ONU y desarrollamos marcos ESG y de RSC.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

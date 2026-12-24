@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Strategisch advies en praktische begeleiding voor besturen, investeerders en overheidsinstanties die nieuwe markten willen betreden, hun positie willen versterken en hun weg zoeken in complexe omgevingen.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Markttoetreding</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Kansen signaleren en markttoetreding wereldwijd ondersteunen met risicobeoordelingen, het vinden van partners en lokalisatiestrategieën.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Inkomende investeringen</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Investeerders introduceren op nieuwe markten en overheden en bedrijven helpen bij het aantrekken en veiligstellen van inkomende investeringen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Vertegenwoordiging</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Een vaste aanwezigheid in de markt namens bedrijven, die hun belangen behartigt bij partners, distributeurs en klanten.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strategische introducties</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Introducties bij belangrijke institutionele en zakelijke belanghebbenden om partnerschappen en samenwerking op te bouwen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Projectuitvoering</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Van concept tot oplevering door overleg met belanghebbenden, contacten met de overheid, introducties bij partners en financiers en coördinatie ter plaatse.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Artikelen schrijven</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analyse van nationale en regionale geostrategische ontwikkelingen, politieke omstandigheden, weerleggingen en alle handelsgerelateerde kwesties.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Beoordeling van vrijhandelsakkoorden</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Advies om onderhandelingen over vrijhandelsakkoorden te toetsen, de gevolgen van tarieven te beoordelen en nieuwe kansen voor markttoegang te vinden.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Deelname aan conferenties</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Belangrijke internationale conferenties bijwonen namens klanten om te netwerken, waar nodig te spreken en volledig verslag uit te brengen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Handelsmissies op hoog niveau</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Programma's voor ontmoetingen op hoog niveau met overheidsfunctionarissen, bedrijfsleiders en investeerders, met logistieke coördinatie.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Duurzame ontwikkeling</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Mede vormgeven aan de VN-agenda voor de duurzame ontwikkelingsdoelen (SDG) na 2030 en het ontwikkelen van kaders voor ESG en CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geopolitiek risico</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Landelijke en regionale briefings voor besturen en topbestuurders waarin risico's en nieuwe ontwikkelingen worden gesignaleerd.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Neem contact op</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Overheid, parlement en multilaterale organisaties</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Monitoring en analyse van nationale en regionale ontwikkelingen, ondersteund door media-analyse en het schrijven van artikelen.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Neem contact op</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Markttoetreding en investeringen</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Markttoetreding</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Neem contact op</a></div><p>Kansen signaleren en markttoetreding wereldwijd ondersteunen met risicobeoordelingen, het vinden van partners en lokalisatiestrategieën.</p></li>
+            <li><div class="lw-svc-head"><h4>Inkomende investeringen</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Neem contact op</a></div><p>Investeerders introduceren op nieuwe markten en overheden en bedrijven helpen bij het aantrekken en veiligstellen van inkomende investeringen.</p></li>
+            <li><div class="lw-svc-head"><h4>Beoordeling van vrijhandelsakkoorden</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Neem contact op</a></div><p>Advies om onderhandelingen over vrijhandelsakkoorden te toetsen, de gevolgen van tarieven te beoordelen en nieuwe kansen voor markttoegang te vinden.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Vertegenwoordiging en introducties</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Vertegenwoordiging</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Neem contact op</a></div><p>Een vaste aanwezigheid in de markt namens bedrijven, die hun belangen behartigt bij partners, distributeurs en klanten.</p></li>
+            <li><div class="lw-svc-head"><h4>Strategische introducties</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Neem contact op</a></div><p>Introducties bij belangrijke institutionele en zakelijke belanghebbenden om partnerschappen en samenwerking op te bouwen.</p></li>
+            <li><div class="lw-svc-head"><h4>Handelsmissies op hoog niveau</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Neem contact op</a></div><p>Programma's voor ontmoetingen op hoog niveau met overheidsfunctionarissen, bedrijfsleiders en investeerders, met logistieke coördinatie.</p></li>
+            <li><div class="lw-svc-head"><h4>Deelname aan conferenties</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Neem contact op</a></div><p>Belangrijke internationale conferenties bijwonen namens klanten om te netwerken, waar nodig te spreken en volledig verslag uit te brengen.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Beleid en geopolitiek</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geopolitiek risico</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Neem contact op</a></div><p>Landelijke en regionale briefings voor besturen en topbestuurders waarin risico's en nieuwe ontwikkelingen worden gesignaleerd.</p></li>
+            <li><div class="lw-svc-head"><h4>Overheid, parlement en multilaterale organisaties</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Neem contact op</a></div><p>Monitoring en analyse van nationale en regionale ontwikkelingen, ondersteund door media-analyse en het schrijven van artikelen.</p></li>
+            <li><div class="lw-svc-head"><h4>Artikelen schrijven</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Neem contact op</a></div><p>Analyse van nationale en regionale geostrategische ontwikkelingen, politieke omstandigheden, weerleggingen en alle handelsgerelateerde kwesties.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Projecten en duurzame ontwikkeling</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Projectuitvoering</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Neem contact op</a></div><p>Van concept tot oplevering door overleg met belanghebbenden, contacten met de overheid, introducties bij partners en financiers en coördinatie ter plaatse.</p></li>
+            <li><div class="lw-svc-head"><h4>Duurzame ontwikkeling</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Neem contact op</a></div><p>Mede vormgeven aan de VN-agenda voor de duurzame ontwikkelingsdoelen (SDG) na 2030 en het ontwikkelen van kaders voor ESG en CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

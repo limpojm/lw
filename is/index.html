@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Stefnumótandi ráðgjöf og hagnýt leiðsögn fyrir stjórnir, fjárfesta og opinberar stofnanir sem vilja komast inn á nýja markaði, styrkja stöðu sína og takast á við flókið umhverfi.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Markaðsinnkoma</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Við greinum tækifæri og styðjum markaðsinnkomu um allan heim með áhættumati, leit að samstarfsaðilum og staðfærslu.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Erlend fjárfesting</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Við kynnum fjárfesta fyrir nýjum mörkuðum og aðstoðum stjórnvöld og fyrirtæki við að laða að og tryggja erlenda fjárfestingu.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Fyrirsvar</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Föst viðvera á markaði fyrir hönd fyrirtækja, þar sem hagsmuna þeirra er gætt gagnvart samstarfsaðilum, dreifingaraðilum og viðskiptavinum.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Stefnumarkandi tengsl</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Við komum á tengslum við lykilaðila hjá stofnunum og fyrirtækjum til að byggja upp samstarf.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Framkvæmd verkefna</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Frá hugmynd til framkvæmdar með aðkomu hagsmunaaðila, samskiptum við stjórnvöld, kynningu á samstarfsaðilum og fjármögnun og samhæfingu á staðnum.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Greinaskrif</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Greining á geópólitískri þróun á lands- og svæðisvísu, pólitísku umhverfi, andsvörum og öllum málum sem tengjast viðskiptum.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Mat á fríverslunarsamningum</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ráðgjöf við að rýna fríverslunarviðræður, meta áhrif tolla og finna ný tækifæri til markaðsaðgangs.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Þátttaka í ráðstefnum</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Við sækjum mikilvægar alþjóðlegar ráðstefnur fyrir hönd viðskiptavina til að mynda tengsl, flytja erindi ef þörf krefur og veita ítarlega samantekt.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Viðskiptasendinefndir á háu stigi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Dagskrá sem greiðir fyrir fundum á háu stigi með embættismönnum, leiðtogum í viðskiptalífi og fjárfestum, með skipulagslegri samhæfingu.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Sjálfbær þróun</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Mótun áætlunar Sameinuðu þjóðanna um heimsmarkmið um sjálfbæra þróun (SDG) eftir 2030 og þróun ramma um ESG og CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geópólitísk áhætta</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Samantektir um lönd og svæði fyrir stjórnir og æðstu stjórnendur þar sem bent er á áhættu og nýja þróun.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Hafðu samband</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Stjórnvöld, þing og fjölþjóðastofnanir</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Vöktun og greining á þróun á lands- og svæðisvísu, studd af fjölmiðlagreiningu og greinaskrifum.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Hafðu samband</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Markaðsinnkoma og fjárfesting</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Markaðsinnkoma</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Hafðu samband</a></div><p>Við greinum tækifæri og styðjum markaðsinnkomu um allan heim með áhættumati, leit að samstarfsaðilum og staðfærslu.</p></li>
+            <li><div class="lw-svc-head"><h4>Erlend fjárfesting</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Hafðu samband</a></div><p>Við kynnum fjárfesta fyrir nýjum mörkuðum og aðstoðum stjórnvöld og fyrirtæki við að laða að og tryggja erlenda fjárfestingu.</p></li>
+            <li><div class="lw-svc-head"><h4>Mat á fríverslunarsamningum</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Hafðu samband</a></div><p>Ráðgjöf við að rýna fríverslunarviðræður, meta áhrif tolla og finna ný tækifæri til markaðsaðgangs.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Fyrirsvar og tengsl</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Fyrirsvar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Hafðu samband</a></div><p>Föst viðvera á markaði fyrir hönd fyrirtækja, þar sem hagsmuna þeirra er gætt gagnvart samstarfsaðilum, dreifingaraðilum og viðskiptavinum.</p></li>
+            <li><div class="lw-svc-head"><h4>Stefnumarkandi tengsl</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Hafðu samband</a></div><p>Við komum á tengslum við lykilaðila hjá stofnunum og fyrirtækjum til að byggja upp samstarf.</p></li>
+            <li><div class="lw-svc-head"><h4>Viðskiptasendinefndir á háu stigi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Hafðu samband</a></div><p>Dagskrá sem greiðir fyrir fundum á háu stigi með embættismönnum, leiðtogum í viðskiptalífi og fjárfestum, með skipulagslegri samhæfingu.</p></li>
+            <li><div class="lw-svc-head"><h4>Þátttaka í ráðstefnum</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Hafðu samband</a></div><p>Við sækjum mikilvægar alþjóðlegar ráðstefnur fyrir hönd viðskiptavina til að mynda tengsl, flytja erindi ef þörf krefur og veita ítarlega samantekt.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Stefnumótun og alþjóðastjórnmál</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geópólitísk áhætta</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Hafðu samband</a></div><p>Samantektir um lönd og svæði fyrir stjórnir og æðstu stjórnendur þar sem bent er á áhættu og nýja þróun.</p></li>
+            <li><div class="lw-svc-head"><h4>Stjórnvöld, þing og fjölþjóðastofnanir</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Hafðu samband</a></div><p>Vöktun og greining á þróun á lands- og svæðisvísu, studd af fjölmiðlagreiningu og greinaskrifum.</p></li>
+            <li><div class="lw-svc-head"><h4>Greinaskrif</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Hafðu samband</a></div><p>Greining á geópólitískri þróun á lands- og svæðisvísu, pólitísku umhverfi, andsvörum og öllum málum sem tengjast viðskiptum.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Verkefni og sjálfbær þróun</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Framkvæmd verkefna</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Hafðu samband</a></div><p>Frá hugmynd til framkvæmdar með aðkomu hagsmunaaðila, samskiptum við stjórnvöld, kynningu á samstarfsaðilum og fjármögnun og samhæfingu á staðnum.</p></li>
+            <li><div class="lw-svc-head"><h4>Sjálfbær þróun</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Hafðu samband</a></div><p>Mótun áætlunar Sameinuðu þjóðanna um heimsmarkmið um sjálfbæra þróun (SDG) eftir 2030 og þróun ramma um ESG og CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

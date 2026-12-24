@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Жаңа нарықтарға шығуды, өз позициясын нығайтуды және күрделі ортада жұмыс істеуді көздейтін директорлар кеңестеріне, инвесторларға және мемлекеттік органдарға стратегиялық кеңес пен практикалық қолдау.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Нарыққа шығу</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Мүмкіндіктерді анықтау және әлем бойынша нарыққа шығуды қолдау, тәуекелдерді бағалау, серіктестерді іздеу және локализация стратегиялары.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Инвестиция тарту</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Инвесторларды жаңа нарықтармен таныстыру және үкіметтер мен компанияларға инвестиция тартуға және бекітуге көмектесу.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Өкілдік</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Компаниялар атынан нарықта тұрақты болу, олардың мүдделерін серіктестер, дистрибьюторлар және клиенттер алдында білдіру.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Стратегиялық таныстырулар</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Серіктестік пен ынтымақтастық орнату үшін негізгі институционалдық және корпоративтік тараптармен байланыс орнатуға жәрдемдесу.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Жобаларды іске асыру</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Мүдделі тараптармен жұмыс, үкіметпен байланыс, серіктестер мен қаржыландыру көздерін таныстыру және жергілікті үйлестіру арқылы идеядан нәтижеге дейін.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Мақала жазу</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ұлттық және өңірлік геостратегиялық үдерістерді, саяси ахуалды талдау, жауап мақалалар және саудаға қатысты барлық мәселелер.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Еркін сауда келісімдерін талдау</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Еркін сауда келісімдері бойынша келіссөздерді талдау, тарифтік әсерді бағалау және нарыққа қолжетімділіктің жаңа мүмкіндіктерін анықтау бойынша кеңес.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Конференцияларға қатысу</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Клиенттер атынан маңызды халықаралық конференцияларға қатысу: байланыс орнату, қажет болса баяндама жасау және іс-шара туралы толық есеп беру.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Жоғары деңгейдегі іскерлік миссиялар</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Лауазымды тұлғалармен, бизнес көшбасшыларымен және инвесторлармен жоғары деңгейдегі кездесулер бағдарламалары, логистикалық үйлестірумен бірге.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Тұрақты даму</h3><p style="margin: 0; font-size: 15px; color: #4A5568">БҰҰ Тұрақты даму мақсаттарының (ТДМ) 2030 жылдан кейінгі күн тәртібін қалыптастыруға үлес қосу және ESG мен КӘЖ жүйелерін әзірлеу.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Геосаяси тәуекел</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Директорлар кеңестері мен жоғары басшылыққа арналған, тәуекелдер мен жаңа үрдістерді анықтайтын елдік және өңірлік брифингтер.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Байланысу</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Үкімет, парламент және көпжақты ұйымдар</h3><p style="margin: 0; font-size: 15px; color: #4A5568">БАҚ мониторингі мен мақала жазуға сүйене отырып, мемлекеттік және өңірлік үдерістерді бақылау және талдау.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Байланысу</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Нарыққа шығу және инвестиция</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Нарыққа шығу</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Байланысу</a></div><p>Мүмкіндіктерді анықтау және әлем бойынша нарыққа шығуды қолдау, тәуекелдерді бағалау, серіктестерді іздеу және локализация стратегиялары.</p></li>
+            <li><div class="lw-svc-head"><h4>Инвестиция тарту</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Байланысу</a></div><p>Инвесторларды жаңа нарықтармен таныстыру және үкіметтер мен компанияларға инвестиция тартуға және бекітуге көмектесу.</p></li>
+            <li><div class="lw-svc-head"><h4>Еркін сауда келісімдерін талдау</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Байланысу</a></div><p>Еркін сауда келісімдері бойынша келіссөздерді талдау, тарифтік әсерді бағалау және нарыққа қолжетімділіктің жаңа мүмкіндіктерін анықтау бойынша кеңес.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Өкілдік және таныстырулар</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Өкілдік</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Байланысу</a></div><p>Компаниялар атынан нарықта тұрақты болу, олардың мүдделерін серіктестер, дистрибьюторлар және клиенттер алдында білдіру.</p></li>
+            <li><div class="lw-svc-head"><h4>Стратегиялық таныстырулар</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Байланысу</a></div><p>Серіктестік пен ынтымақтастық орнату үшін негізгі институционалдық және корпоративтік тараптармен байланыс орнатуға жәрдемдесу.</p></li>
+            <li><div class="lw-svc-head"><h4>Жоғары деңгейдегі іскерлік миссиялар</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Байланысу</a></div><p>Лауазымды тұлғалармен, бизнес көшбасшыларымен және инвесторлармен жоғары деңгейдегі кездесулер бағдарламалары, логистикалық үйлестірумен бірге.</p></li>
+            <li><div class="lw-svc-head"><h4>Конференцияларға қатысу</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Байланысу</a></div><p>Клиенттер атынан маңызды халықаралық конференцияларға қатысу: байланыс орнату, қажет болса баяндама жасау және іс-шара туралы толық есеп беру.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Саясат және геосаясат</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Геосаяси тәуекел</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Байланысу</a></div><p>Директорлар кеңестері мен жоғары басшылыққа арналған, тәуекелдер мен жаңа үрдістерді анықтайтын елдік және өңірлік брифингтер.</p></li>
+            <li><div class="lw-svc-head"><h4>Үкімет, парламент және көпжақты ұйымдар</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Байланысу</a></div><p>БАҚ мониторингі мен мақала жазуға сүйене отырып, мемлекеттік және өңірлік үдерістерді бақылау және талдау.</p></li>
+            <li><div class="lw-svc-head"><h4>Мақала жазу</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Байланысу</a></div><p>Ұлттық және өңірлік геостратегиялық үдерістерді, саяси ахуалды талдау, жауап мақалалар және саудаға қатысты барлық мәселелер.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Жобалар және тұрақты даму</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Жобаларды іске асыру</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Байланысу</a></div><p>Мүдделі тараптармен жұмыс, үкіметпен байланыс, серіктестер мен қаржыландыру көздерін таныстыру және жергілікті үйлестіру арқылы идеядан нәтижеге дейін.</p></li>
+            <li><div class="lw-svc-head"><h4>Тұрақты даму</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Байланысу</a></div><p>БҰҰ Тұрақты даму мақсаттарының (ТДМ) 2030 жылдан кейінгі күн тәртібін қалыптастыруға үлес қосу және ESG мен КӘЖ жүйелерін әзірлеу.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

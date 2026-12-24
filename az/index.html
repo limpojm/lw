@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Yeni bazarlara daxil olmaq, mövqelərini gücləndirmək və mürəkkəb mühitlərdə istiqamət tapmaq istəyən idarə heyətləri, investorlar və dövlət qurumları üçün strateji məsləhət və praktiki yönləndirmə.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Bazara giriş</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Dünya üzrə imkanların müəyyən edilməsi və bazara girişin dəstəklənməsi, risklərin qiymətləndirilməsi, tərəfdaşların tapılması və yerliləşdirmə strategiyaları.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Xarici investisiyalar</h3><p style="margin: 0; font-size: 15px; color: #4A5568">İnvestorların yeni bazarlarla tanış edilməsi, hökumətlərə və şirkətlərə xarici investisiyaların cəlb və təmin edilməsində kömək.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Təmsilçilik</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Şirkətlərin adından bazarda daimi mövcudluq və onların maraqlarının tərəfdaşlar, distribyutorlar və müştərilər qarşısında təmsil olunması.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Strateji tanışlıqlar</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Tərəfdaşlıq və əməkdaşlıq qurmaq üçün əsas institusional və korporativ tərəflərlə əlaqələrin yaradılması.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Layihələrin icrası</h3><p style="margin: 0; font-size: 15px; color: #4A5568">İdeyadan icraya qədər: maraqlı tərəflərin cəlb edilməsi, hökumətlə əlaqə, tərəfdaşlar və maliyyələşdirənlərlə tanışlıq və yerində koordinasiya.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Məqalə yazılması</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Milli və regional geostrateji hadisələrin, siyasi mühitin, təkziblərin və ticarətlə bağlı bütün məsələlərin təhlili.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Azad ticarət sazişlərinin nəzərdən keçirilməsi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Azad ticarət danışıqlarının araşdırılması, tariflərin təsirinin qiymətləndirilməsi və bazara çıxış üçün yeni imkanların müəyyən edilməsi üzrə məsləhət.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Konfranslarda iştirak</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Müştərilərin adından mühüm beynəlxalq konfranslarda iştirak edərək əlaqələr qurmaq, lazım gəldikdə çıxış etmək və gedişat haqqında tam məlumat vermək.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Yüksək səviyyəli ticarət missiyaları</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Rəsmi şəxslər, biznes liderləri və investorlarla yüksək səviyyəli görüşləri təşkil edən proqramlar, logistik koordinasiya ilə.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Davamlı inkişaf</h3><p style="margin: 0; font-size: 15px; color: #4A5568">BMT-nin Davamlı İnkişaf Məqsədləri (SDG) üzrə 2030-cu ildən sonrakı gündəliyin formalaşdırılması, ESG və CSR çərçivələrinin hazırlanması.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Geosiyasi risk</h3><p style="margin: 0; font-size: 15px; color: #4A5568">İdarə heyətləri və yuxarı rəhbərlik üçün riskləri və yeni hadisələri müəyyən edən ölkə və region icmalları.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Əlaqə saxlayın</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Hökumətlər, parlamentlər və çoxtərəfli təşkilatlar</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Media təhlili və məqalələrlə dəstəklənən dövlət və regional hadisələrin monitorinqi və təhlili.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Əlaqə saxlayın</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Bazara giriş və investisiya</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Bazara giriş</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Əlaqə saxlayın</a></div><p>Dünya üzrə imkanların müəyyən edilməsi və bazara girişin dəstəklənməsi, risklərin qiymətləndirilməsi, tərəfdaşların tapılması və yerliləşdirmə strategiyaları.</p></li>
+            <li><div class="lw-svc-head"><h4>Xarici investisiyalar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Əlaqə saxlayın</a></div><p>İnvestorların yeni bazarlarla tanış edilməsi, hökumətlərə və şirkətlərə xarici investisiyaların cəlb və təmin edilməsində kömək.</p></li>
+            <li><div class="lw-svc-head"><h4>Azad ticarət sazişlərinin nəzərdən keçirilməsi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Əlaqə saxlayın</a></div><p>Azad ticarət danışıqlarının araşdırılması, tariflərin təsirinin qiymətləndirilməsi və bazara çıxış üçün yeni imkanların müəyyən edilməsi üzrə məsləhət.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Təmsilçilik və tanışlıqlar</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Təmsilçilik</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Əlaqə saxlayın</a></div><p>Şirkətlərin adından bazarda daimi mövcudluq və onların maraqlarının tərəfdaşlar, distribyutorlar və müştərilər qarşısında təmsil olunması.</p></li>
+            <li><div class="lw-svc-head"><h4>Strateji tanışlıqlar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Əlaqə saxlayın</a></div><p>Tərəfdaşlıq və əməkdaşlıq qurmaq üçün əsas institusional və korporativ tərəflərlə əlaqələrin yaradılması.</p></li>
+            <li><div class="lw-svc-head"><h4>Yüksək səviyyəli ticarət missiyaları</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Əlaqə saxlayın</a></div><p>Rəsmi şəxslər, biznes liderləri və investorlarla yüksək səviyyəli görüşləri təşkil edən proqramlar, logistik koordinasiya ilə.</p></li>
+            <li><div class="lw-svc-head"><h4>Konfranslarda iştirak</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Əlaqə saxlayın</a></div><p>Müştərilərin adından mühüm beynəlxalq konfranslarda iştirak edərək əlaqələr qurmaq, lazım gəldikdə çıxış etmək və gedişat haqqında tam məlumat vermək.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Siyasət və geosiyasət</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Geosiyasi risk</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Əlaqə saxlayın</a></div><p>İdarə heyətləri və yuxarı rəhbərlik üçün riskləri və yeni hadisələri müəyyən edən ölkə və region icmalları.</p></li>
+            <li><div class="lw-svc-head"><h4>Hökumətlər, parlamentlər və çoxtərəfli təşkilatlar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Əlaqə saxlayın</a></div><p>Media təhlili və məqalələrlə dəstəklənən dövlət və regional hadisələrin monitorinqi və təhlili.</p></li>
+            <li><div class="lw-svc-head"><h4>Məqalə yazılması</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Əlaqə saxlayın</a></div><p>Milli və regional geostrateji hadisələrin, siyasi mühitin, təkziblərin və ticarətlə bağlı bütün məsələlərin təhlili.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Layihələr və davamlı inkişaf</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Layihələrin icrası</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Əlaqə saxlayın</a></div><p>İdeyadan icraya qədər: maraqlı tərəflərin cəlb edilməsi, hökumətlə əlaqə, tərəfdaşlar və maliyyələşdirənlərlə tanışlıq və yerində koordinasiya.</p></li>
+            <li><div class="lw-svc-head"><h4>Davamlı inkişaf</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Əlaqə saxlayın</a></div><p>BMT-nin Davamlı İnkişaf Məqsədləri (SDG) üzrə 2030-cu ildən sonrakı gündəliyin formalaşdırılması, ESG və CSR çərçivələrinin hazırlanması.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -160,19 +174,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">نئی منڈیوں میں داخل ہونے، اپنی حیثیت مضبوط کرنے اور پیچیدہ ماحول میں راستہ بنانے کے خواہش مند بورڈز، سرمایہ کاروں اور سرکاری اداروں کے لیے تزویراتی مشورہ اور عملی رہنمائی۔</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">منڈی میں داخلہ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">دنیا بھر میں مواقع کی نشاندہی اور منڈی میں داخلے کی معاونت، خطرات کا جائزہ، شراکت داروں کی تلاش اور مقامی حالات سے مطابقت کی حکمت عملی۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">بیرونی سرمایہ کاری</h3><p style="margin: 0; font-size: 15px; color: #4A5568">سرمایہ کاروں کو نئی منڈیوں سے متعارف کرانا اور حکومتوں اور کمپنیوں کو بیرونی سرمایہ کاری راغب کرنے اور یقینی بنانے میں مدد دینا۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">نمائندگی</h3><p style="margin: 0; font-size: 15px; color: #4A5568">کمپنیوں کی جانب سے منڈی میں مستقل موجودگی، شراکت داروں، تقسیم کاروں اور گاہکوں کے سامنے ان کے مفادات کی نمائندگی۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">تزویراتی تعارف</h3><p style="margin: 0; font-size: 15px; color: #4A5568">شراکت داری اور تعاون قائم کرنے کے لیے اہم ادارہ جاتی اور کاروباری فریقوں سے تعارف کرانا۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">منصوبوں پر عمل درآمد</h3><p style="margin: 0; font-size: 15px; color: #4A5568">تصور سے تکمیل تک: متعلقہ فریقوں کی شمولیت، حکومت سے رابطہ، شراکت داروں اور سرمایہ فراہم کرنے والوں سے تعارف اور موقع پر رابطہ کاری۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">مضمون نویسی</h3><p style="margin: 0; font-size: 15px; color: #4A5568">قومی اور علاقائی جغرافیائی تزویراتی پیش رفت، سیاسی ماحول، جوابی تحریروں اور تجارت سے متعلق تمام معاملات کا تجزیہ۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">آزاد تجارتی معاہدوں کا جائزہ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">آزاد تجارتی مذاکرات کی جانچ، محصولات کے اثرات کے جائزے اور منڈی تک رسائی کے نئے مواقع کی نشاندہی کے لیے مشاورت۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">کانفرنسوں میں شرکت</h3><p style="margin: 0; font-size: 15px; color: #4A5568">گاہکوں کی جانب سے اہم بین الاقوامی کانفرنسوں میں شرکت تاکہ روابط قائم کیے جائیں، ضرورت پر خطاب کیا جائے اور کارروائی کی مکمل تفصیل دی جائے۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">اعلیٰ سطحی تجارتی مشن</h3><p style="margin: 0; font-size: 15px; color: #4A5568">حکام، کاروباری رہنماؤں اور سرمایہ کاروں کے ساتھ اعلیٰ سطحی ملاقاتوں کے پروگرام، انتظامی رابطہ کاری کے ساتھ۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">پائیدار ترقی</h3><p style="margin: 0; font-size: 15px; color: #4A5568">اقوام متحدہ کے پائیدار ترقی کے اہداف (SDG) کے 2030 کے بعد کے ایجنڈے کی تشکیل اور ESG اور CSR کے فریم ورک کی تیاری۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">جغرافیائی سیاسی خطرہ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">بورڈز اور اعلیٰ ترین عہدیداروں کے لیے ملکی اور علاقائی بریفنگ، جن میں خطرات اور نئی پیش رفت کی نشاندہی کی جاتی ہے۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">رابطہ کریں</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">حکومتیں، پارلیمان اور کثیر الجہتی ادارے</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ذرائع ابلاغ کے تجزیے اور مضامین کی مدد سے ریاستی اور علاقائی پیش رفت کی نگرانی اور تجزیہ۔</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">رابطہ کریں</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>منڈی میں داخلہ اور سرمایہ کاری</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>منڈی میں داخلہ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">رابطہ کریں</a></div><p>دنیا بھر میں مواقع کی نشاندہی اور منڈی میں داخلے کی معاونت، خطرات کا جائزہ، شراکت داروں کی تلاش اور مقامی حالات سے مطابقت کی حکمت عملی۔</p></li>
+            <li><div class="lw-svc-head"><h4>بیرونی سرمایہ کاری</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">رابطہ کریں</a></div><p>سرمایہ کاروں کو نئی منڈیوں سے متعارف کرانا اور حکومتوں اور کمپنیوں کو بیرونی سرمایہ کاری راغب کرنے اور یقینی بنانے میں مدد دینا۔</p></li>
+            <li><div class="lw-svc-head"><h4>آزاد تجارتی معاہدوں کا جائزہ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">رابطہ کریں</a></div><p>آزاد تجارتی مذاکرات کی جانچ، محصولات کے اثرات کے جائزے اور منڈی تک رسائی کے نئے مواقع کی نشاندہی کے لیے مشاورت۔</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>نمائندگی اور تعارف</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>نمائندگی</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">رابطہ کریں</a></div><p>کمپنیوں کی جانب سے منڈی میں مستقل موجودگی، شراکت داروں، تقسیم کاروں اور گاہکوں کے سامنے ان کے مفادات کی نمائندگی۔</p></li>
+            <li><div class="lw-svc-head"><h4>تزویراتی تعارف</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">رابطہ کریں</a></div><p>شراکت داری اور تعاون قائم کرنے کے لیے اہم ادارہ جاتی اور کاروباری فریقوں سے تعارف کرانا۔</p></li>
+            <li><div class="lw-svc-head"><h4>اعلیٰ سطحی تجارتی مشن</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">رابطہ کریں</a></div><p>حکام، کاروباری رہنماؤں اور سرمایہ کاروں کے ساتھ اعلیٰ سطحی ملاقاتوں کے پروگرام، انتظامی رابطہ کاری کے ساتھ۔</p></li>
+            <li><div class="lw-svc-head"><h4>کانفرنسوں میں شرکت</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">رابطہ کریں</a></div><p>گاہکوں کی جانب سے اہم بین الاقوامی کانفرنسوں میں شرکت تاکہ روابط قائم کیے جائیں، ضرورت پر خطاب کیا جائے اور کارروائی کی مکمل تفصیل دی جائے۔</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>پالیسی اور جغرافیائی سیاست</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>جغرافیائی سیاسی خطرہ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">رابطہ کریں</a></div><p>بورڈز اور اعلیٰ ترین عہدیداروں کے لیے ملکی اور علاقائی بریفنگ، جن میں خطرات اور نئی پیش رفت کی نشاندہی کی جاتی ہے۔</p></li>
+            <li><div class="lw-svc-head"><h4>حکومتیں، پارلیمان اور کثیر الجہتی ادارے</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">رابطہ کریں</a></div><p>ذرائع ابلاغ کے تجزیے اور مضامین کی مدد سے ریاستی اور علاقائی پیش رفت کی نگرانی اور تجزیہ۔</p></li>
+            <li><div class="lw-svc-head"><h4>مضمون نویسی</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">رابطہ کریں</a></div><p>قومی اور علاقائی جغرافیائی تزویراتی پیش رفت، سیاسی ماحول، جوابی تحریروں اور تجارت سے متعلق تمام معاملات کا تجزیہ۔</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>منصوبے اور پائیدار ترقی</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>منصوبوں پر عمل درآمد</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">رابطہ کریں</a></div><p>تصور سے تکمیل تک: متعلقہ فریقوں کی شمولیت، حکومت سے رابطہ، شراکت داروں اور سرمایہ فراہم کرنے والوں سے تعارف اور موقع پر رابطہ کاری۔</p></li>
+            <li><div class="lw-svc-head"><h4>پائیدار ترقی</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">رابطہ کریں</a></div><p>اقوام متحدہ کے پائیدار ترقی کے اہداف (SDG) کے 2030 کے بعد کے ایجنڈے کی تشکیل اور ESG اور CSR کے فریم ورک کی تیاری۔</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

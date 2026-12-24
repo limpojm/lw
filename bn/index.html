@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -160,19 +174,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">নতুন বাজারে প্রবেশ, অবস্থান শক্তিশালী করা এবং জটিল পরিবেশে পথ চলতে আগ্রহী পরিচালনা পর্ষদ, বিনিয়োগকারী ও সরকারি সংস্থার জন্য কৌশলগত পরামর্শ ও ব্যবহারিক দিকনির্দেশনা।</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">বাজারে প্রবেশ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">বিশ্বব্যাপী সুযোগ চিহ্নিত করা ও বাজারে প্রবেশে সহায়তা, ঝুঁকি মূল্যায়ন, অংশীদার খোঁজা এবং স্থানীয়করণ কৌশল।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">বিদেশি বিনিয়োগ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">বিনিয়োগকারীদের নতুন বাজারের সঙ্গে পরিচয় করানো এবং বিদেশি বিনিয়োগ আকর্ষণ ও নিশ্চিত করতে সরকার ও প্রতিষ্ঠানকে সহায়তা।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">প্রতিনিধিত্ব</h3><p style="margin: 0; font-size: 15px; color: #4A5568">প্রতিষ্ঠানের পক্ষে বাজারে স্থায়ী উপস্থিতি এবং অংশীদার, পরিবেশক ও গ্রাহকদের কাছে তাদের স্বার্থের প্রতিনিধিত্ব।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">কৌশলগত পরিচয়</h3><p style="margin: 0; font-size: 15px; color: #4A5568">অংশীদারত্ব ও সহযোগিতা গড়ে তুলতে প্রধান প্রাতিষ্ঠানিক ও করপোরেট অংশীজনদের সঙ্গে পরিচয় করানো।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">প্রকল্প বাস্তবায়ন</h3><p style="margin: 0; font-size: 15px; color: #4A5568">ধারণা থেকে বাস্তবায়ন পর্যন্ত: অংশীজনদের সম্পৃক্ততা, সরকারের সঙ্গে যোগাযোগ, অংশীদার ও অর্থায়নকারীর সঙ্গে পরিচয় এবং মাঠপর্যায়ে সমন্বয়।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">নিবন্ধ লেখা</h3><p style="margin: 0; font-size: 15px; color: #4A5568">জাতীয় ও আঞ্চলিক ভূকৌশলগত ঘটনাপ্রবাহ, রাজনৈতিক পরিবেশ, পাল্টা জবাব এবং বাণিজ্যসংক্রান্ত সব বিষয়ের বিশ্লেষণ।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">মুক্ত বাণিজ্য চুক্তি পর্যালোচনা</h3><p style="margin: 0; font-size: 15px; color: #4A5568">মুক্ত বাণিজ্য চুক্তির আলোচনা খতিয়ে দেখা, শুল্কের প্রভাব মূল্যায়ন এবং বাজারে প্রবেশাধিকারের নতুন সুযোগ চিহ্নিত করার পরামর্শ।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">সম্মেলনে অংশগ্রহণ</h3><p style="margin: 0; font-size: 15px; color: #4A5568">গ্রাহকদের পক্ষে গুরুত্বপূর্ণ আন্তর্জাতিক সম্মেলনে যোগ দিয়ে যোগাযোগ গড়ে তোলা, প্রয়োজনে বক্তব্য রাখা এবং কার্যক্রমের পূর্ণাঙ্গ বিবরণ দেওয়া।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">উচ্চপর্যায়ের বাণিজ্য মিশন</h3><p style="margin: 0; font-size: 15px; color: #4A5568">কর্মকর্তা, ব্যবসায়িক নেতা ও বিনিয়োগকারীদের সঙ্গে উচ্চপর্যায়ের বৈঠকের কর্মসূচি, লজিস্টিক সমন্বয়সহ।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">টেকসই উন্নয়ন</h3><p style="margin: 0; font-size: 15px; color: #4A5568">2030 সালের পরবর্তী জাতিসংঘের টেকসই উন্নয়ন লক্ষ্যমাত্রার (SDG) কর্মসূচি রূপায়ণ এবং ESG ও CSR কাঠামো তৈরি।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">ভূরাজনৈতিক ঝুঁকি</h3><p style="margin: 0; font-size: 15px; color: #4A5568">পরিচালনা পর্ষদ ও শীর্ষ নির্বাহীদের জন্য দেশ ও অঞ্চলভিত্তিক ব্রিফিং, যেখানে ঝুঁকি ও নতুন ঘটনাপ্রবাহ চিহ্নিত করা হয়।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">যোগাযোগ করুন</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">সরকার, সংসদ ও বহুপক্ষীয় সংস্থা</h3><p style="margin: 0; font-size: 15px; color: #4A5568">গণমাধ্যম বিশ্লেষণ ও নিবন্ধের সহায়তায় রাষ্ট্রীয় ও আঞ্চলিক ঘটনাপ্রবাহের পর্যবেক্ষণ ও বিশ্লেষণ।</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">যোগাযোগ করুন</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>বাজারে প্রবেশ ও বিনিয়োগ</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>বাজারে প্রবেশ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">যোগাযোগ করুন</a></div><p>বিশ্বব্যাপী সুযোগ চিহ্নিত করা ও বাজারে প্রবেশে সহায়তা, ঝুঁকি মূল্যায়ন, অংশীদার খোঁজা এবং স্থানীয়করণ কৌশল।</p></li>
+            <li><div class="lw-svc-head"><h4>বিদেশি বিনিয়োগ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">যোগাযোগ করুন</a></div><p>বিনিয়োগকারীদের নতুন বাজারের সঙ্গে পরিচয় করানো এবং বিদেশি বিনিয়োগ আকর্ষণ ও নিশ্চিত করতে সরকার ও প্রতিষ্ঠানকে সহায়তা।</p></li>
+            <li><div class="lw-svc-head"><h4>মুক্ত বাণিজ্য চুক্তি পর্যালোচনা</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">যোগাযোগ করুন</a></div><p>মুক্ত বাণিজ্য চুক্তির আলোচনা খতিয়ে দেখা, শুল্কের প্রভাব মূল্যায়ন এবং বাজারে প্রবেশাধিকারের নতুন সুযোগ চিহ্নিত করার পরামর্শ।</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>প্রতিনিধিত্ব ও পরিচয়</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>প্রতিনিধিত্ব</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">যোগাযোগ করুন</a></div><p>প্রতিষ্ঠানের পক্ষে বাজারে স্থায়ী উপস্থিতি এবং অংশীদার, পরিবেশক ও গ্রাহকদের কাছে তাদের স্বার্থের প্রতিনিধিত্ব।</p></li>
+            <li><div class="lw-svc-head"><h4>কৌশলগত পরিচয়</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">যোগাযোগ করুন</a></div><p>অংশীদারত্ব ও সহযোগিতা গড়ে তুলতে প্রধান প্রাতিষ্ঠানিক ও করপোরেট অংশীজনদের সঙ্গে পরিচয় করানো।</p></li>
+            <li><div class="lw-svc-head"><h4>উচ্চপর্যায়ের বাণিজ্য মিশন</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">যোগাযোগ করুন</a></div><p>কর্মকর্তা, ব্যবসায়িক নেতা ও বিনিয়োগকারীদের সঙ্গে উচ্চপর্যায়ের বৈঠকের কর্মসূচি, লজিস্টিক সমন্বয়সহ।</p></li>
+            <li><div class="lw-svc-head"><h4>সম্মেলনে অংশগ্রহণ</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">যোগাযোগ করুন</a></div><p>গ্রাহকদের পক্ষে গুরুত্বপূর্ণ আন্তর্জাতিক সম্মেলনে যোগ দিয়ে যোগাযোগ গড়ে তোলা, প্রয়োজনে বক্তব্য রাখা এবং কার্যক্রমের পূর্ণাঙ্গ বিবরণ দেওয়া।</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>নীতি ও ভূরাজনীতি</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>ভূরাজনৈতিক ঝুঁকি</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">যোগাযোগ করুন</a></div><p>পরিচালনা পর্ষদ ও শীর্ষ নির্বাহীদের জন্য দেশ ও অঞ্চলভিত্তিক ব্রিফিং, যেখানে ঝুঁকি ও নতুন ঘটনাপ্রবাহ চিহ্নিত করা হয়।</p></li>
+            <li><div class="lw-svc-head"><h4>সরকার, সংসদ ও বহুপক্ষীয় সংস্থা</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">যোগাযোগ করুন</a></div><p>গণমাধ্যম বিশ্লেষণ ও নিবন্ধের সহায়তায় রাষ্ট্রীয় ও আঞ্চলিক ঘটনাপ্রবাহের পর্যবেক্ষণ ও বিশ্লেষণ।</p></li>
+            <li><div class="lw-svc-head"><h4>নিবন্ধ লেখা</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">যোগাযোগ করুন</a></div><p>জাতীয় ও আঞ্চলিক ভূকৌশলগত ঘটনাপ্রবাহ, রাজনৈতিক পরিবেশ, পাল্টা জবাব এবং বাণিজ্যসংক্রান্ত সব বিষয়ের বিশ্লেষণ।</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>প্রকল্প ও টেকসই উন্নয়ন</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>প্রকল্প বাস্তবায়ন</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">যোগাযোগ করুন</a></div><p>ধারণা থেকে বাস্তবায়ন পর্যন্ত: অংশীজনদের সম্পৃক্ততা, সরকারের সঙ্গে যোগাযোগ, অংশীদার ও অর্থায়নকারীর সঙ্গে পরিচয় এবং মাঠপর্যায়ে সমন্বয়।</p></li>
+            <li><div class="lw-svc-head"><h4>টেকসই উন্নয়ন</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">যোগাযোগ করুন</a></div><p>2030 সালের পরবর্তী জাতিসংঘের টেকসই উন্নয়ন লক্ষ্যমাত্রার (SDG) কর্মসূচি রূপায়ণ এবং ESG ও CSR কাঠামো তৈরি।</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

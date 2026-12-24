@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Saran strategis dan panduan praktis bagi dewan direksi, investor, dan lembaga pemerintah yang ingin memasuki pasar baru, memperkuat posisi, dan menghadapi lingkungan yang kompleks.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Masuk Pasar</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Mengidentifikasi peluang dan mendukung masuk pasar di seluruh dunia, penilaian risiko, identifikasi mitra, dan strategi lokalisasi.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Investasi Masuk</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Memperkenalkan investor ke pasar baru dan membantu pemerintah serta perusahaan menarik dan mengamankan investasi.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Perwakilan</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Hadir secara khusus di pasar atas nama perusahaan, mewakili kepentingan mereka di hadapan mitra, distributor, dan klien.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Perkenalan Strategis</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Memfasilitasi perkenalan dengan pemangku kepentingan institusional dan korporat utama untuk membangun kemitraan dan kerja sama.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Pelaksanaan Proyek</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Dari konsep hingga terwujud melalui keterlibatan pemangku kepentingan, penghubung dengan pemerintah, perkenalan mitra dan pembiayaan, serta koordinasi di lapangan.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Penulisan Artikel</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Analisis perkembangan geostrategis nasional dan regional, lingkungan politik, tanggapan, serta semua hal terkait perdagangan.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Tinjauan Perjanjian Perdagangan Bebas</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Konsultasi untuk mencermati perundingan perjanjian perdagangan bebas, menilai dampak tarif, dan mengidentifikasi peluang akses pasar baru.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Kehadiran di Konferensi</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Menghadiri konferensi internasional penting atas nama klien untuk membangun jejaring, berbicara bila diperlukan, dan menyampaikan laporan lengkap tentang jalannya acara.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Misi Dagang Eksekutif</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Program pertemuan tingkat tinggi dengan pejabat, pemimpin bisnis, dan investor, disertai koordinasi logistik.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Pembangunan Berkelanjutan</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Membentuk agenda pasca 2030 Tujuan Pembangunan Berkelanjutan (SDG) PBB serta mengembangkan kerangka ESG dan CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Risiko Geopolitik</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Pengarahan negara dan kawasan bagi dewan direksi dan eksekutif puncak, mengidentifikasi risiko dan perkembangan yang muncul.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Hubungi</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Pemerintah, Parlemen, dan Lembaga Multilateral</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Pemantauan dan analisis perkembangan negara dan kawasan, didukung intelijen media dan penulisan artikel.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Hubungi</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Masuk Pasar dan Investasi</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Masuk Pasar</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Hubungi</a></div><p>Mengidentifikasi peluang dan mendukung masuk pasar di seluruh dunia, penilaian risiko, identifikasi mitra, dan strategi lokalisasi.</p></li>
+            <li><div class="lw-svc-head"><h4>Investasi Masuk</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Hubungi</a></div><p>Memperkenalkan investor ke pasar baru dan membantu pemerintah serta perusahaan menarik dan mengamankan investasi.</p></li>
+            <li><div class="lw-svc-head"><h4>Tinjauan Perjanjian Perdagangan Bebas</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Hubungi</a></div><p>Konsultasi untuk mencermati perundingan perjanjian perdagangan bebas, menilai dampak tarif, dan mengidentifikasi peluang akses pasar baru.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Perwakilan dan Perkenalan</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Perwakilan</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Hubungi</a></div><p>Hadir secara khusus di pasar atas nama perusahaan, mewakili kepentingan mereka di hadapan mitra, distributor, dan klien.</p></li>
+            <li><div class="lw-svc-head"><h4>Perkenalan Strategis</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Hubungi</a></div><p>Memfasilitasi perkenalan dengan pemangku kepentingan institusional dan korporat utama untuk membangun kemitraan dan kerja sama.</p></li>
+            <li><div class="lw-svc-head"><h4>Misi Dagang Eksekutif</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Hubungi</a></div><p>Program pertemuan tingkat tinggi dengan pejabat, pemimpin bisnis, dan investor, disertai koordinasi logistik.</p></li>
+            <li><div class="lw-svc-head"><h4>Kehadiran di Konferensi</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Hubungi</a></div><p>Menghadiri konferensi internasional penting atas nama klien untuk membangun jejaring, berbicara bila diperlukan, dan menyampaikan laporan lengkap tentang jalannya acara.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Kebijakan dan Geopolitik</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Risiko Geopolitik</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Hubungi</a></div><p>Pengarahan negara dan kawasan bagi dewan direksi dan eksekutif puncak, mengidentifikasi risiko dan perkembangan yang muncul.</p></li>
+            <li><div class="lw-svc-head"><h4>Pemerintah, Parlemen, dan Lembaga Multilateral</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Hubungi</a></div><p>Pemantauan dan analisis perkembangan negara dan kawasan, didukung intelijen media dan penulisan artikel.</p></li>
+            <li><div class="lw-svc-head"><h4>Penulisan Artikel</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Hubungi</a></div><p>Analisis perkembangan geostrategis nasional dan regional, lingkungan politik, tanggapan, serta semua hal terkait perdagangan.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Proyek dan Pembangunan Berkelanjutan</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Pelaksanaan Proyek</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Hubungi</a></div><p>Dari konsep hingga terwujud melalui keterlibatan pemangku kepentingan, penghubung dengan pemerintah, perkenalan mitra dan pembiayaan, serta koordinasi di lapangan.</p></li>
+            <li><div class="lw-svc-head"><h4>Pembangunan Berkelanjutan</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Hubungi</a></div><p>Membentuk agenda pasca 2030 Tujuan Pembangunan Berkelanjutan (SDG) PBB serta mengembangkan kerangka ESG dan CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>

@@ -28,6 +28,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
 .lw-connect{margin-top:auto;align-self:flex-start;background:#F3ECDD;border:1px solid #DCCBA4;color:#0E1A2B;text-decoration:none;font-size:14px;font-weight:600;padding:9px 18px;border-radius:2px;transition:background .15s ease}
 .lw-connect:hover,.lw-connect:focus-visible{background:#DCCBA4}
 </style>
+<style>
+.lw-svc-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.lw-svc-group{background:#FFFFFF;border:1px solid #E4DFD4;border-top:4px solid #DCCBA4;padding:32px 36px 14px}
+.lw-svc-group h3{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:30px;line-height:1.15;color:#0E1A2B}
+.lw-svc-group ul{list-style:none;margin:0;padding:0}
+.lw-svc-group li{padding:18px 0;border-top:1px solid #E4DFD4}
+.lw-svc-group li:first-child{border-top:0}
+.lw-svc-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.lw-svc-group h4{margin:0;font-size:16px;font-weight:600;color:#0E1A2B}
+.lw-svc-group p{margin:4px 0 0;font-size:15px;color:#4A5568}
+.lw-svc-link{flex:none;font-size:14px;font-weight:600;color:#7A5C2E;text-decoration:underline;text-decoration-color:#DCCBA4;text-underline-offset:4px;padding:4px 0}
+.lw-svc-link:hover,.lw-svc-link:focus-visible{color:#0E1A2B}
+@media (max-width:820px){.lw-svc-groups{grid-template-columns:1fr;gap:20px}.lw-svc-group{padding:26px 22px 8px}.lw-svc-group h3{font-size:27px}}
+</style>
 <!-- i18n:head -->
 <link rel="alternate" hreflang="en" href="https://www.lordwaverley.com/">
 <link rel="alternate" hreflang="fr" href="https://www.lordwaverley.com/fr/">
@@ -159,19 +173,39 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #DCCB
         </div>
         <p style="flex: 1 1 360px; min-width: 0; margin: 0; font-size: 17px; color: #4A5568">Στρατηγικές συμβουλές και πρακτική καθοδήγηση για διοικητικά συμβούλια, επενδυτές και κρατικούς φορείς που επιδιώκουν να εισέλθουν σε νέες αγορές, να ενισχύσουν τη θέση τους και να κινηθούν σε σύνθετα περιβάλλοντα.</p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #E4DFD4; border: 1px solid #E4DFD4">
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Είσοδος στην αγορά</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Εντοπισμός ευκαιριών και υποστήριξη της εισόδου σε αγορές παγκοσμίως, αξιολογήσεις κινδύνου, εύρεση συνεργατών και στρατηγικές τοπικής προσαρμογής.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Ξένες επενδύσεις</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Γνωριμία επενδυτών με νέες αγορές και βοήθεια σε κυβερνήσεις και επιχειρήσεις για την προσέλκυση και εξασφάλιση ξένων επενδύσεων.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Εκπροσώπηση</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Μόνιμη παρουσία στην αγορά για λογαριασμό επιχειρήσεων, με εκπροσώπηση των συμφερόντων τους σε συνεργάτες, διανομείς και πελάτες.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Στρατηγικές επαφές</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Διευκόλυνση επαφών με βασικούς θεσμικούς και εταιρικούς φορείς για την οικοδόμηση συνεργασιών.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Υλοποίηση έργων</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Από την ιδέα στην υλοποίηση: συμμετοχή των ενδιαφερόμενων μερών, επαφή με την κυβέρνηση, γνωριμία με συνεργάτες και χρηματοδότες και επιτόπιος συντονισμός.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Συγγραφή άρθρων</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ανάλυση εθνικών και περιφερειακών γεωστρατηγικών εξελίξεων, πολιτικών περιβαλλόντων, αντικρούσεων και όλων των θεμάτων που αφορούν το εμπόριο.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Αξιολόγηση συμφωνιών ελεύθερων συναλλαγών</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Συμβουλές για την εξέταση διαπραγματεύσεων ελεύθερων συναλλαγών, την αξιολόγηση των επιπτώσεων των δασμών και τον εντοπισμό νέων ευκαιριών πρόσβασης στην αγορά.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Συμμετοχή σε συνέδρια</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Συμμετοχή σε σημαντικά διεθνή συνέδρια για λογαριασμό πελατών με σκοπό τη δικτύωση, την ομιλία όπου απαιτείται και την πλήρη ενημέρωση για τις εργασίες.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Εμπορικές αποστολές υψηλού επιπέδου</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Προγράμματα που διευκολύνουν συναντήσεις υψηλού επιπέδου με αξιωματούχους, επιχειρηματικούς ηγέτες και επενδυτές, με υλικοτεχνικό συντονισμό.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Βιώσιμη ανάπτυξη</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Διαμόρφωση της ατζέντας των Στόχων Βιώσιμης Ανάπτυξης (SDG) του ΟΗΕ μετά το 2030 και ανάπτυξη πλαισίων ESG και CSR.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Γεωπολιτικός κίνδυνος</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Ενημερώσεις για χώρες και περιοχές προς διοικητικά συμβούλια και ανώτατα στελέχη, με εντοπισμό κινδύνων και νέων εξελίξεων.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk" class="lw-connect">Επικοινωνήστε</a></div>
-        <div style="background: #FFFFFF; border-top: 4px solid #DCCBA4; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-size: 18px; font-weight: 600; color: #0E1A2B">Κυβερνήσεις, κοινοβούλια και πολυμερείς οργανισμοί</h3><p style="margin: 0; font-size: 15px; color: #4A5568">Παρακολούθηση και ανάλυση κρατικών και περιφερειακών εξελίξεων, με την υποστήριξη ανάλυσης των μέσων ενημέρωσης και συγγραφής άρθρων.</p><a href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral" class="lw-connect">Επικοινωνήστε</a></div>
+      <div class="lw-svc-groups">
+        <div class="lw-svc-group">
+          <h3>Είσοδος στην αγορά και επενδύσεις</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Είσοδος στην αγορά</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Market%20Entry">Επικοινωνήστε</a></div><p>Εντοπισμός ευκαιριών και υποστήριξη της εισόδου σε αγορές παγκοσμίως, αξιολογήσεις κινδύνου, εύρεση συνεργατών και στρατηγικές τοπικής προσαρμογής.</p></li>
+            <li><div class="lw-svc-head"><h4>Ξένες επενδύσεις</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Inward%20Investment">Επικοινωνήστε</a></div><p>Γνωριμία επενδυτών με νέες αγορές και βοήθεια σε κυβερνήσεις και επιχειρήσεις για την προσέλκυση και εξασφάλιση ξένων επενδύσεων.</p></li>
+            <li><div class="lw-svc-head"><h4>Αξιολόγηση συμφωνιών ελεύθερων συναλλαγών</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Free%20Trade%20Agreement%20Review">Επικοινωνήστε</a></div><p>Συμβουλές για την εξέταση διαπραγματεύσεων ελεύθερων συναλλαγών, την αξιολόγηση των επιπτώσεων των δασμών και τον εντοπισμό νέων ευκαιριών πρόσβασης στην αγορά.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Εκπροσώπηση και επαφές</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Εκπροσώπηση</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Representation">Επικοινωνήστε</a></div><p>Μόνιμη παρουσία στην αγορά για λογαριασμό επιχειρήσεων, με εκπροσώπηση των συμφερόντων τους σε συνεργάτες, διανομείς και πελάτες.</p></li>
+            <li><div class="lw-svc-head"><h4>Στρατηγικές επαφές</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Strategic%20Introductions">Επικοινωνήστε</a></div><p>Διευκόλυνση επαφών με βασικούς θεσμικούς και εταιρικούς φορείς για την οικοδόμηση συνεργασιών.</p></li>
+            <li><div class="lw-svc-head"><h4>Εμπορικές αποστολές υψηλού επιπέδου</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Executive%20Trade%20Missions">Επικοινωνήστε</a></div><p>Προγράμματα που διευκολύνουν συναντήσεις υψηλού επιπέδου με αξιωματούχους, επιχειρηματικούς ηγέτες και επενδυτές, με υλικοτεχνικό συντονισμό.</p></li>
+            <li><div class="lw-svc-head"><h4>Συμμετοχή σε συνέδρια</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Conference%20attendance">Επικοινωνήστε</a></div><p>Συμμετοχή σε σημαντικά διεθνή συνέδρια για λογαριασμό πελατών με σκοπό τη δικτύωση, την ομιλία όπου απαιτείται και την πλήρη ενημέρωση για τις εργασίες.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Πολιτική και γεωπολιτική</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Γεωπολιτικός κίνδυνος</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Geopolitical%20Risk">Επικοινωνήστε</a></div><p>Ενημερώσεις για χώρες και περιοχές προς διοικητικά συμβούλια και ανώτατα στελέχη, με εντοπισμό κινδύνων και νέων εξελίξεων.</p></li>
+            <li><div class="lw-svc-head"><h4>Κυβερνήσεις, κοινοβούλια και πολυμερείς οργανισμοί</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Government%2C%20Parliamentary%20%26%20Multilateral">Επικοινωνήστε</a></div><p>Παρακολούθηση και ανάλυση κρατικών και περιφερειακών εξελίξεων, με την υποστήριξη ανάλυσης των μέσων ενημέρωσης και συγγραφής άρθρων.</p></li>
+            <li><div class="lw-svc-head"><h4>Συγγραφή άρθρων</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Article%20writing">Επικοινωνήστε</a></div><p>Ανάλυση εθνικών και περιφερειακών γεωστρατηγικών εξελίξεων, πολιτικών περιβαλλόντων, αντικρούσεων και όλων των θεμάτων που αφορούν το εμπόριο.</p></li>
+          </ul>
+        </div>
+        <div class="lw-svc-group">
+          <h3>Έργα και βιώσιμη ανάπτυξη</h3>
+          <ul>
+            <li><div class="lw-svc-head"><h4>Υλοποίηση έργων</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Project%20implementation">Επικοινωνήστε</a></div><p>Από την ιδέα στην υλοποίηση: συμμετοχή των ενδιαφερόμενων μερών, επαφή με την κυβέρνηση, γνωριμία με συνεργάτες και χρηματοδότες και επιτόπιος συντονισμός.</p></li>
+            <li><div class="lw-svc-head"><h4>Βιώσιμη ανάπτυξη</h4><a class="lw-svc-link" href="mailto:office@lordwaverley.com?subject=Enquiry%3A%20Sustainable%20Development">Επικοινωνήστε</a></div><p>Διαμόρφωση της ατζέντας των Στόχων Βιώσιμης Ανάπτυξης (SDG) του ΟΗΕ μετά το 2030 και ανάπτυξη πλαισίων ESG και CSR.</p></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
